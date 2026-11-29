@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/101) — that copy has a reply box under it, and this one does not.*
+
 While this is for indie developers who already have a pile of signups and cannot say which channel actually produced a paying customer, if you have not launched yet, or your goal is follower count, this won't help you — go build the paywall first. The method below is a straight read of one product's numbers: ReelDrop, two months after launch, 1,118 signups in PostHog against 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stripe fees. The uncomfortable part is not the 2.5% overall conversion. It's that the channel with 107 signups produced zero paying customers, while a channel with 42 signups produced three.
 
 What follows is five steps, in the order I'd run them, each with the way it usually goes wrong.
@@ -108,6 +110,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** For your own product, how many paying customers has your highest-signup channel produced — reply with that one number in the replies. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/101).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2F107-signups-0-customers-a-channel-by-channel-paid.md). One required field, and the page you came from is already filled

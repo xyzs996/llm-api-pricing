@@ -19,7 +19,7 @@
 
 While this is for indie developers who already have a pile of signups and cannot say which channel actually produced a paying customer, if you have not launched yet, or your goal is follower count,…
 
-[telegra.ph](https://telegra.ph/107-Signups-0-Customers--A-Channel-by-Channel-Paid-Conversion-Teardown-11-29)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/101) · [telegra.ph](https://telegra.ph/107-Signups-0-Customers--A-Channel-by-Channel-Paid-Conversion-Teardown-11-29)
 
 ### [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 

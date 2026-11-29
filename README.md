@@ -175,7 +175,7 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 While this is for indie developers who already have a pile of signups and cannot say which channel actually produced a paying customer, if you have not launched yet, or your goal is follower count,…
 
-`Indie Hackers` `Revenue Growth` `SaaS Business` `Startup Strategy` · [telegra.ph](https://telegra.ph/107-Signups-0-Customers--A-Channel-by-Channel-Paid-Conversion-Teardown-11-29)
+`Indie Hackers` `Revenue Growth` `SaaS Business` `Startup Strategy` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/101) · [telegra.ph](https://telegra.ph/107-Signups-0-Customers--A-Channel-by-Channel-Paid-Conversion-Teardown-11-29)
 
 ### [Your Channel Report Is Lying — 107 Signups, 0 Paying Customers](articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
 
