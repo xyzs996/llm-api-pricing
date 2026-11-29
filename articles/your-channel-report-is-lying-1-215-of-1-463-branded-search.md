@@ -81,13 +81,13 @@ One of them is right.
 
 - [The Hidden Cost of AI Automation: Turning Human Instincts into Rules](the-hidden-cost-of-ai-automation-turning-human-instincts.md)
 - [A 30-Line Script, 200 Users, and a Niche Nobody Wanted](a-30-line-script-200-users-and-a-niche-nobody-wanted.md)
-- [Your LLM Bill Is 2x the Sticker Price: Peak-Hour Pricing and the 272K Token Cliff](your-llm-bill-is-2x-the-sticker-price-peak-hour-pricing-and.md)
+- [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](107-signups-0-customers-a-channel-by-channel-paid.md)
 
-[All 81 write-ups](../README.md)
+[All 82 write-ups](../README.md)
 
-The 18 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 981 more, as JSON and CSV.
+The 18 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 997 more, as JSON and CSV.
 
-Topics: [SaaS Business](../topics/saas-business.md) · [AI](../topics/ai.md) · [Micro SaaS](../topics/micro-saas.md)
+Topics: [SaaS Business](../topics/saas-business.md) · [AI](../topics/ai.md) · [Micro SaaS](../topics/micro-saas.md) · [Startup Strategy](../topics/startup-strategy.md)
 
 
 ---

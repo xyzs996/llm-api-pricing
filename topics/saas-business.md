@@ -1,19 +1,19 @@
 # SaaS Business
 
-15 of the 81 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+16 of the 82 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
+- **$90** — One product got its first sale exactly 5 hours after the paywall went up, then $90 across 3 sales in the next 3 days. [→](../articles/107-signups-0-customers-a-channel-by-channel-paid.md)
+- **$2,150** — The method below is a straight read of one product's numbers: ReelDrop, two months after launch, 1,118 signups in PostHog against 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stripe fees. [→](../articles/107-signups-0-customers-a-channel-by-channel-paid.md)
 - **$5** — For contrast, consider a developer who ran Google Ads at $5/day, initially picking up 7–8 users per day, and reached 20-plus paying customers in 65 days. [→](../articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
 - **$2,150** — ReelDrop's first two months produced 1,118 signups and 28 paying customers, about CA$2,150 collected after refunds and before Stripe fees. [→](../articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
 - **$7** — One developer launched a SaaS and waited 2.5 months for the first paying customer, a $7 sale, and reported that the customer found the product through Google organic search. [→](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 - **$2,150** — ReelDrop launched two months ago and collected 1,118 signups, 28 paying customers, and about CA$2,150 after refunds and before Stripe fees. [→](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 - **60%** — For rider recruitment, this meant focusing on repetitive actions like resume browsing and initial outreach, which is where the team, using Codex, developed a tool that iterated 28 times before it was able to achieve a 60% efficiency increase in public domain recruitment tasks — the same repetitive work of resume browsing and initial outreach that had been the focus from the start. [→](../articles/the-hidden-cost-of-ai-automation-turning-human-instincts.md)
 - **60%** — A delivery driver recruitment team built a stable automation workflow by breaking down daily tasks into verifiable steps and iterating 28 times, achieving a 60% efficiency boost in repetitive operations. [→](../articles/the-hidden-cost-of-ai-automation-turning-human-instincts.md)
-- **$29** — For instance, if you intend to build a contract comparison tool, start by manually assisting three to ten legal assistants at a rate of $29 per document to validate the demand before writing a single line of production code. [→](../articles/stop-building-custom-ai-agents-how-to-earn-63k-month-with.md)
-- **$170,000** — In contrast to one-off projects, micro-automation tools excel at addressing single, high-frequency pain points A former Alibaba P8, after facing three months of unsuccessful job applications, pivoted to building AI software that has five core features—including scheduled automation and skill packages—to generate $170,000 in monthly revenue The data from these 27 successful cases reveals that the most effective tools prioritize "scheduled automation," which can reduce manual task time from several hours each day to zero minutes. [→](../articles/stop-building-custom-ai-agents-how-to-earn-63k-month-with.md)
 
-[All figures, 999 rows](../figures.md)
+[All figures, 1015 rows](../figures.md)
 
 ## The write-ups
 
@@ -22,6 +22,12 @@
 Open Code Review is an open-source review tool built for AI-assisted development, and in benchmark tests spanning 200 real pull requests across 50 open-source repositories it scored higher on both…
 
 [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/11) · [telegra.ph](https://telegra.ph/The-Cost-Effective-Guide-to-Using-Open-Code-Review-for-AI-Programming-Tools-08-19)
+
+### [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](../articles/107-signups-0-customers-a-channel-by-channel-paid.md)
+
+While this is for indie developers who already have a pile of signups and cannot say which channel actually produced a paying customer, if you have not launched yet, or your goal is follower count,…
+
+[telegra.ph](https://telegra.ph/107-Signups-0-Customers--A-Channel-by-Channel-Paid-Conversion-Teardown-11-29)
 
 ### [Your Channel Report Is Lying — 107 Signups, 0 Paying Customers](../articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
 
@@ -109,7 +115,7 @@ Two brothers ran a single short-video account until one piece of content took of
 
 ---
 
-[All 81 write-ups](../README.md)
+[All 82 write-ups](../README.md)
 
 ---
 

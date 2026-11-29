@@ -89,11 +89,11 @@ Three steps gets you correlation. To get causality you have to talk to paying cu
 
 - [63 Billion Tokens in One Month, Spent Writing Google Ads for Amazon Sellers](63-billion-tokens-in-one-month-spent-writing-google-ads-for.md)
 - [Charge Per Conversation, Not Per Seat: The Billing Model Behind AI Support](charge-per-conversation-not-per-seat-the-billing-model.md)
-- [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
+- [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](107-signups-0-customers-a-channel-by-channel-paid.md)
 
-[All 81 write-ups](../README.md)
+[All 82 write-ups](../README.md)
 
-The 21 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 978 more, as JSON and CSV.
+The 21 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 994 more, as JSON and CSV.
 
 Topics: [SaaS Business](../topics/saas-business.md) · [Revenue Growth](../topics/revenue-growth.md)
 
