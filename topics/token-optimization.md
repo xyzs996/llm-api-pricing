@@ -27,7 +27,7 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 "Just pick a cheap model and move on." That's the standard advice for anyone building a coding agent on a budget, and it sounds reasonable until you look at what you actually paid, because on OpenR…
 
-[telegra.ph](https://telegra.ph/Same-Model-230x-the-Price-How-Provider-Routing-Quietly-Inflates-Your-Coding-Agent-Bill-12-01)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/102) · [telegra.ph](https://telegra.ph/Same-Model-230x-the-Price-How-Provider-Routing-Quietly-Inflates-Your-Coding-Agent-Bill-12-01)
 
 ### [The DeepSeek Quota Math Nobody Publishes: $10/Month, Peak-Hour Doubling, or a 3-Million-Yuan Server](../articles/the-deepseek-quota-math-nobody-publishes-10-month-peak-hour.md)
 

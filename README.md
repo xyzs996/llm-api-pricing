@@ -175,13 +175,13 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 A team paid to secure a Product Hunt editorial feature, hired the agency Tetriz to push them into the day's top five, and landed in the newsletter.
 
-`User Acquisition` `Startup Strategy` `SaaS Business` `Product Hunt` · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-A-Reddit-Post-Got-Us-Five-12-01)
+`User Acquisition` `Startup Strategy` `SaaS Business` `Product Hunt` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/103) · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-A-Reddit-Post-Got-Us-Five-12-01)
 
 ### [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](articles/same-model-230x-the-price-how-provider-routing-quietly.md)
 
 "Just pick a cheap model and move on." That's the standard advice for anyone building a coding agent on a budget, and it sounds reasonable until you look at what you actually paid, because on OpenR…
 
-`AI Agents` `Token Optimization` `AI Model Evaluation` `Cost Savings` · [telegra.ph](https://telegra.ph/Same-Model-230x-the-Price-How-Provider-Routing-Quietly-Inflates-Your-Coding-Agent-Bill-12-01)
+`AI Agents` `Token Optimization` `AI Model Evaluation` `Cost Savings` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/102) · [telegra.ph](https://telegra.ph/Same-Model-230x-the-Price-How-Provider-Routing-Quietly-Inflates-Your-Coding-Agent-Bill-12-01)
 
 ### [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](articles/107-signups-0-customers-a-channel-by-channel-paid.md)
 

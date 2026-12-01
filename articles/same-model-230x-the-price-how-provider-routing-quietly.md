@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/102) — that copy has a reply box under it, and this one does not.*
+
 "Just pick a cheap model and move on." That's the standard advice for anyone building a coding agent on a budget, and it sounds reasonable until you look at what you actually paid, because on OpenRouter, selecting Alibaba as the inference provider for Qwen 3 Coder can push output cost to $60 per million tokens — for the same model that costs a fraction of that elsewhere. The model name on the invoice is identical. The bill is not. What actually sets your cost is two things you probably never looked at: which provider the aggregator routed you to, and how many tokens the tokenizer decided your prompt was worth.
 
 ## Where the "just pick a cheap model" advice actually holds
@@ -96,6 +98,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** which provider OpenRouter actually routed you to on your last Qwen 3 Coder call — reply with the provider name if you know it, or reply saying "no idea. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/102).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Fsame-model-230x-the-price-how-provider-routing-quietly.md). One required field, and the page you came from is already filled

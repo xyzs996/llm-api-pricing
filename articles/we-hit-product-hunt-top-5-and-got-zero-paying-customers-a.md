@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/103) — that copy has a reply box under it, and this one does not.*
+
 A team paid to secure a Product Hunt editorial feature, hired the agency Tetriz to push them into the day's top five, and landed in the newsletter. Paying customers from that: zero. The same team's Reddit post — 70 upvotes, 10,000+ views — brought in about five paying customers, while a LinkedIn short video, shared by friends with bigger followings, brought roughly the other half of their first ten, which together accounted for all of the paying customers the team traced from these two channels rather than from the Product Hunt feature. That's the whole case, posted on 2024-11-07, and I'm retelling it rather than reporting my own launch numbers.
 
 If you're budgeting a launch right now, the useful question isn't "how do we hit the front page." It's "what does the front page actually convert." This case gives an unusually clean answer because both halves happened to the same product, with the same team, inside a short window.
@@ -94,6 +96,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** You've read the Reddit-vs-Product-Hunt case — so reply with one word: the single channel you'd bet your next launch on. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/103).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Fwe-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md). One required field, and the page you came from is already filled

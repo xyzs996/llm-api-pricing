@@ -27,7 +27,7 @@ Open Code Review is an open-source review tool built for AI-assisted development
 
 A team paid to secure a Product Hunt editorial feature, hired the agency Tetriz to push them into the day's top five, and landed in the newsletter.
 
-[telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-A-Reddit-Post-Got-Us-Five-12-01)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/103) · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-A-Reddit-Post-Got-Us-Five-12-01)
 
 ### [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](../articles/107-signups-0-customers-a-channel-by-channel-paid.md)
 
