@@ -1,6 +1,6 @@
 # Every figure we published, with the sentence it came from
 
-1015 figures pulled out of 82 write-ups in
+1060 figures pulled out of 84 write-ups in
 [llm-api-pricing](https://github.com/xyzs996/llm-api-pricing) — prices, percentages, multiples, token counts and durations, each
 with the full sentence it appeared in and a link to the piece.
 
@@ -88,6 +88,65 @@ Published 2026-08-07. Originally published on Medium; [the copy here](https://sp
 | `35%` | percent | The GNM Head tool, with its 636 adjustable parameters, enables real-time expression and posture control via MediaPipe, resulting in a 35% increase in user retention. |
 | `5 minutes` | duration | The combination of WorkBuddy and BrowserAct allows developers to generate competitor price lists in just 5 minutes, proving useful for individual sellers and product selectors. |
 | `35%` | percent | The ATOM camera system, tracking 34 key points and analyzing joint angles, provides more specific fitness feedback than existing applications, leading to a 35% increase in user retention. |
+
+## [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.html)
+
+Published 2026-12-01.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `24 hours` | duration | The launch landed at #4 and produced five paying customers within 24 hours. |
+| `$7` per month | price | Product priced at $7/month, and none of those ten had churned three months later. |
+| `5%` | percent | Worth noting the ceiling on that approach: twenty conversations a day for six weeks, at roughly a 5% conversion rate, works out to about 30 paying customers. |
+| `$7` per month | price | The number that reframes everything in this case is $7/month. |
+| `$9` per month | price | A product charging $9/month picked up its second and third customers from a subreddit post while still "pretty primitive." Another landed its first two paying users on a Pro tier at $3.99/month or $24.99/year, with only the household organizer needing a subscription. |
+| `$3.99` per month | price | A product charging $9/month picked up its second and third customers from a subreddit post while still "pretty primitive." Another landed its first two paying users on a Pro tier at $3.99/month or $24.99/year, with only the household organizer needing a subscription. |
+| `$24.99` per year | price | A product charging $9/month picked up its second and third customers from a subreddit post while still "pretty primitive." Another landed its first two paying users on a Pro tier at $3.99/month or $24.99/year, with only the household organizer needing a subscription. |
+| `3.5%` | percent | An App Store product recorded 88 real-device install events, 96 app openers, 57 paywall opens, and two paying customers — about 3.5% from paywall to payment. |
+| `$7` per month | price | If your customer is worth $7 a month, you need a very large top of funnel before any paid acquisition makes sense. |
+| `$10` per month | price | If your customer pays under $10/month, put the launch budget into daily community time. |
+| `$7` per month | price | The math doesn't leave you a choice — a handful of customers at $7 a month is a rounding error against any agency retainer, so the only budget that survives is your own hours. |
+| `$3.99` | price | Every conversion in this material comes from communities, directories, or organic search, and the prices cluster between $3.99 and $9/month. |
+| `$9` per month | price | Every conversion in this material comes from communities, directories, or organic search, and the prices cluster between $3.99 and $9/month. |
+
+## [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html)
+
+Published 2026-12-01.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `$60` per million tokens | price | "Just pick a cheap model and move on." That's the standard advice for anyone building a coding agent on a budget, and it sounds reasonable until you look at what you actually paid, because on OpenRouter, selecting Alibaba as the inference provider for Qwen 3 Coder can push output cost to $60 per million tokens — for the same model that costs a fraction of that elsewhere. |
+| `$0.26` per million input tokens | price | In one OpenClaw test framework, DeepSeek V3.2 came in at $0.26 per million input tokens and $0.38 output, with a 163K context — the cheapest option in the comparison, and the one flagged for structured output. |
+| `$0.38` | price | In one OpenClaw test framework, DeepSeek V3.2 came in at $0.26 per million input tokens and $0.38 output, with a 163K context — the cheapest option in the comparison, and the one flagged for structured output. |
+| `$0.30` | price | MiniMax M2.7 sat at $0.30 in and $1.20 out with a 204.8K context, aimed at coding, reasoning, multi-turn dialogue, and agent workflows, while Qwen3.5 Plus stretched to a 1M context with input between $0.12 and $0.57 and output between $0.69 and $3.44, which makes the two models differ sharply in both context window and pricing structure across the comparison. |
+| `$1.20` | price | MiniMax M2.7 sat at $0.30 in and $1.20 out with a 204.8K context, aimed at coding, reasoning, multi-turn dialogue, and agent workflows, while Qwen3.5 Plus stretched to a 1M context with input between $0.12 and $0.57 and output between $0.69 and $3.44, which makes the two models differ sharply in both context window and pricing structure across the comparison. |
+| `$0.12` | price | MiniMax M2.7 sat at $0.30 in and $1.20 out with a 204.8K context, aimed at coding, reasoning, multi-turn dialogue, and agent workflows, while Qwen3.5 Plus stretched to a 1M context with input between $0.12 and $0.57 and output between $0.69 and $3.44, which makes the two models differ sharply in both context window and pricing structure across the comparison. |
+| `$0.57` | price | MiniMax M2.7 sat at $0.30 in and $1.20 out with a 204.8K context, aimed at coding, reasoning, multi-turn dialogue, and agent workflows, while Qwen3.5 Plus stretched to a 1M context with input between $0.12 and $0.57 and output between $0.69 and $3.44, which makes the two models differ sharply in both context window and pricing structure across the comparison. |
+| `$0.69` | price | MiniMax M2.7 sat at $0.30 in and $1.20 out with a 204.8K context, aimed at coding, reasoning, multi-turn dialogue, and agent workflows, while Qwen3.5 Plus stretched to a 1M context with input between $0.12 and $0.57 and output between $0.69 and $3.44, which makes the two models differ sharply in both context window and pricing structure across the comparison. |
+| `$3.44` | price | MiniMax M2.7 sat at $0.30 in and $1.20 out with a 204.8K context, aimed at coding, reasoning, multi-turn dialogue, and agent workflows, while Qwen3.5 Plus stretched to a 1M context with input between $0.12 and $0.57 and output between $0.69 and $3.44, which makes the two models differ sharply in both context window and pricing structure across the comparison. |
+| `$60` per million tokens | price | The concrete fix circulating in July 2025 was blunt: go into OpenRouter and remove Alibaba as an inference provider for Qwen 3 Coder, because output could hit $60 per million tokens. |
+| `$60` | price | A second record from the same period repeats the warning almost word for word — same model, same provider, same $60 output ceiling. |
+| `100K tokens` | tokens | GLM 5.3 Flash uses flat token pricing, which means it avoids the long-context premium that kicks in on Haiku — so above 100K tokens of input, the cost advantage flips to GLM. |
+| `$0.69` per million tokens | price | Within a single model you can see the same instability: Qwen3.5 Plus's output price ranges from $0.69 to $3.44 per million tokens, a fivefold spread inside one name. |
+| `$3.44` per million tokens | price | Within a single model you can see the same instability: Qwen3.5 Plus's output price ranges from $0.69 to $3.44 per million tokens, a fivefold spread inside one name. |
+| `$5.00` per million input tokens | price | Opus 4.7 is listed at $5.00 per million input tokens, but a 35% tokenizer increase pushes the effective rate to about $6.75. |
+| `35%` | percent | Opus 4.7 is listed at $5.00 per million input tokens, but a 35% tokenizer increase pushes the effective rate to about $6.75. |
+| `$6.75` | price | Opus 4.7 is listed at $5.00 per million input tokens, but a 35% tokenizer increase pushes the effective rate to about $6.75. |
+| `35%` | percent | That extra 35% doesn't appear as a line item. |
+| `$3` per month | price | One user's estimate for three agents doing email, calendar, and research work: DeepSeek v4 Flash at roughly $3–5 per month, against Opus 4.7 at roughly $200–260 per month. |
+| `$200` per month | price | One user's estimate for three agents doing email, calendar, and research work: DeepSeek v4 Flash at roughly $3–5 per month, against Opus 4.7 at roughly $200–260 per month. |
+| `$5.00` | price | The same report also notes that Opus 4.7's effective input price rose from $5.00 to about $6.75 per million tokens once a 35% tokenizer increase is factored in, which pushes the expensive side of that comparison even further out. |
+| `$6.75` per million tokens | price | The same report also notes that Opus 4.7's effective input price rose from $5.00 to about $6.75 per million tokens once a 35% tokenizer increase is factored in, which pushes the expensive side of that comparison even further out. |
+| `35%` | percent | The same report also notes that Opus 4.7's effective input price rose from $5.00 to about $6.75 per million tokens once a 35% tokenizer increase is factored in, which pushes the expensive side of that comparison even further out. |
+| `$60` per million | price | On an aggregator, one model has multiple endpoints at different prices, and the output side is where the damage shows up — that $60 per million figure is an output price, not an input one. |
+| `100K tokens` | tokens | Flat versus tiered pricing flips the winner above 100K tokens. |
+| `$5.00` | price | Opus 4.7's $5.00 to $6.75 jump is the whole lesson in one line: a 35% tokenizer increase is a 35% price increase that never appears on the price sheet. |
+| `$6.75` | price | Opus 4.7's $5.00 to $6.75 jump is the whole lesson in one line: a 35% tokenizer increase is a 35% price increase that never appears on the price sheet. |
+| `35%` | percent | Opus 4.7's $5.00 to $6.75 jump is the whole lesson in one line: a 35% tokenizer increase is a 35% price increase that never appears on the price sheet. |
+| `$60` per million output tokens | price | The same Qwen 3 Coder can cost $60 per million output tokens or far less depending on which provider you land on — and that spread reflects routing, not capability. |
+| `35%` | percent | What direct connection does not fix is the tokenizer: Opus 4.7's 35% inflation exists whether you go through an aggregator or straight to the source. |
+| `$3` per month | price | Cost-sensitive high-frequency agents point you at the measured monthly bill, where DeepSeek v4 Flash reportedly lands around $3–5 a month for a three-agent setup. |
+| `$60` | price | And if you're on an aggregator, check your provider list before you check your model list — because the $60 output line is sitting there waiting for anyone who doesn't. |
 
 ## [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](https://spectracodeai.com/articles/107-signups-0-customers-a-channel-by-channel-paid.html)
 
@@ -1644,5 +1703,5 @@ Published 2026-08-05.
 | `3 weeks` | duration | Version your skills like software. treats AI skills as packages with rollback and permission control, which is the difference between a team that can undo a bad change and a team whose output quality quietly degrades because somebody edited a prompt in place 3 weeks ago. |
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1015 figures pulled out of 82 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-11-29", "dateModified": "2026-11-29"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1060 figures pulled out of 84 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-01", "dateModified": "2026-12-01"}
 </script>

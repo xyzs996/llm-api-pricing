@@ -4,8 +4,24 @@
   <id>https://spectracodeai.com/</id>
   <link href="https://spectracodeai.com/"/>
   <link rel="self" href="https://spectracodeai.com/feed.xml"/>
-  <updated>2026-11-29T09:16:00Z</updated>
+  <updated>2026-12-01T09:18:00Z</updated>
   <author><name>xyzs996</name></author>
+  <entry>
+    <title>We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.</title>
+    <link href="https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.html"/>
+    <id>https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.html</id>
+    <updated>2026-12-01T09:18:00Z</updated>
+    <published>2026-12-01T09:18:00Z</published>
+    <summary>A team paid to secure a Product Hunt editorial feature, hired the agency Tetriz to push them into the day's top five, and landed in the newsletter.</summary>
+  </entry>
+  <entry>
+    <title>Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill</title>
+    <link href="https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html"/>
+    <id>https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html</id>
+    <updated>2026-12-01T07:18:00Z</updated>
+    <published>2026-12-01T07:18:00Z</published>
+    <summary>"Just pick a cheap model and move on." That's the standard advice for anyone building a coding agent on a budget, and it sounds reasonable until you look at what you actually paid, because on OpenR…</summary>
+  </entry>
   <entry>
     <title>107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown</title>
     <link href="https://spectracodeai.com/articles/107-signups-0-customers-a-channel-by-channel-paid.html"/>

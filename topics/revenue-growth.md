@@ -1,6 +1,6 @@
 # Revenue Growth
 
-7 of the 82 write-ups here are tagged Revenue Growth. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+7 of the 84 write-ups here are tagged Revenue Growth. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$22,000** — Small and verified beats big and vague, and the comparison case makes the point better than I can: StoryShort, an AI short-video tool, matched in 3 months the cumulative revenue that the B2B tool useArtemis took 2 years to accumulate — around $22,000 in monthly Stripe-verified revenue against nearly $500,000 cumulative. [→](../articles/why-vanity-metrics-kill-ai-startups-700-customers-and-60.md)
 - **$1,000,000** — Breaking a $1,000,000 annual revenue goal into a daily intake of $2,777 — eighteen standardized units at $150 a day — is the same discipline applied with a bigger numerator, and it works for the same reason: it converts an ambition into a countable daily event. [→](../articles/why-vanity-metrics-kill-ai-startups-700-customers-and-60.md)
 
-[All figures, 1015 rows](../figures.md)
+[All figures, 1060 rows](../figures.md)
 
 ## The write-ups
 
@@ -61,7 +61,7 @@ Zhang Qianchao runs a custom baseball cap export business on Alibaba.com with 8 
 
 ---
 
-[All 82 write-ups](../README.md)
+[All 84 write-ups](../README.md)
 
 ---
 

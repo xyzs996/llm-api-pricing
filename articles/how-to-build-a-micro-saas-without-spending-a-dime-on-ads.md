@@ -75,11 +75,11 @@ Skip this approach if you cannot script, or if you are unwilling to answer suppo
 - [58 Million Plays Started With One Account, Not Four](58-million-plays-started-with-one-account-not-four.md)
 - [The Cost-Effective Guide to Using Open Code Review for AI Programming Tools](the-cost-effective-guide-to-using-open-code-review-for-ai.md)
 
-[All 82 write-ups](../README.md)
+[All 84 write-ups](../README.md)
 
-The 3 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1012 more, as JSON and CSV.
+The 3 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1057 more, as JSON and CSV.
 
-Topics: [Automation Systems](../topics/automation-systems.md) · [SaaS Business](../topics/saas-business.md) · [Micro SaaS](../topics/micro-saas.md)
+Topics: [SaaS Business](../topics/saas-business.md) · [Automation Systems](../topics/automation-systems.md) · [Micro SaaS](../topics/micro-saas.md)
 
 
 ---
