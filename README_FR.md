@@ -8,13 +8,13 @@ Un jeu de données ouvert. Chaque chiffre publié dans 84 notes de terrain — p
 
 ## Ce que coûtent aujourd'hui les modèles d'agent
 
-108 modèles classés dans une catégorie *agents* de la Design Arena, avec leur **prix affiché** par million de jetons — ce n'est pas votre facture : le cache, les lots et chaque fournisseur facturent différemment. Depuis le catalogue public de OpenRouter, relu le 2026-12-01. Les trois moins chers :
+108 modèles classés dans une catégorie *agents* de la Design Arena, avec leur **prix affiché** par million de jetons — ce n'est pas votre facture : le cache, les lots et chaque fournisseur facturent différemment. Depuis le catalogue public de OpenRouter, relu le 2026-12-02. Les trois moins chers :
 
 | $ in / 1M | $ out / 1M | Model | Best agents rank |
 | --- | --- | --- | --- |
 | $0.007 | $5.80 | GLM 5.2 | #9 agenticgamedev |
 | $0.02 | $0.20 | DeepSeek V4.1 Flash 1017 | #9 spreadsheet |
-| $0.023 | $0.068 | GLM 5.3 Flash `batch` | #16 pdf |
+| $0.023 | $0.068 | GLM 5.3 Flash `batch` | #17 pdf |
 
 [Les 108 modèles](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 

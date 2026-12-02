@@ -1,12 +1,12 @@
 # Kimi API pricing: what 7 models cost a coding agent
 
-Every Kimi model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-01**.
+Every Kimi model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-02**.
 
 **List price is not the bill.** A coding agent re-reads its context every step, so about 95.6% of the tokens it sends are cache reads — and how deep Kimi discounts a cache read decides the bill more than the number printed in the row. That discount is a vendor policy, not a per-model one, and no published rate card puts it next to the other vendors'.
 
 ## What Kimi charges per million tokens
 
-7 Kimi models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-01**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
+7 Kimi models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-02**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
 
 **Kimi does not have one cache-read rate — it has 6.** Across 6 rows the discount runs from 10.0% to 94.8% of that row's own input price (10%, 23.1%, 23.8%, 26.9%, 71.1%, 94.8%). So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, Kimi's list input price overstates what an agent pays by a median **3.2×** (range 0.8×–6.6×).
 
@@ -39,15 +39,15 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | Claude | 25 | 2.5–10% | 6.6× | $0.0151 |
 | Gemini | 20 | 5–10% | 6.6× | $0.0769 |
 | OpenAI | 11 | 5–10.4% | 6.5× | $0.2042 |
-| Llama | 7 | 5–13.3% | 6.0× | $0.0539 |
+| Llama | 7 | 5–13.3% | 6.0× | $0.0421 |
 | upstage | 2 | 10–20% | 5.4× | $0.0074 |
 | nvidia | 2 | 13.3–20% | 4.9× | $0.0266 |
 | thinkingmachines | 1 | 17% | 4.7× | $0.215 |
 | Grok | 8 | 15–25% | 4.2× | $0.2494 |
 | Qwen | 4 | 20% | 4.1× | $0.0779 |
 | MiniMax | 3 | 20% | 4.1× | $0.0731 |
-| reflection | 1 | 20% | 4.1× | $0.0609 |
 | GLM | 11 | 18.6–98.6% | 4.1× | $0.0228 |
+| reflection | 1 | 20% | 4.1× | $0.0609 |
 | stepfun | 1 | 20% | 4.0× | $0.0497 |
 | **Kimi** | 7 | 10–94.8% | 3.2× | $0.1793 |
 

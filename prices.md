@@ -2,7 +2,7 @@
 
 108 models that have been ranked in an agent category of the
 Design Arena, with what each one lists per million tokens. Read from
-[OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-01**.
+[OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-02**.
 
 **List price is not your bill, and here is by how much.** A coding
 agent re-reads its context on every step, so about **95.6% of the
@@ -56,33 +56,31 @@ take our word for it. A rank without its category is unverifiable.
 | **$0.0024** | $0.02 | $0.20 | [DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) | 1M | #9 spreadsheet |  |
 | **$0.0046** | $0.035 | $0.149 | [DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch) `batch` | 1M | #9 spreadsheet |  |
 | **$0.0074** | $0.05 | $0.20 | [Solar Mini 4](https://openrouter.ai/upstage/solar-mini4) | 524K | #43 pdf |  |
-| **$0.0075** | $0.05 | $0.25 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5:batch) `batch` | 1M | #21 codetovideo |  |
-| **$0.0097** | $0.023 | $0.068 | [GLM 5.3 Flash](https://openrouter.ai/z-ai/glm-5.3-flash:batch) `batch` | 1M | #16 pdf | [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html) |
-| **$0.0151** | $0.10 | $0.50 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5) | 1M | #21 codetovideo |  |
+| **$0.0075** | $0.05 | $0.25 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5:batch) `batch` | 1M | #20 codetovideo |  |
+| **$0.0097** | $0.023 | $0.068 | [GLM 5.3 Flash](https://openrouter.ai/z-ai/glm-5.3-flash:batch) `batch` | 1M | #17 pdf | [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html) |
+| **$0.0151** | $0.10 | $0.50 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5) | 1M | #20 codetovideo |  |
 | **$0.0228** | $0.007 | $5.80 | [GLM 5.2](https://openrouter.ai/z-ai/glm-5.2) | 1M | #9 agenticgamedev | [Bypass Codex Rate Limits: The Local Proxy Path to 70% Cost Savings](https://spectracodeai.com/articles/bypass-codex-rate-limits-the-local-proxy-path-to-70-cost.html) |
 | **$0.0237** | $0.435 | $0.87 | [MiMo-V2.6-Pro](https://openrouter.ai/xiaomi/mimo-v2.6-pro) | 1M | #14 webapps | [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html) |
-| **$0.0266** | $0.15 | $0.47 | [Nemotron 3.5 Super VL](https://openrouter.ai/nvidia/nemotron-3.5-super-vl) | 1M | #30 codetovideo |  |
-| **$0.0304** | $0.0356 | $0.0815 | [GLM 5.3 Flash](https://openrouter.ai/z-ai/glm-5.3-flash) | 1M | #16 pdf | [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html) |
+| **$0.0266** | $0.15 | $0.47 | [Nemotron 3.5 Super VL](https://openrouter.ai/nvidia/nemotron-3.5-super-vl) | 1M | #31 codetovideo |  |
+| **$0.0362** | $0.15 | $0.50 | [GLM 5.3 Flash](https://openrouter.ai/z-ai/glm-5.3-flash) | 1M | #17 pdf | [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html) |
 | **$0.0365** | $0.15 | $0.60 | [Solar Pro 4](https://openrouter.ai/upstage/solar-pro4) | 524K | #43 webapps |  |
-| **$0.0407** | $0.417 | $1.2505 | [Hy4](https://openrouter.ai/tencent/hy4) | 1M | #27 pdf |  |
+| **$0.0407** | $0.417 | $1.2505 | [Hy4](https://openrouter.ai/tencent/hy4) | 1M | #23 pdf |  |
+| **$0.0421** | $0.25 | $1.10 | [Muse Glimmer 30B](https://openrouter.ai/meta/muse-glimmer-30b) | 131K | #48 pdf |  |
 | **$0.0432** | $0.24 | $0.96 | [Muse Glimmer 30B](https://openrouter.ai/meta/muse-glimmer-30b:batch) `batch` | 131K | #48 pdf |  |
-| **$0.0497** | $0.20 | $1.15 | [Step 3.7 Flash](https://openrouter.ai/stepfun/step-3.7-flash) | 256K | #46 pdf |  |
-| **$0.0539** | $0.30 | $1.20 | [Muse Glimmer 30B](https://openrouter.ai/meta/muse-glimmer-30b) | 131K | #48 pdf |  |
-| **$0.0545** | $0.224 | $0.88 | [MiniMax M3](https://openrouter.ai/minimax/minimax-m3:batch) `batch` | 524K | #7 pdf | [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](https://spectracodeai.com/articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.html) |
+| **$0.0497** | $0.20 | $1.15 | [Step 3.7 Flash](https://openrouter.ai/stepfun/step-3.7-flash) | 256K | #33 codetovideo |  |
+| **$0.0545** | $0.224 | $0.88 | [MiniMax M3](https://openrouter.ai/minimax/minimax-m3:batch) `batch` | 524K | #6 pdf | [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](https://spectracodeai.com/articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.html) |
 | **$0.0566** | $0.375 | $1.875 | [Gemini 3.6 Flash](https://openrouter.ai/google/gemini-3.6-flash:batch) `batch` | 1M | #15 androidnative |  |
 | **$0.0566** | $0.375 | $1.875 | [Gemini 3.7 Flash](https://openrouter.ai/google/gemini-3.7-flash:batch) `batch` | 1M | #6 godotgamedev | [Chinese Models Are Not 2x Cheaper Once Your Agent Starts Caching](https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html) |
 | **$0.0566** | $0.375 | $1.875 | [Gemini 3.8 Flash](https://openrouter.ai/google/gemini-3.8-flash:batch) `batch` | 1M | #5 godotgamedev |  |
 | **$0.0609** | $0.25 | $1.00 | [Beam 1.0 501B A23B](https://openrouter.ai/reflection/beam-1.0-501b-a23b) | 1M | #41 pdf |  |
 | **$0.0728** | $0.0699 | $1.40 | [GLM 5.3](https://openrouter.ai/z-ai/glm-5.3) | 1M | #2 htmlslides | [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html) |
-| **$0.0731** | $0.30 | $1.20 | [MiniMax M3](https://openrouter.ai/minimax/minimax-m3) | 1M | #7 pdf | [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](https://spectracodeai.com/articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.html) |
+| **$0.0731** | $0.30 | $1.20 | [MiniMax M3](https://openrouter.ai/minimax/minimax-m3) | 1M | #6 pdf | [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](https://spectracodeai.com/articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.html) |
 | **$0.0734** | $0.28 | $1.249 | [GLM 5.3](https://openrouter.ai/z-ai/glm-5.3:batch) `batch` | 1M | #2 htmlslides | [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html) |
 | **$0.0769** | $0.50 | $3.00 | [Gemini 3 Flash Preview](https://openrouter.ai/google/gemini-3-flash-preview) | 1M | #8 agenticslides |  |
 | **$0.0773** | $0.75 | $3.75 | [Gemini 4 Hydrogen](https://openrouter.ai/google/gemini-4-hydrogen:batch) `batch` | 1M | #4 mobileapps |  |
-| **$0.0779** | $0.32 | $1.28 | [Qwen3.7 Plus](https://openrouter.ai/qwen/qwen3.7-plus) | 1M | #31 pdf |  |
+| **$0.0779** | $0.32 | $1.28 | [Qwen3.7 Plus](https://openrouter.ai/qwen/qwen3.7-plus) | 1M | #35 pdf |  |
 | **$0.0979** | $0.40 | $1.75 | [GLM 4.7](https://openrouter.ai/z-ai/glm-4.7) | 204K | #33 godotgamedev |  |
 | **$0.103** | $1.00 | $5.00 | [Claude Sonnet 5.5](https://openrouter.ai/anthropic/claude-sonnet-5.5:batch) `batch` | 1M | #3 blender3d |  |
-| **$0.103** | $1.00 | $5.00 | [Gemini 4 Argon](https://openrouter.ai/google/gemini-4-argon:batch) `batch` | 1M | #1 agenticgamedev |  |
-| **$0.103** | $1.00 | $5.00 | [Gemini 4 Carbon](https://openrouter.ai/google/gemini-4-carbon:batch) `batch` | 1M | #1 pdf | [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html) |
 | **$0.103** | $1.00 | $5.00 | [GPT-6.1 Sol](https://openrouter.ai/openai/gpt-6.1-sol:batch) `batch` | 1.1M | #2 blender3d | [The Listed Price Is a Lie: What DeepSeek's Peak/Off-Peak Pricing, Rate-Limit Windows, and "Permanent" Credits Actually Cost Per Task](https://spectracodeai.com/articles/the-listed-price-is-a-lie-what-deepseek-s-peak-off-peak.html) |
 | **$0.1131** | $0.75 | $3.75 | [Gemini 3.6 Flash](https://openrouter.ai/google/gemini-3.6-flash) | 1M | #15 androidnative |  |
 | **$0.1131** | $0.75 | $3.75 | [Gemini 3.7 Flash](https://openrouter.ai/google/gemini-3.7-flash) | 1M | #6 godotgamedev | [Chinese Models Are Not 2x Cheaper Once Your Agent Starts Caching](https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html) |
@@ -102,26 +100,26 @@ take our word for it. A rank without its category is unverifiable.
 | **$0.2042** | $1.25 | $10.00 | [GPT-5.1-Codex](https://openrouter.ai/openai/gpt-5.1-codex) | 400K | #25 mobileapps |  |
 | **$0.206** | $2.00 | $10.00 | [Claude Opus 5.5](https://openrouter.ai/anthropic/claude-opus-5.5:batch) `batch` | 1M | #1 androidnative | [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html) |
 | **$0.206** | $2.00 | $10.00 | [Claude Sonnet 5.5](https://openrouter.ai/anthropic/claude-sonnet-5.5) | 1M | #3 blender3d |  |
-| **$0.206** | $2.00 | $10.00 | [Gemini 4 Argon](https://openrouter.ai/google/gemini-4-argon) | 1M | #1 agenticgamedev |  |
-| **$0.206** | $2.00 | $10.00 | [Gemini 4 Carbon](https://openrouter.ai/google/gemini-4-carbon) | 1M | #1 pdf | [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html) |
+| **$0.206** | $2.00 | $10.00 | [Gemini 4 Argon](https://openrouter.ai/google/gemini-4-argon:batch) `batch` | 1M | #1 agenticgamedev |  |
+| **$0.206** | $2.00 | $10.00 | [Gemini 4 Carbon](https://openrouter.ai/google/gemini-4-carbon:batch) `batch` | 1M | #1 pdf | [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html) |
 | **$0.206** | $2.00 | $10.00 | [GPT-6.1 Sol](https://openrouter.ai/openai/gpt-6.1-sol) | 1.1M | #2 blender3d | [The Listed Price Is a Lie: What DeepSeek's Peak/Off-Peak Pricing, Rate-Limit Windows, and "Permanent" Credits Actually Cost Per Task](https://spectracodeai.com/articles/the-listed-price-is-a-lie-what-deepseek-s-peak-off-peak.html) |
 | **$0.2067** | $1.25 | $4.25 | [Muse Spark 1.1](https://openrouter.ai/meta/muse-spark-1.1) | 1M | #12 agenticgamedev | [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](https://spectracodeai.com/articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.html) |
 | **$0.2067** | $1.25 | $4.25 | [Muse Spark 1.2](https://openrouter.ai/meta/muse-spark-1.2) | 1M | #14 agenticgamedev |  |
 | **$0.2067** | $1.25 | $4.25 | [Muse Spark 1.3](https://openrouter.ai/meta/muse-spark-1.3) | 1M | #4 androidnative |  |
-| **$0.2067** | $1.25 | $4.25 | [Muse Spark Open](https://openrouter.ai/meta/muse-spark-open) | 1M | #34 pdf |  |
+| **$0.2067** | $1.25 | $4.25 | [Muse Spark Open](https://openrouter.ai/meta/muse-spark-open) | 1M | #30 codetovideo |  |
 | **$0.208** | $0.253 | $8.80 | [Kimi K3.1 Pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) | 1M | #3 python-pptxslides |  |
 | **$0.215** | $1.00 | $4.05 | [Inkling](https://openrouter.ai/thinkingmachines/inkling) | 1M | #31 webapps |  |
 | **$0.2263** | $1.50 | $7.50 | [Claude Sonnet 4.6](https://openrouter.ai/anthropic/claude-sonnet-4.6:batch) `batch` | 1M | #7 godotgamedev |  |
 | **$0.2283** | $0.192 | $16.00 | [Kimi K3](https://openrouter.ai/moonshotai/kimi-k3) | 1M | #4 agenticgamedev | [I Ran DeepSeek V4-Pro and GLM-4-Flash in the Same Coding Agent. One Took 24 Minutes and Deployed Without Asking.](https://spectracodeai.com/articles/i-ran-deepseek-v4-pro-and-glm-4-flash-in-the-same-coding.html) |
 | **$0.2306** | $1.50 | $9.00 | [Gemini 3.5 Flash](https://openrouter.ai/google/gemini-3.5-flash) | 1M | #2 agenticslides(python-pptx) |  |
 | **$0.2314** | $0.8772 | $1.5082 | [DeepSeek V4 Pro 0423](https://openrouter.ai/deepseek/deepseek-v4-pro) | 1M | #32 godotgamedev |  |
-| **$0.2413** | $1.00 | $3.20 | [GLM 5](https://openrouter.ai/z-ai/glm-5) | 204K | #18 godotgamedev |  |
+| **$0.2413** | $1.00 | $3.20 | [GLM 5](https://openrouter.ai/z-ai/glm-5) | 204K | #19 godotgamedev |  |
 | **$0.2494** | $1.25 | $2.50 | [Grok 4.20](https://openrouter.ai/x-ai/grok-4.20) | 2M | #3 htmlslides |  |
 | **$0.2494** | $1.25 | $2.50 | [Grok 4.3](https://openrouter.ai/x-ai/grok-4.3) | 1M | #8 pptxslides |  |
 | **$0.2792** | $1.75 | $14.00 | [GPT-5.2](https://openrouter.ai/openai/gpt-5.2) | 400K | #21 godotgamedev |  |
 | **$0.2792** | $1.75 | $14.00 | [GPT-5.2-Codex](https://openrouter.ai/openai/gpt-5.2-codex) | 400K | #20 androidnative |  |
 | **$0.2792** | $1.75 | $14.00 | [GPT-5.3-Codex](https://openrouter.ai/openai/gpt-5.3-codex) | 400K | #26 godotgamedev |  |
-| **$0.29** | $1.20 | $4.00 | [GLM 5 Turbo](https://openrouter.ai/z-ai/glm-5-turbo) | 202K | #36 pdf |  |
+| **$0.29** | $1.20 | $4.00 | [GLM 5 Turbo](https://openrouter.ai/z-ai/glm-5-turbo) | 202K | #39 pdf |  |
 | **$0.29** | $1.20 | $4.00 | [GLM 5V Turbo](https://openrouter.ai/z-ai/glm-5v-turbo) | 202K | #5 agenticslides |  |
 | **$0.3017** | $2.00 | $10.00 | [Claude Sonnet 5](https://openrouter.ai/anthropic/claude-sonnet-5) | 1M | #8 agenticgamedev | [Chinese Models Are Not 2x Cheaper Once Your Agent Starts Caching](https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html) |
 | **$0.3075** | $2.00 | $12.00 | [Gemini 3.1 Pro Preview](https://openrouter.ai/google/gemini-3.1-pro-preview) | 1M | #4 agentichtmlslides |  |
@@ -139,6 +137,8 @@ take our word for it. A rank without its category is unverifiable.
 | **$0.3857** | $2.00 | $6.00 | [Grok 4.5](https://openrouter.ai/x-ai/grok-4.5) | 500K | #6 agenticgamedev |  |
 | **$0.3956** | $5.00 | $25.00 | [Claude Fable 5.1](https://openrouter.ai/anthropic/claude-fable-5.1:batch) `batch` | 1M | #1 godotgamedev | [The "10x Cheaper" Trap: How to Read AI Coding Costs](https://spectracodeai.com/articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.html) |
 | **$0.4121** | $4.00 | $20.00 | [Claude Opus 5.5](https://openrouter.ai/anthropic/claude-opus-5.5) | 1M | #1 androidnative | [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html) |
+| **$0.4121** | $4.00 | $20.00 | [Gemini 4 Argon](https://openrouter.ai/google/gemini-4-argon) | 1M | #1 agenticgamedev |  |
+| **$0.4121** | $4.00 | $20.00 | [Gemini 4 Carbon](https://openrouter.ai/google/gemini-4-carbon) | 1M | #1 pdf | [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html) |
 | **$0.4121** | $4.00 | $20.00 | [Muse Wonder](https://openrouter.ai/meta/muse-wonder) | 1M | #7 htmlslides |  |
 | **$0.4525** | $3.00 | $15.00 | [Claude Sonnet 4.5](https://openrouter.ai/anthropic/claude-sonnet-4.5) | 1M | #39 fullstack | [Shipping a SwiftUI App with AI: Where It Shines and Where It Crashes](https://spectracodeai.com/articles/shipping-a-swiftui-app-with-ai-where-it-shines-and-where-it.html) |
 | **$0.4525** | $3.00 | $15.00 | [Claude Sonnet 4.6](https://openrouter.ai/anthropic/claude-sonnet-4.6) | 1M | #7 godotgamedev |  |
@@ -160,7 +160,7 @@ take our word for it. A rank without its category is unverifiable.
 | — | $0.60 | $1.80 | [MiniMax M2.7](https://openrouter.ai/minimax/minimax-m2.7) | 196K | #45 pdf | [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html) |
 | — | $0.60 | $3.00 | [Kimi K2.5](https://openrouter.ai/moonshotai/kimi-k2.5) | 262K | #8 godotgamedev |  |
 | — | $0.325 | $1.95 | [Qwen3.6 Plus](https://openrouter.ai/qwen/qwen3.6-plus) | 1M | #28 pdf |  |
-| — | $0.23 | $0.92 | [Qwen3.7 Plus](https://openrouter.ai/qwen/qwen3.7-plus:batch) `batch` | 262K | #31 pdf |  |
+| — | $0.23 | $0.92 | [Qwen3.7 Plus](https://openrouter.ai/qwen/qwen3.7-plus:batch) `batch` | 262K | #35 pdf |  |
 
 **33 of these 108 have a write-up behind them.**
 The empty cells are not an oversight — they are the models nobody
@@ -195,5 +195,5 @@ Neither is our measurement, and both move — the date above is when
 this copy was last read, not when you are reading it.*
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Coding-agent model prices, next to their agent-arena rank", "description": "List price per million tokens for 108 models that have been ranked in an agent category of the Design Arena, with the context window, the best rank each one holds and the category it holds it in. Read from OpenRouter's public model catalog on 2026-12-01.", "url": "https://spectracodeai.com/prices.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["LLM pricing", "AI coding agents", "token costs", "model comparison", "cost per million tokens"], "variableMeasured": ["input price per million tokens", "output price per million tokens", "context window", "agent arena rank"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv"}], "isBasedOn": "https://openrouter.ai/models", "dateModified": "2026-12-01"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Coding-agent model prices, next to their agent-arena rank", "description": "List price per million tokens for 108 models that have been ranked in an agent category of the Design Arena, with the context window, the best rank each one holds and the category it holds it in. Read from OpenRouter's public model catalog on 2026-12-02.", "url": "https://spectracodeai.com/prices.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["LLM pricing", "AI coding agents", "token costs", "model comparison", "cost per million tokens"], "variableMeasured": ["input price per million tokens", "output price per million tokens", "context window", "agent arena rank"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv"}], "isBasedOn": "https://openrouter.ai/models", "dateModified": "2026-12-02"}
 </script>
