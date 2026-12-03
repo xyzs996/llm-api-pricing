@@ -91,11 +91,11 @@ Chinese AI agent tools have revolutionized token accessibility, offering indepen
 - [How to Turn the Workflows You Won't Document Into Agent Skills](how-to-turn-the-workflows-you-won-t-document-into-agent.md)
 - [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](1-6-billion-free-tokens-is-a-compression-ratio-not-a.md)
 
-[All 84 write-ups](../README.md)
+[All 85 write-ups](../README.md)
 
-The 19 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1041 more, as JSON and CSV.
+The 19 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1095 more, as JSON and CSV.
 
-Topics: [Automation Systems](../topics/automation-systems.md) · [Token Optimization](../topics/token-optimization.md) · [Chinese AI](../topics/chinese-ai.md) · [Cost Savings](../topics/cost-savings.md)
+Topics: [Automation Systems](../topics/automation-systems.md) · [Token Optimization](../topics/token-optimization.md) · [Cost Savings](../topics/cost-savings.md) · [Chinese AI](../topics/chinese-ai.md)
 
 
 ---

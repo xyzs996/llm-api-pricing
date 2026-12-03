@@ -1,6 +1,6 @@
 # AI Agents
 
-6 of the 84 write-ups here are tagged AI Agents. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+6 of the 85 write-ups here are tagged AI Agents. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **40%** — 40% of review tasks needed manual backfill, costing about 15 extra minutes each time. [→](../articles/your-ai-didn-t-misread-your-code-by-accident-you-handed-it.md)
 - **1,000 tokens** — Its original system prompt and tool descriptions came to under 1,000 tokens. [→](../articles/your-ai-didn-t-misread-your-code-by-accident-you-handed-it.md)
 
-[All figures, 1060 rows](../figures.md)
+[All figures, 1114 rows](../figures.md)
 
 ## The write-ups
 
@@ -55,7 +55,7 @@ One developer logged token consumption across the first three days of an agent-d
 
 ---
 
-[All 84 write-ups](../README.md)
+[All 85 write-ups](../README.md)
 
 ---
 

@@ -81,9 +81,9 @@ What you can act on today is narrower and better supported. Count what your last
 - [Your Channel Report Is Lying — 107 Signups, 0 Paying Customers](your-channel-report-is-lying-107-signups-0-paying-customers.md)
 - [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 
-[All 84 write-ups](../README.md)
+[All 85 write-ups](../README.md)
 
-The 13 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1047 more, as JSON and CSV.
+The 13 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1101 more, as JSON and CSV.
 
 Topics: [SaaS Business](../topics/saas-business.md) · [Startup Strategy](../topics/startup-strategy.md)
 

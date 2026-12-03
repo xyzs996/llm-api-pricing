@@ -4,8 +4,16 @@
   <id>https://spectracodeai.com/</id>
   <link href="https://spectracodeai.com/"/>
   <link rel="self" href="https://spectracodeai.com/feed.xml"/>
-  <updated>2026-12-01T09:18:00Z</updated>
+  <updated>2026-12-03T07:20:00Z</updated>
   <author><name>xyzs996</name></author>
+  <entry>
+    <title>GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks</title>
+    <link href="https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html"/>
+    <id>https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html</id>
+    <updated>2026-12-03T07:20:00Z</updated>
+    <published>2026-12-03T07:20:00Z</published>
+    <summary>Same batch of ReactBench tasks.</summary>
+  </entry>
   <entry>
     <title>We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.</title>
     <link href="https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.html"/>

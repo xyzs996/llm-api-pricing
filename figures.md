@@ -1,6 +1,6 @@
 # Every figure we published, with the sentence it came from
 
-1060 figures pulled out of 84 write-ups in
+1114 figures pulled out of 85 write-ups in
 [llm-api-pricing](https://github.com/xyzs996/llm-api-pricing) — prices, percentages, multiples, token counts and durations, each
 with the full sentence it appeared in and a link to the piece.
 
@@ -88,6 +88,67 @@ Published 2026-08-07. Originally published on Medium; [the copy here](https://sp
 | `35%` | percent | The GNM Head tool, with its 636 adjustable parameters, enables real-time expression and posture control via MediaPipe, resulting in a 35% increase in user retention. |
 | `5 minutes` | duration | The combination of WorkBuddy and BrowserAct allows developers to generate competitor price lists in just 5 minutes, proving useful for individual sellers and product selectors. |
 | `35%` | percent | The ATOM camera system, tracking 34 key points and analyzing joint angles, provides more specific fitness feedback than existing applications, leading to a 35% increase in user retention. |
+
+## [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html)
+
+Published 2026-12-03.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `$1.43` per run | price | GPT 5.6 Sol: $1.43 per run, 43.1% Pass@1. |
+| `43.1%` | percent | GPT 5.6 Sol: $1.43 per run, 43.1% Pass@1. |
+| `$9.05` per run | price | Fable 5: $9.05 per run, 41.2% Pass@1. |
+| `41.2%` | percent | Fable 5: $9.05 per run, 41.2% Pass@1. |
+| `60%` | percent | The advice worth following here is to stop pricing tokens and start pricing completed acceptable tasks — because a cheap sticker price and a long reasoning chain can eat most of a 60% headline gap. |
+| `$9.05` | price | Fable 5 at $9.05 and 41.2% works out to about $21.97. |
+| `41.2%` | percent | Fable 5 at $9.05 and 41.2% works out to about $21.97. |
+| `$21.97` | price | Fable 5 at $9.05 and 41.2% works out to about $21.97. |
+| `$1` per million tokens | price | Because per-million-token pricing is the least informative number in the entire market, the high-end tier — GLM5.2, Qwen3.7 Max and friends — sits around $1 per million tokens, roughly 5x the low-end tier, with inference gross margins of 10–20%, which is the kind of figure that tells you far less than it seems to about what you actually get for the money you spend. |
+| `5x` | multiple | Because per-million-token pricing is the least informative number in the entire market, the high-end tier — GLM5.2, Qwen3.7 Max and friends — sits around $1 per million tokens, roughly 5x the low-end tier, with inference gross margins of 10–20%, which is the kind of figure that tells you far less than it seems to about what you actually get for the money you spend. |
+| `20%` | percent | Because per-million-token pricing is the least informative number in the entire market, the high-end tier — GLM5.2, Qwen3.7 Max and friends — sits around $1 per million tokens, roughly 5x the low-end tier, with inference gross margins of 10–20%, which is the kind of figure that tells you far less than it seems to about what you actually get for the money you spend. |
+| `25%` | percent | US frontier models run 10–25% of that price band and still hold positive margin. |
+| `$3` | price | A useful cross-check: Kimi K3's API pricing is $3 in / $15 out per million tokens against Fable 5's $10 / $50 — about 30% of the cost — with an intelligence index of 59.7 versus 62.1. |
+| `$15` | price | A useful cross-check: Kimi K3's API pricing is $3 in / $15 out per million tokens against Fable 5's $10 / $50 — about 30% of the cost — with an intelligence index of 59.7 versus 62.1. |
+| `$10` | price | A useful cross-check: Kimi K3's API pricing is $3 in / $15 out per million tokens against Fable 5's $10 / $50 — about 30% of the cost — with an intelligence index of 59.7 versus 62.1. |
+| `$50` | price | A useful cross-check: Kimi K3's API pricing is $3 in / $15 out per million tokens against Fable 5's $10 / $50 — about 30% of the cost — with an intelligence index of 59.7 versus 62.1. |
+| `30%` | percent | A useful cross-check: Kimi K3's API pricing is $3 in / $15 out per million tokens against Fable 5's $10 / $50 — about 30% of the cost — with an intelligence index of 59.7 versus 62.1. |
+| `50x` | multiple | K3's output price is 100 yuan per million tokens, 50x DeepSeek V4 Flash. |
+| `$0.028` per million tokens | price | DeepSeek V4 Flash runs $0.028 per million tokens, and those are not the same product, but they're both on your shortlist if you're trying to ship a React feature on a budget, and no leaderboard ranks them against each other, which means you have to weigh the two on your own terms rather than by any published comparison. |
+| `33.2%` | percent | On AutomationBench's cross-application workflow test, GPT-6 Sol (xhigh reasoning) scored 33.2% against Claude Opus 5's 26.9% — and cost 9% as much per task. |
+| `26.9%` | percent | On AutomationBench's cross-application workflow test, GPT-6 Sol (xhigh reasoning) scored 33.2% against Claude Opus 5's 26.9% — and cost 9% as much per task. |
+| `9%` | percent | On AutomationBench's cross-application workflow test, GPT-6 Sol (xhigh reasoning) scored 33.2% against Claude Opus 5's 26.9% — and cost 9% as much per task. |
+| `9%` | percent | The 9% cost figure seems off to me. |
+| `$2` per million input tokens | price | GPT-6.1 Sol bills $2 per million input tokens and $10 per million output; GPT-6 Astra bills $10 and $50. |
+| `$10` per million | price | GPT-6.1 Sol bills $2 per million input tokens and $10 per million output; GPT-6 Astra bills $10 and $50. |
+| `$50` | price | GPT-6.1 Sol bills $2 per million input tokens and $10 per million output; GPT-6 Astra bills $10 and $50. |
+| `5x` | multiple | That's a 5x spread on the same vendor's menu, and it says nothing about which one finishes your task in fewer attempts. |
+| `65.3%` | percent | 65.3% of Write React tasks passed React Doctor but failed the behavior tests. |
+| `60.8%` | percent | 60.8% of Fix React tasks passed the functional tests but failed React Doctor. |
+| `77.5%` | percent | One is "looks fine, logic is wrong." The other is "behaves correctly, quality is unacceptable." React Doctor's own statistic: 77.5% of introduced code carries bugs or security issues. |
+| `77.5%` | percent | The 77.5% figure wins me over. |
+| `60%` | percent | A 60% price gap sounds decisive until the cheap model thinks longer, emits longer chains, and needs more rounds — at which point consumption eats most of the difference. |
+| `300M tokens` | tokens | One shopping-mall run is roughly 200–300M tokens, or $1,000–$1,500 per model at GPT 5.5 pricing, which is why the next comparison set is limited to OpenRouter endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. |
+| `$1,000` | price | One shopping-mall run is roughly 200–300M tokens, or $1,000–$1,500 per model at GPT 5.5 pricing, which is why the next comparison set is limited to OpenRouter endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. |
+| `$1,500` | price | One shopping-mall run is roughly 200–300M tokens, or $1,000–$1,500 per model at GPT 5.5 pricing, which is why the next comparison set is limited to OpenRouter endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. |
+| `$0.25` per million tokens | price | One shopping-mall run is roughly 200–300M tokens, or $1,000–$1,500 per model at GPT 5.5 pricing, which is why the next comparison set is limited to OpenRouter endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. |
+| `60 seconds` | duration | Local runs don't escape the ledger either: a cold-loaded Gemma model failed after about 60 seconds under OpenClaw's default idleTimeout, and setting agents.defaults.llm.idleTimeoutSeconds to 300 fixed it. |
+| `$0.06` per million tokens | price | The low end — MiniMax M3 at $0.06–0.2 per million tokens — buys you attempts. |
+| `70%` | percent | 60–70% of MiniMax's revenue comes from overseas, which tells you the strategy is volume, not margin. |
+| `2x` | multiple | And watch the clock: DeepSeek introduced peak/off-peak pricing for the V4 series in mid-July, with peak rates at 2x off-peak. |
+| `$9.05` per run | price | But Fable 5's $9.05 per run at 41.2% is hard to defend on its own numbers. |
+| `41.2%` | percent | But Fable 5's $9.05 per run at 41.2% is hard to defend on its own numbers. |
+| `41.2%` | percent | You're paying for fewer reworks, not for cheap runs, and at 41.2% the reworks are still the majority of your attempts. |
+| `41.2%` | percent | The 41.2% doesn't convince me. |
+| `41.2%` | percent | "More expensive means more reliable" is simply false on this task set, and anyone selling you Fable 5 on quality grounds owes you a number better than 41.2%. |
+| `43.1%` | percent | First, 43.1% means more than half your runs fail. |
+| `$1.43` per task | price | If your team plans capacity at $1.43 a task, you're off by more than half. |
+| `77.5%` | percent | With 77.5% of introduced code carrying bugs or security issues, and 60.8% of Fix tasks passing functional tests while failing React Doctor, you need both checks in your pipeline. |
+| `60.8%` | percent | With 77.5% of introduced code carrying bugs or security issues, and 60.8% of Fix tasks passing functional tests while failing React Doctor, you need both checks in your pipeline. |
+| `2x` | multiple | And if you're running DeepSeek series during peak windows at 2x, redo the math with the real clock in it. |
+| `43.1%` | percent | Until someone checks the original leaderboard, treat 43.1% / 41.2% and $1.43 / $9.05 as claims to verify, not as first-hand data. |
+| `41.2%` | percent | Until someone checks the original leaderboard, treat 43.1% / 41.2% and $1.43 / $9.05 as claims to verify, not as first-hand data. |
+| `$1.43` | price | Until someone checks the original leaderboard, treat 43.1% / 41.2% and $1.43 / $9.05 as claims to verify, not as first-hand data. |
+| `$9.05` | price | Until someone checks the original leaderboard, treat 43.1% / 41.2% and $1.43 / $9.05 as claims to verify, not as first-hand data. |
 
 ## [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.html)
 
@@ -1703,5 +1764,5 @@ Published 2026-08-05.
 | `3 weeks` | duration | Version your skills like software. treats AI skills as packages with rollback and permission control, which is the difference between a team that can undo a bad change and a team whose output quality quietly degrades because somebody edited a prompt in place 3 weeks ago. |
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1060 figures pulled out of 84 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-01", "dateModified": "2026-12-01"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1114 figures pulled out of 85 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-03", "dateModified": "2026-12-03"}
 </script>

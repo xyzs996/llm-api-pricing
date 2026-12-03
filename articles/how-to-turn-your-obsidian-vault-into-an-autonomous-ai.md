@@ -65,11 +65,11 @@ Skip this entirely if what you want is income that arrives on a schedule. Freela
 - [Stop Chatting With AI: How I Use /loop and /hook to Automate My Indie Dev Workflow](stop-chatting-with-ai-how-i-use-loop-and-hook-to-automate.md)
 - [The Cost-Effective Guide to Using Open Code Review for AI Programming Tools](the-cost-effective-guide-to-using-open-code-review-for-ai.md)
 
-[All 84 write-ups](../README.md)
+[All 85 write-ups](../README.md)
 
-The 2 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1058 more, as JSON and CSV.
+The 2 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1112 more, as JSON and CSV.
 
-Topics: [SaaS Business](../topics/saas-business.md) · [AI Features](../topics/ai-features.md) · [Cost Savings](../topics/cost-savings.md)
+Topics: [SaaS Business](../topics/saas-business.md) · [Cost Savings](../topics/cost-savings.md) · [AI Features](../topics/ai-features.md)
 
 
 ---

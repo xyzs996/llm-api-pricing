@@ -95,9 +95,9 @@ The people I'd actively talk out of this are the ones looking for a way to get p
 - [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 - [The Hidden Cost of AI Automation: Turning Human Instincts into Rules](the-hidden-cost-of-ai-automation-turning-human-instincts.md)
 
-[All 84 write-ups](../README.md)
+[All 85 write-ups](../README.md)
 
-The 16 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1044 more, as JSON and CSV.
+The 16 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1098 more, as JSON and CSV.
 
 Topics: [SaaS Business](../topics/saas-business.md) · [Revenue Growth](../topics/revenue-growth.md) · [Startup Strategy](../topics/startup-strategy.md)
 

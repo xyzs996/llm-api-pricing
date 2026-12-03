@@ -83,9 +83,9 @@ So the first column of your selection checklist shouldn't be the model name. It 
 - [The Cheap Model Is 50x Cheaper Until It Gets Banned: Real Per-Token Costs vs. What Actually Breaks](the-cheap-model-is-50x-cheaper-until-it-gets-banned-real.md)
 - [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](1-6-billion-free-tokens-is-a-compression-ratio-not-a.md)
 
-[All 84 write-ups](../README.md)
+[All 85 write-ups](../README.md)
 
-The 32 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1028 more, as JSON and CSV.
+The 32 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1082 more, as JSON and CSV.
 
 Topics: [Token Optimization](../topics/token-optimization.md) · [Cost Savings](../topics/cost-savings.md) · [AI Agents](../topics/ai-agents.md)
 

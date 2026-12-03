@@ -91,9 +91,9 @@ Three steps gets you correlation. To get causality you have to talk to paying cu
 - [Charge Per Conversation, Not Per Seat: The Billing Model Behind AI Support](charge-per-conversation-not-per-seat-the-billing-model.md)
 - [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 
-[All 84 write-ups](../README.md)
+[All 85 write-ups](../README.md)
 
-The 21 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1039 more, as JSON and CSV.
+The 21 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1093 more, as JSON and CSV.
 
 Topics: [SaaS Business](../topics/saas-business.md) · [Revenue Growth](../topics/revenue-growth.md)
 
