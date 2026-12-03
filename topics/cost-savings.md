@@ -33,7 +33,7 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 Same batch of ReactBench tasks.
 
-[telegra.ph](https://telegra.ph/GPT-56-Sol-Costs-143-per-Run-Fable-5-Costs-905--and-Neither-Clears-50-on-Real-React-Tasks-12-03)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/104) · [telegra.ph](https://telegra.ph/GPT-56-Sol-Costs-143-per-Run-Fable-5-Costs-905--and-Neither-Clears-50-on-Real-React-Tasks-12-03)
 
 ### [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](../articles/same-model-230x-the-price-how-provider-routing-quietly.md)
 

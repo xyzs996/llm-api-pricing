@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/104) — that copy has a reply box under it, and this one does not.*
+
 Same batch of ReactBench tasks. GPT 5.6 Sol: $1.43 per run, 43.1% Pass@1. Fable 5: $9.05 per run, 41.2% Pass@1. Neither one clears half.
 
 That's the whole comparison in two lines, and it's the comparison almost nobody runs. Leaderboards give you a pass rate. Pricing pages give you a per-token number, but neither that number nor the pass rate a leaderboard hands you tells you what it costs to get one task you'd actually accept, which is the only number that shows up on your invoice at the end of the month. The advice worth following here is to stop pricing tokens and start pricing *completed acceptable tasks* — because a cheap sticker price and a long reasoning chain can eat most of a 60% headline gap.
@@ -110,6 +112,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** What's your own rework coefficient — the share of ReactBench-style passes you'd actually merge? Reply with one word (a percentage) in the reply, from memory of your last project. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/104).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Fgpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md). One required field, and the page you came from is already filled
