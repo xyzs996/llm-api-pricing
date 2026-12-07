@@ -71,7 +71,7 @@ That trade is usually worth making, and it is worth making deliberately. Start w
 - [How Chinese AI Agent Tools Leverage 1.6 Billion Free Tokens](how-chinese-ai-agent-tools-leverage-1-6-billion-free-tokens.md)
 - [The DeepSeek Quota Math Nobody Publishes: $10/Month, Peak-Hour Doubling, or a 3-Million-Yuan Server](the-deepseek-quota-math-nobody-publishes-10-month-peak-hour.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 6 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1108 more, as JSON and CSV.
 

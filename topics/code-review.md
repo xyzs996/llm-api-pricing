@@ -1,6 +1,6 @@
 # Code Review
 
-7 of the 85 write-ups here are tagged Code Review. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+7 of the 86 write-ups here are tagged Code Review. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -61,7 +61,7 @@ Fable 5, the cheapest option at $9.05 per run, delivers only 41.2% accuracy in R
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

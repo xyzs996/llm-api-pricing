@@ -1,6 +1,6 @@
 # Cost Savings
 
-9 of the 85 write-ups here are tagged Cost Savings. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+9 of the 86 write-ups here are tagged Cost Savings. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -73,7 +73,7 @@ OmniRoute aggregates 237 providers and advertises roughly 1.6 billion free token
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

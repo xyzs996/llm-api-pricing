@@ -69,7 +69,7 @@ You can take this even further by formalizing your upfront context. One develope
 - [DeepSeek's Peak-Hour Price Is Double — How to Schedule Your Batch Agent Jobs Around It](deepseek-s-peak-hour-price-is-double-how-to-schedule-your.md)
 - [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 8 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1106 more, as JSON and CSV.
 

@@ -1,6 +1,6 @@
 # SEO
 
-3 of the 85 write-ups here are tagged SEO. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+3 of the 86 write-ups here are tagged SEO. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -35,7 +35,7 @@ StoryShort hit $22,000 a month in its first three months.
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

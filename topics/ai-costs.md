@@ -1,6 +1,6 @@
 # AI Costs
 
-9 of the 85 write-ups here are tagged AI Costs. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+9 of the 86 write-ups here are tagged AI Costs. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -73,7 +73,7 @@ A specialized code review agent beat Claude Code on accuracy across 200 real pul
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

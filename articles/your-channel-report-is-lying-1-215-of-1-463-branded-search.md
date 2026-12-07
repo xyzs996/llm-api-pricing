@@ -83,7 +83,7 @@ One of them is right.
 - [A 30-Line Script, 200 Users, and a Niche Nobody Wanted](a-30-line-script-200-users-and-a-niche-nobody-wanted.md)
 - [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 18 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1096 more, as JSON and CSV.
 

@@ -126,7 +126,7 @@ Independent developers can validate product demand quickly by creating a Minimum
 - [Stop Building Custom AI Agents: How to Earn $63K/Month with Micro-Automation](stop-building-custom-ai-agents-how-to-earn-63k-month-with.md)
 - [Building High-Income Single-Page Tool Sites via SEO](building-high-income-single-page-tool-sites-via-seo.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 11 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1103 more, as JSON and CSV.
 

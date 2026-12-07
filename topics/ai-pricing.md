@@ -1,6 +1,6 @@
 # AI Pricing
 
-3 of the 85 write-ups here are tagged AI Pricing. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+3 of the 86 write-ups here are tagged AI Pricing. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -35,7 +35,7 @@ Microsoft's evaluation of Kimi K3 landed on a number that should change how you 
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

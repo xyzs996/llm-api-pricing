@@ -97,7 +97,7 @@ Run twenty of your own tickets through both. Divide by what you'd actually merge
 - [DeepSeek's Peak-Hour Price Is Double — How to Schedule Your Batch Agent Jobs Around It](deepseek-s-peak-hour-price-is-double-how-to-schedule-your.md)
 - [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 54 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1060 more, as JSON and CSV.
 

@@ -1,6 +1,6 @@
 # Automation
 
-4 of the 85 write-ups here are tagged Automation. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+4 of the 86 write-ups here are tagged Automation. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -42,7 +42,7 @@ The most honest numbers I have seen attached to an AI side hustle are small enou
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

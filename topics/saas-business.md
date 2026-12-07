@@ -1,6 +1,6 @@
 # SaaS Business
 
-17 of the 85 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+17 of the 86 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -121,7 +121,7 @@ Two brothers ran a single short-video account until one piece of content took of
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

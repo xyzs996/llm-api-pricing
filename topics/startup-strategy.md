@@ -1,6 +1,6 @@
 # Startup Strategy
 
-4 of the 85 write-ups here are tagged Startup Strategy. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+4 of the 86 write-ups here are tagged Startup Strategy. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -43,7 +43,7 @@ This guide is for solo developers or small teams who’ve hit the wall with AI a
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

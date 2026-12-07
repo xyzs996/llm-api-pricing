@@ -87,7 +87,7 @@ That last habit is the one I'd argue matters most, and it is the one nobody sets
 - [One Person, 8 AI Agents, 3,000 Baseball Caps in Two Months](one-person-8-ai-agents-3-000-baseball-caps-in-two-months.md)
 - [The Cost-Effective Guide to Using Open Code Review for AI Programming Tools](the-cost-effective-guide-to-using-open-code-review-for-ai.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 6 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1108 more, as JSON and CSV.
 

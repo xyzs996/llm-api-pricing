@@ -1,6 +1,6 @@
 # Artificial Intelligence
 
-13 of the 85 write-ups here are tagged Artificial Intelligence. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+13 of the 86 write-ups here are tagged Artificial Intelligence. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -97,7 +97,7 @@ The competition among model vendors used to be argued in benchmark scores, and i
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # Chinese AI
 
-8 of the 85 write-ups here are tagged Chinese AI. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+8 of the 86 write-ups here are tagged Chinese AI. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -67,7 +67,7 @@ A monthly report that used to take four hours now takes a few minutes.
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

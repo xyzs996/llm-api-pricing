@@ -4,8 +4,16 @@
   <id>https://spectracodeai.com/</id>
   <link href="https://spectracodeai.com/"/>
   <link rel="self" href="https://spectracodeai.com/feed.xml"/>
-  <updated>2026-12-03T07:20:00Z</updated>
+  <updated>2026-12-07T11:25:00Z</updated>
   <author><name>xyzs996</name></author>
+  <entry>
+    <title>Your CLAUDE.md Can't Stop `git push --force`. A Hook Can — If You Exit 2</title>
+    <link href="https://spectracodeai.com/articles/your-claude-md-can-t-stop-git-push-force-a-hook-can-if-you.html"/>
+    <id>https://spectracodeai.com/articles/your-claude-md-can-t-stop-git-push-force-a-hook-can-if-you.html</id>
+    <updated>2026-12-07T11:25:00Z</updated>
+    <published>2026-12-07T11:25:00Z</published>
+    <summary>On October 30, 2026, a developer posted a writeup in r/ClaudeAI about moving his project rules out of CLAUDE.md and into bash scripts sitting under `.claude/hooks`.</summary>
+  </entry>
   <entry>
     <title>GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks</title>
     <link href="https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html"/>

@@ -1,6 +1,6 @@
 # Token Optimization
 
-11 of the 85 write-ups here are tagged Token Optimization. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+11 of the 86 write-ups here are tagged Token Optimization. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -85,7 +85,7 @@ In July 2026, while indie developers building AI coding products full-time watch
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

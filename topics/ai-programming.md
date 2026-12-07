@@ -1,6 +1,6 @@
 # AI Programming
 
-15 of the 85 write-ups here are tagged AI Programming. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+16 of the 86 write-ups here are tagged AI Programming. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -16,6 +16,12 @@
 [All figures, 1114 rows](../figures.md)
 
 ## The write-ups
+
+### [Your CLAUDE.md Can't Stop `git push --force`. A Hook Can — If You Exit 2](../articles/your-claude-md-can-t-stop-git-push-force-a-hook-can-if-you.md)
+
+On October 30, 2026, a developer posted a writeup in r/ClaudeAI about moving his project rules out of CLAUDE.md and into bash scripts sitting under `.claude/hooks`.
+
+[telegra.ph](https://telegra.ph/Your-CLAUDEmd-Cant-Stop-git-push---force-A-Hook-Can--If-You-Exit-2-12-07)
 
 ### [DeepSeek's Peak-Hour Price Is Double — How to Schedule Your Batch Agent Jobs Around It](../articles/deepseek-s-peak-hour-price-is-double-how-to-schedule-your.md)
 
@@ -109,7 +115,7 @@ One developer logged token consumption across the first three days of an agent-d
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

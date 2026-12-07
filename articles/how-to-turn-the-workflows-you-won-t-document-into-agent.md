@@ -112,7 +112,7 @@ AI Agents · Indie Hackers · Automation · Developer Productivity · Workflow �
 - [How to Turn Your Obsidian Vault Into an Autonomous AI Research Agent](how-to-turn-your-obsidian-vault-into-an-autonomous-ai.md)
 - [Best Practices for AI Agent Skill Management](best-practices-for-ai-agent-skill-management.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 12 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1102 more, as JSON and CSV.
 

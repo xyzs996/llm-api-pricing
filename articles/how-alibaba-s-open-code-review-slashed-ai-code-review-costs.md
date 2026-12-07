@@ -69,7 +69,7 @@ For you, the independent developer, the takeaway is clear: stop paying for bloat
 - [Why Stripping 80% of System Prompts Actually Improved Claude Code's Performance](why-stripping-80-of-system-prompts-actually-improved-claude.md)
 - [Running DeepSeek V4-Pro Inside Claude Code: A Cost-and-Failure Checklist for Cheap Chinese Coding Models](running-deepseek-v4-pro-inside-claude-code-a-cost-and.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 4 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1110 more, as JSON and CSV.
 

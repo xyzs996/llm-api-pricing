@@ -7,19 +7,19 @@
 > 110 models · re-read from OpenRouter every day · no signup · CC BY 4.0
 
 Two things: a price table re-read from OpenRouter's catalog every day, and
-85 write-ups on what those bills looked like in production.
+86 write-ups on what those bills looked like in production.
 
 ## What the agent models cost (110 models)
 
 A coding agent re-reads its context every step, so **95.6% of the tokens
 it sends are cache reads**. Repriced at that mix, the list input price every other table sorts by overstates the bill by a
-median **6.5×** (0.3×–18.4×). Read **2026-12-06**; the three cheapest *to run*:
+median **6.5×** (0.3×–18.4×). Read **2026-12-07**; the three cheapest *to run*:
 
 | $ / 1M at agent mix | $ cache read | $ in | $ out | Model | Best agents rank |
 | --- | --- | --- | --- | --- | --- |
 | **$0.0024** | $0.001 | $0.02 | $0.20 | DeepSeek V4.1 Flash 1017 | #8 spreadsheet |
 | **$0.0046** | $0.0029 | $0.035 | $0.149 | DeepSeek V4.1 Flash 1017 `batch` | #8 spreadsheet |
-| **$0.0075** | $0.005 | $0.05 | $0.25 | Claude Haiku 5.5 `batch` | #20 codetovideo |
+| **$0.0075** | $0.005 | $0.05 | $0.25 | Claude Haiku 5.5 `batch` | #19 spreadsheet |
 
 [All 110 models](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 
@@ -69,7 +69,7 @@ with AI assistance.
 
 ## The figures, as data (1114 rows)
 
-Every figure published across the 85 write-ups —
+Every figure published across the 86 write-ups —
 prices, percentages, multiples, token counts and durations — pulled into one table. Each row carries
 the **full sentence it came from** and a link to the piece, so
 you can check it without reading all of them.
@@ -155,7 +155,7 @@ write-ups land there first.
 
 **By provider.** [Claude](providers/claude.md) (72) · [DeepSeek](providers/deepseek.md) (69) · [GLM](providers/glm.md) (36) · [Fable 5](providers/fable-5.md) (24) · [GPT-5.6](providers/gpt-5-6.md) (22) · [Gemini](providers/gemini.md) (22) · [Kimi](providers/kimi.md) (20) · [OpenAI](providers/openai.md) (18) · [WorkBuddy](providers/workbuddy.md) (14) · [BrowserAct](providers/browseract.md) (12) · [Klarna](providers/klarna.md) (12) · [ChatGPT](providers/chatgpt.md) (11) · [Codex](providers/codex.md) (11) · [MiniMax](providers/minimax.md) (7) · [GPT-5](providers/gpt-5.md) (6) — prices where there are prices, and every figure whose sentence names it, with the date.
 
-**By topic.** [Indie Development](topics/indie-development.md) (18) · [SaaS Business](topics/saas-business.md) (17) · [Automation Systems](topics/automation-systems.md) (16) · [AI Programming](topics/ai-programming.md) (15) · [Artificial Intelligence](topics/artificial-intelligence.md) (13) · [AI](topics/ai.md) (12) · [Niche Market](topics/niche-market.md) (11) · [Productivity](topics/productivity.md) (11) · [Token Optimization](topics/token-optimization.md) (11) · [AI Costs](topics/ai-costs.md) (9) · [AI Implementation](topics/ai-implementation.md) (9) · [Cost Savings](topics/cost-savings.md) (9) · [Development Tools](topics/development-tools.md) (9) · [AI Features](topics/ai-features.md) (8) · [Chinese AI](topics/chinese-ai.md) (8) · [Software Development](topics/software-development.md) (8) · [Code Review](topics/code-review.md) (7) · [Developer Productivity](topics/developer-productivity.md) (7) · [Revenue Growth](topics/revenue-growth.md) (7) · [AI Agents](topics/ai-agents.md) (6) · [AI Automation](topics/ai-automation.md) (5) · [LLM](topics/llm.md) (5) · [AI Tools](topics/ai-tools.md) (4) · [Automation](topics/automation.md) (4) · [Indie Developer](topics/indie-developer.md) (4) · [Micro SaaS](topics/micro-saas.md) (4) · [Startup Strategy](topics/startup-strategy.md) (4) · [AI Pricing](topics/ai-pricing.md) (3) · [Enterprise Automation](topics/enterprise-automation.md) (3) · [Programming](topics/programming.md) (3) · [SEO](topics/seo.md) (3)
+**By topic.** [Indie Development](topics/indie-development.md) (18) · [SaaS Business](topics/saas-business.md) (17) · [AI Programming](topics/ai-programming.md) (16) · [Automation Systems](topics/automation-systems.md) (16) · [Artificial Intelligence](topics/artificial-intelligence.md) (13) · [AI](topics/ai.md) (12) · [Niche Market](topics/niche-market.md) (11) · [Productivity](topics/productivity.md) (11) · [Token Optimization](topics/token-optimization.md) (11) · [AI Costs](topics/ai-costs.md) (9) · [AI Implementation](topics/ai-implementation.md) (9) · [Cost Savings](topics/cost-savings.md) (9) · [Development Tools](topics/development-tools.md) (9) · [AI Features](topics/ai-features.md) (8) · [Chinese AI](topics/chinese-ai.md) (8) · [Software Development](topics/software-development.md) (8) · [AI Agents](topics/ai-agents.md) (7) · [Code Review](topics/code-review.md) (7) · [Developer Productivity](topics/developer-productivity.md) (7) · [Revenue Growth](topics/revenue-growth.md) (7) · [AI Automation](topics/ai-automation.md) (5) · [LLM](topics/llm.md) (5) · [AI Tools](topics/ai-tools.md) (4) · [Automation](topics/automation.md) (4) · [Indie Developer](topics/indie-developer.md) (4) · [Micro SaaS](topics/micro-saas.md) (4) · [Startup Strategy](topics/startup-strategy.md) (4) · [AI Pricing](topics/ai-pricing.md) (3) · [Enterprise Automation](topics/enterprise-automation.md) (3) · [Programming](topics/programming.md) (3) · [SEO](topics/seo.md) (3)
 
 ## The write-ups
 
@@ -170,6 +170,12 @@ Open Code Review is an open-source review tool built for AI-assisted development
 Chinese AI agent tools offer a game-changing strategy for independent developers to access a massive pool of 1.6 billion free tokens monthly.
 
 `Token Optimization` `Cost Savings` `Chinese AI` `Automation Systems` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/10) · [telegra.ph](https://telegra.ph/How-Chinese-AI-Agent-Tools-Leverage-16-Billion-Free-Tokens-08-19)
+
+### [Your CLAUDE.md Can't Stop `git push --force`. A Hook Can — If You Exit 2](articles/your-claude-md-can-t-stop-git-push-force-a-hook-can-if-you.md)
+
+On October 30, 2026, a developer posted a writeup in r/ClaudeAI about moving his project rules out of CLAUDE.md and into bash scripts sitting under `.claude/hooks`.
+
+`AI Agents` `Software Engineering` `AI Programming` `Secure Coding` · [telegra.ph](https://telegra.ph/Your-CLAUDEmd-Cant-Stop-git-push---force-A-Hook-Can--If-You-Exit-2-12-07)
 
 ### [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
 

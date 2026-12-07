@@ -102,7 +102,7 @@ Don't reuse any number here without re-checking the pricing page. The 09-08 test
 - [The Hidden Costs of AI Coding Tools: What English Developers Don't Know](the-hidden-costs-of-ai-coding-tools-what-english-developers.md)
 - [How a Multi-Agent AI System Made $7,600 in 7 Days for Under $100 in API Costs](how-a-multi-agent-ai-system-made-7-600-in-7-days-for-under.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 23 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1091 more, as JSON and CSV.
 

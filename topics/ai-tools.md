@@ -1,6 +1,6 @@
 # AI Tools
 
-4 of the 85 write-ups here are tagged AI Tools. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+4 of the 86 write-ups here are tagged AI Tools. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -43,7 +43,7 @@ You can build AI-generated local business websites, rent them to plumbers or den
 
 ---
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 ---
 

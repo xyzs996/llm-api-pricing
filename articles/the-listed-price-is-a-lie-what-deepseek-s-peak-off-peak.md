@@ -99,7 +99,7 @@ One caveat on the numbers above: the price figures here were captured across mar
 - [Bypass Codex Rate Limits: The Local Proxy Path to 70% Cost Savings](bypass-codex-rate-limits-the-local-proxy-path-to-70-cost.md)
 - [Token Optimization for Indie Developers' AI API Bills](token-optimization-for-indie-developers-ai-api-bills.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 31 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1083 more, as JSON and CSV.
 

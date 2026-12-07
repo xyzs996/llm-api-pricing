@@ -79,7 +79,7 @@ Keep the prompt small and the toolset tight. Put a wall between bash and your fi
 - [MonkeyCode: The Open-Source AI Coding Platform With 900 Million Free Tokens](monkeycode-the-open-source-ai-coding-platform-with-900.md)
 - [When the AI Picks for the Customer, You Become a Supplier](when-the-ai-picks-for-the-customer-you-become-a-supplier.md)
 
-[All 85 write-ups](../README.md)
+[All 86 write-ups](../README.md)
 
 The 4 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1110 more, as JSON and CSV.
 
