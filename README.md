@@ -175,7 +175,7 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 On October 30, 2026, a developer posted a writeup in r/ClaudeAI about moving his project rules out of CLAUDE.md and into bash scripts sitting under `.claude/hooks`.
 
-`AI Agents` `Software Engineering` `AI Programming` `Secure Coding` · [telegra.ph](https://telegra.ph/Your-CLAUDEmd-Cant-Stop-git-push---force-A-Hook-Can--If-You-Exit-2-12-07)
+`AI Agents` `Software Engineering` `AI Programming` `Secure Coding` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/105) · [telegra.ph](https://telegra.ph/Your-CLAUDEmd-Cant-Stop-git-push---force-A-Hook-Can--If-You-Exit-2-12-07)
 
 ### [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
 

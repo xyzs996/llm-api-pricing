@@ -21,7 +21,7 @@
 
 On October 30, 2026, a developer posted a writeup in r/ClaudeAI about moving his project rules out of CLAUDE.md and into bash scripts sitting under `.claude/hooks`.
 
-[telegra.ph](https://telegra.ph/Your-CLAUDEmd-Cant-Stop-git-push---force-A-Hook-Can--If-You-Exit-2-12-07)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/105) · [telegra.ph](https://telegra.ph/Your-CLAUDEmd-Cant-Stop-git-push---force-A-Hook-Can--If-You-Exit-2-12-07)
 
 ### [DeepSeek's Peak-Hour Price Is Double — How to Schedule Your Batch Agent Jobs Around It](../articles/deepseek-s-peak-hour-price-is-double-how-to-schedule-your.md)
 

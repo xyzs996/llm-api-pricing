@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/105) — that copy has a reply box under it, and this one does not.*
+
 On October 30, 2026, a developer posted a writeup in r/ClaudeAI about moving his project rules out of CLAUDE.md and into bash scripts sitting under `.claude/hooks`. The line that matters is halfway down and it is one sentence long: only `exit 2` blocks an action, while `exit 1` is a non-blocking error.
 
 He had been writing `exit 1`. He assumed the force-push guard was live. It wasn't. The script ran, said something, and the agent carried on with what it was doing.
@@ -100,6 +102,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** How many of your own `.claude/hooks` scripts currently use `exit 2` to block an action — reply with that number below. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/105).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Fyour-claude-md-can-t-stop-git-push-force-a-hook-can-if-you.md). One required field, and the page you came from is already filled
