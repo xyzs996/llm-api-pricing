@@ -8,13 +8,13 @@ Kumpulan data terbuka. Setiap angka dari 86 catatan lapangan — harga, persenta
 
 ## Berapa biaya model agent hari ini
 
-114 model yang masuk peringkat di salah satu kategori *agents* Design Arena, dengan **harga daftar** per juta token — bukan tagihan Anda: cache, batch, dan tiap penyedia menghitung berbeda. Dari katalog publik OpenRouter, terakhir dibaca 2026-12-12. Tiga termurah:
+114 model yang masuk peringkat di salah satu kategori *agents* Design Arena, dengan **harga daftar** per juta token — bukan tagihan Anda: cache, batch, dan tiap penyedia menghitung berbeda. Dari katalog publik OpenRouter, terakhir dibaca 2026-12-13. Tiga termurah:
 
 | $ in / 1M | $ out / 1M | Model | Best agents rank |
 | --- | --- | --- | --- |
-| $0.007 | $5.80 | GLM 5.2 | #9 agenticgamedev |
-| $0.023 | $0.068 | GLM 5.3 Flash `batch` | #29 pdf |
+| $0.023 | $0.068 | GLM 5.3 Flash `batch` | #28 pdf |
 | $0.035 | $0.149 | DeepSeek V4.1 Flash 1017 `batch` | #9 spreadsheet |
+| $0.05 | $0.25 | Claude Haiku 5.5 `batch` | #20 spreadsheet |
 
 [Seluruh 114 model](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 

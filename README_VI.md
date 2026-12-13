@@ -8,13 +8,13 @@ Một bộ dữ liệu mở. Mọi con số xuất hiện trong 86 ghi chép th�
 
 ## Hôm nay chạy agent tốn bao nhiêu
 
-114 mô hình được xếp hạng trong một hạng mục *agents* của Design Arena, kèm **giá niêm yết** cho mỗi triệu token — không phải hóa đơn của bạn: cache, batch và từng nhà cung cấp tính khác nhau. Lấy từ danh mục công khai của OpenRouter, đọc lần cuối ngày 2026-12-12. Ba mô hình rẻ nhất:
+114 mô hình được xếp hạng trong một hạng mục *agents* của Design Arena, kèm **giá niêm yết** cho mỗi triệu token — không phải hóa đơn của bạn: cache, batch và từng nhà cung cấp tính khác nhau. Lấy từ danh mục công khai của OpenRouter, đọc lần cuối ngày 2026-12-13. Ba mô hình rẻ nhất:
 
 | $ in / 1M | $ out / 1M | Model | Best agents rank |
 | --- | --- | --- | --- |
-| $0.007 | $5.80 | GLM 5.2 | #9 agenticgamedev |
-| $0.023 | $0.068 | GLM 5.3 Flash `batch` | #29 pdf |
+| $0.023 | $0.068 | GLM 5.3 Flash `batch` | #28 pdf |
 | $0.035 | $0.149 | DeepSeek V4.1 Flash 1017 `batch` | #9 spreadsheet |
+| $0.05 | $0.25 | Claude Haiku 5.5 `batch` | #20 spreadsheet |
 
 [Toàn bộ 114 mô hình](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 
