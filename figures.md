@@ -1,6 +1,6 @@
 # Every figure we published, with the sentence it came from
 
-1114 figures pulled out of 85 write-ups in
+1122 figures pulled out of 86 write-ups in
 [llm-api-pricing](https://github.com/xyzs996/llm-api-pricing) — prices, percentages, multiples, token counts and durations, each
 with the full sentence it appeared in and a link to the piece.
 
@@ -88,6 +88,21 @@ Published 2026-08-07. Originally published on Medium; [the copy here](https://sp
 | `35%` | percent | The GNM Head tool, with its 636 adjustable parameters, enables real-time expression and posture control via MediaPipe, resulting in a 35% increase in user retention. |
 | `5 minutes` | duration | The combination of WorkBuddy and BrowserAct allows developers to generate competitor price lists in just 5 minutes, proving useful for individual sellers and product selectors. |
 | `35%` | percent | The ATOM camera system, tracking 34 key points and analyzing joint angles, provides more specific fitness feedback than existing applications, leading to a 35% increase in user retention. |
+
+## [Top 5 on Product Hunt, Zero Paying Customers: The Channel Ledger That Decides Your Launch Budget](https://spectracodeai.com/articles/top-5-on-product-hunt-zero-paying-customers-the-channel.html)
+
+Published 2026-12-15.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `24 hours` | duration | Product Hunt is still the only place where a product can be put in front of tens of thousands of makers inside 24 hours, and getting onto that front page has a workable path rather than being pure luck. |
+| `24 hours` | duration | He finished at #4 for the day, and within 24 hours he had five paying customers. |
+| `24 hours` | duration | The same playbook shows up elsewhere with the channel swapped: a founder who built daily in public on X and posted to r/SaaS and r/indiehackers on the same rhythm hit #4 on Product Hunt and had five paying customers within 24 hours, while another got about half of his first ten paying customers from a LinkedIn short video that friends with larger followings reshared, and the other half from a Reddit post that drew roughly 70 upvotes and more than 10,000 views. |
+| `24 hours` | duration | Listing a SaaS on directories like CodeHype and Find AI Credits brought one founder around 9 paying customers without any upvote campaign, and kept producing long-tail signups afterward — the directory listing keeps working on its own schedule instead of for 24 hours. |
+| `$5` per day | price | One founder started Google Ads at $5 per day across India and US campaigns, saw 7-8 users per day arrive, and converted that into more than 20 paying customers over 65 days. |
+| `65 days` | duration | One founder started Google Ads at $5 per day across India and US campaigns, saw 7-8 users per day arrive, and converted that into more than 20 paying customers over 65 days. |
+| `5%` | percent | Twenty real conversations a day on Reddit, held for six weeks at roughly a 5% conversion rate, produced 30 paying customers. |
+| `3 hours` | duration | What makes those conversations land is the search string: look for the sentence a buyer writes about their own day, the one where they spend 3 hours a day hunting leads, rather than the category name of your product. |
 
 ## [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html)
 
@@ -1764,5 +1779,5 @@ Published 2026-08-05.
 | `3 weeks` | duration | Version your skills like software. treats AI skills as packages with rollback and permission control, which is the difference between a team that can undo a bad change and a team whose output quality quietly degrades because somebody edited a prompt in place 3 weeks ago. |
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1114 figures pulled out of 85 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-03", "dateModified": "2026-12-03"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1122 figures pulled out of 86 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-15", "dateModified": "2026-12-15"}
 </script>

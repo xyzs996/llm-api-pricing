@@ -81,13 +81,13 @@ One of them is right.
 
 - [The Hidden Cost of AI Automation: Turning Human Instincts into Rules](the-hidden-cost-of-ai-automation-turning-human-instincts.md)
 - [A 30-Line Script, 200 Users, and a Niche Nobody Wanted](a-30-line-script-200-users-and-a-niche-nobody-wanted.md)
-- [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
+- [Top 5 on Product Hunt, Zero Paying Customers: The Channel Ledger That Decides Your Launch Budget](top-5-on-product-hunt-zero-paying-customers-the-channel.md)
 
-[All 86 write-ups](../README.md)
+[All 87 write-ups](../README.md)
 
-The 18 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1096 more, as JSON and CSV.
+The 18 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1104 more, as JSON and CSV.
 
-Topics: [SaaS Business](../topics/saas-business.md) · [AI](../topics/ai.md) · [Micro SaaS](../topics/micro-saas.md) · [Startup Strategy](../topics/startup-strategy.md)
+Topics: [SaaS Business](../topics/saas-business.md) · [AI](../topics/ai.md) · [Startup Strategy](../topics/startup-strategy.md) · [Micro SaaS](../topics/micro-saas.md)
 
 
 ---

@@ -4,30 +4,30 @@
 
 [![figures](https://img.shields.io/endpoint?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fxyzs996%2Fllm-api-pricing%40main%2Fdata%2Fbadges%2Ffigures.json)](https://github.com/xyzs996/llm-api-pricing/blob/main/figures.md) [![writeups](https://img.shields.io/endpoint?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fxyzs996%2Fllm-api-pricing%40main%2Fdata%2Fbadges%2Fwriteups.json)](https://spectracodeai.com/) [![updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fxyzs996%2Fllm-api-pricing%40main%2Fdata%2Fbadges%2Fupdated.json)](https://github.com/xyzs996/llm-api-pricing/releases) [![license](https://img.shields.io/badge/data-CC%20BY%204.0-blue)](https://github.com/xyzs996/llm-api-pricing/blob/main/LICENSE)
 
-> 114 models · re-read from OpenRouter every day · no signup · CC BY 4.0
+> 115 models · re-read from OpenRouter every day · no signup · CC BY 4.0
 
 Two things: a price table re-read from OpenRouter's catalog every day, and
-86 write-ups on what those bills looked like in production.
+87 write-ups on what those bills looked like in production.
 
-## What the agent models cost (114 models)
+## What the agent models cost (115 models)
 
 A coding agent re-reads its context every step, so **95.6% of the tokens
 it sends are cache reads**. Repriced at that mix, the list input price every other table sorts by overstates the bill by a
-median **6.5×** (1.0×–18.4×). Read **2026-12-14**; the three cheapest *to run*:
+median **6.5×** (0.8×–18.4×). Read **2026-12-15**; the three cheapest *to run*:
 
 | $ / 1M at agent mix | $ cache read | $ in | $ out | Model | Best agents rank |
 | --- | --- | --- | --- | --- | --- |
 | **$0.0046** | $0.0029 | $0.035 | $0.149 | DeepSeek V4.1 Flash 1017 `batch` | #13 spreadsheet |
-| **$0.0075** | $0.005 | $0.05 | $0.25 | Claude Haiku 5.5 `batch` | #20 spreadsheet |
+| **$0.0075** | $0.005 | $0.05 | $0.25 | Claude Haiku 5.5 `batch` | #21 spreadsheet |
 | **$0.0097** | $0.009 | $0.023 | $0.068 | GLM 5.3 Flash `batch` | #27 pdf |
 
-[All 114 models](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
+[All 115 models](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 
 **Or put your own numbers in.** [The calculator](https://xyzs996.github.io/llm-cost-calculator/) reads this same daily JSON: it resolves [DeepSeek's peak/off-peak clock](deepseek-peak-hours.md) for the moment you ask, applies the long-context price cliff to the request you actually send, and takes your own cache-hit share. One page, nothing to install, no account.
 
 **One number, two answers.** Google and xAI both step to a higher rate at 200,000 prompt tokens — and a prompt of exactly 200,000 bills at the *cheap* rate on Google, the *expensive* rate on xAI. Every table we could find prints one number and stops there. Which side each vendor bills, quoted from the vendor's own page with the date it was read: [same number, opposite answer](prices.md#same-number-opposite-answer).
 
-That 95.6% is **one person's measurement of one coding agent** ([8.04B tokens, 2026-05-16](https://gist.github.com/hungson175/91147b729afdf9fd691342359265731b)), not an industry figure — it is simply the only public measurement we could find. 109 of these rows publish a cached-input price, so the weights ship in the JSON: recompute with your own mix. Cache-*write* prices are not in the catalog, so that 2.7% of tokens is folded into the cache-miss share, which understates cost by roughly 0.7%.
+That 95.6% is **one person's measurement of one coding agent** ([8.04B tokens, 2026-05-16](https://gist.github.com/hungson175/91147b729afdf9fd691342359265731b)), not an industry figure — it is simply the only public measurement we could find. 110 of these rows publish a cached-input price, so the weights ship in the JSON: recompute with your own mix. Cache-*write* prices are not in the catalog, so that 2.7% of tokens is folded into the cache-miss share, which understates cost by roughly 0.7%.
 
 **The table above is a list price. No bill matches it.** What moves
 the number is cache hits, retries, and context you pay to send twice —
@@ -46,7 +46,7 @@ curl -s https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv
 curl -s https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json
 ```
 
-114 models, 19 columns per row: list input, output and **cache-read** price per million tokens, the context window and
+115 models, 19 columns per row: list input, output and **cache-read** price per million tokens, the context window and
 the long-context step, the vendor, and where the model places in the agent benchmark. Rebuilt every day from
 OpenRouter's catalog at paths that do not move.
 
@@ -67,9 +67,9 @@ a run we did. Numbers we could not trace were cut before publishing,
 not rounded or guessed. Each piece says up front that it was drafted
 with AI assistance.
 
-## The figures, as data (1114 rows)
+## The figures, as data (1122 rows)
 
-Every figure published across the 86 write-ups —
+Every figure published across the 87 write-ups —
 prices, percentages, multiples, token counts and durations — pulled into one table. Each row carries
 the **full sentence it came from** and a link to the piece, so
 you can check it without reading all of them.
@@ -79,6 +79,7 @@ recent write-ups — quoted verbatim, not summarised:
 
 | Figure | The sentence it came from | Write-up |
 | --- | --- | --- |
+| `$5` | One founder started Google Ads at $5 per day across India and US campaigns, saw 7-8 users per day arrive, and converted that into more than 20 paying customers over 65 days. | [Top 5 on Product Hunt, Zero Paying Customers: The Channel Ledger That Decides Your Launch Budget](articles/top-5-on-product-hunt-zero-paying-customers-the-channel.md) |
 | `$1` | Because per-million-token pricing is the least informative number in the entire market, the high-end tier — GLM5.2, Qwen3.7 Max and friends — sits around $1 per million tokens, roughly 5x the low-end tier, with inference gross margins of 10–20%, which is the kind of figure that tells you far less than it seems to about what you actually get for the money you spend. | [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md) |
 | `$9` | A product charging $9/month picked up its second and third customers from a subreddit post while still "pretty primitive." Another landed its first two paying users on a Pro tier at $3.99/month or $24.99/year, with only the household organizer needing a subscription. | [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md) |
 | `$60` | "Just pick a cheap model and move on." That's the standard advice for anyone building a coding agent on a budget, and it sounds reasonable until you look at what you actually paid, because on OpenRouter, selecting Alibaba as the inference provider for Qwen 3 Coder can push output cost to $60 per million tokens — for the same model that costs a fraction of that elsewhere. | [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](articles/same-model-230x-the-price-how-provider-routing-quietly.md) |
@@ -90,9 +91,8 @@ recent write-ups — quoted verbatim, not summarised:
 | `$0.26` | DeepSeek V3.2 under the OpenClaw framework comes in at $0.26 per million input tokens and $0.38 output, the lowest-cost model in that particular comparison, while MiniMax M2.7 sits at $0.30 input and $1.20 output with a 204.8K context window, built for coding and agent workflows. | [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.md) |
 | `$3` | One user running three agents for email, calendar, and research put their monthly bill at $3–5 on DeepSeek V4 Flash against $200–260 on Opus 4.7, and described the quality gap as small rather than night-and-day. | [The Cheap Model Is 50x Cheaper Until It Gets Banned: Real Per-Token Costs vs. What Actually Breaks](articles/the-cheap-model-is-50x-cheaper-until-it-gets-banned-real.md) |
 | `$7` | One developer launched a SaaS and waited 2.5 months for the first paying customer, a $7 sale, and reported that the customer found the product through Google organic search. | [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md) |
-| `$3` | Another framing: Kimi K3 at $3/$15 per million tokens against Fable 5 at $10/$50, with intelligence index scores of 59.7 and 62.1. | [Running DeepSeek V4-Pro Inside Claude Code: A Cost-and-Failure Checklist for Cheap Chinese Coding Models](articles/running-deepseek-v4-pro-inside-claude-code-a-cost-and.md) |
 
-[All 1114 rows](figures.md) — or as data:
+[All 1122 rows](figures.md) — or as data:
 
 ```
 curl -s https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json
@@ -155,7 +155,7 @@ write-ups land there first.
 
 **By provider.** [Claude](providers/claude.md) (72) · [DeepSeek](providers/deepseek.md) (69) · [GLM](providers/glm.md) (37) · [Fable 5](providers/fable-5.md) (24) · [GPT-5.6](providers/gpt-5-6.md) (22) · [Gemini](providers/gemini.md) (22) · [Kimi](providers/kimi.md) (20) · [OpenAI](providers/openai.md) (20) · [WorkBuddy](providers/workbuddy.md) (14) · [BrowserAct](providers/browseract.md) (12) · [Klarna](providers/klarna.md) (12) · [ChatGPT](providers/chatgpt.md) (11) · [Codex](providers/codex.md) (11) · [MiniMax](providers/minimax.md) (7) · [GPT-5](providers/gpt-5.md) (6) — prices where there are prices, and every figure whose sentence names it, with the date.
 
-**By topic.** [Indie Development](topics/indie-development.md) (18) · [SaaS Business](topics/saas-business.md) (17) · [AI Programming](topics/ai-programming.md) (16) · [Automation Systems](topics/automation-systems.md) (16) · [Artificial Intelligence](topics/artificial-intelligence.md) (13) · [AI](topics/ai.md) (12) · [Niche Market](topics/niche-market.md) (11) · [Productivity](topics/productivity.md) (11) · [Token Optimization](topics/token-optimization.md) (11) · [AI Costs](topics/ai-costs.md) (9) · [AI Implementation](topics/ai-implementation.md) (9) · [Cost Savings](topics/cost-savings.md) (9) · [Development Tools](topics/development-tools.md) (9) · [AI Features](topics/ai-features.md) (8) · [Chinese AI](topics/chinese-ai.md) (8) · [Software Development](topics/software-development.md) (8) · [AI Agents](topics/ai-agents.md) (7) · [Code Review](topics/code-review.md) (7) · [Developer Productivity](topics/developer-productivity.md) (7) · [Revenue Growth](topics/revenue-growth.md) (7) · [AI Automation](topics/ai-automation.md) (5) · [LLM](topics/llm.md) (5) · [AI Tools](topics/ai-tools.md) (4) · [Automation](topics/automation.md) (4) · [Indie Developer](topics/indie-developer.md) (4) · [Micro SaaS](topics/micro-saas.md) (4) · [Startup Strategy](topics/startup-strategy.md) (4) · [AI Pricing](topics/ai-pricing.md) (3) · [Enterprise Automation](topics/enterprise-automation.md) (3) · [Programming](topics/programming.md) (3) · [SEO](topics/seo.md) (3)
+**By topic.** [Indie Development](topics/indie-development.md) (18) · [SaaS Business](topics/saas-business.md) (18) · [AI Programming](topics/ai-programming.md) (16) · [Automation Systems](topics/automation-systems.md) (16) · [Artificial Intelligence](topics/artificial-intelligence.md) (13) · [AI](topics/ai.md) (12) · [Niche Market](topics/niche-market.md) (11) · [Productivity](topics/productivity.md) (11) · [Token Optimization](topics/token-optimization.md) (11) · [AI Costs](topics/ai-costs.md) (9) · [AI Implementation](topics/ai-implementation.md) (9) · [Cost Savings](topics/cost-savings.md) (9) · [Development Tools](topics/development-tools.md) (9) · [AI Features](topics/ai-features.md) (8) · [Chinese AI](topics/chinese-ai.md) (8) · [Software Development](topics/software-development.md) (8) · [AI Agents](topics/ai-agents.md) (7) · [Code Review](topics/code-review.md) (7) · [Developer Productivity](topics/developer-productivity.md) (7) · [Revenue Growth](topics/revenue-growth.md) (7) · [AI Automation](topics/ai-automation.md) (5) · [LLM](topics/llm.md) (5) · [Startup Strategy](topics/startup-strategy.md) (5) · [AI Tools](topics/ai-tools.md) (4) · [Automation](topics/automation.md) (4) · [Indie Developer](topics/indie-developer.md) (4) · [Micro SaaS](topics/micro-saas.md) (4) · [AI Pricing](topics/ai-pricing.md) (3) · [Enterprise Automation](topics/enterprise-automation.md) (3) · [Programming](topics/programming.md) (3) · [SEO](topics/seo.md) (3)
 
 ## The write-ups
 
@@ -170,6 +170,12 @@ Open Code Review is an open-source review tool built for AI-assisted development
 Chinese AI agent tools offer a game-changing strategy for independent developers to access a massive pool of 1.6 billion free tokens monthly.
 
 `Token Optimization` `Cost Savings` `Chinese AI` `Automation Systems` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/10) · [telegra.ph](https://telegra.ph/How-Chinese-AI-Agent-Tools-Leverage-16-Billion-Free-Tokens-08-19)
+
+### [Top 5 on Product Hunt, Zero Paying Customers: The Channel Ledger That Decides Your Launch Budget](articles/top-5-on-product-hunt-zero-paying-customers-the-channel.md)
+
+"Launch on Product Hunt — it's the front page of the internet for makers."
+
+`Digital Marketing` `Product Launch` `SaaS Business` `Startup Strategy` · [telegra.ph](https://telegra.ph/Top-5-on-Product-Hunt-Zero-Paying-Customers-The-Channel-Ledger-That-Decides-Your-Launch-Budget-12-15)
 
 ### [Your CLAUDE.md Can't Stop `git push --force`. A Hook Can — If You Exit 2](articles/your-claude-md-can-t-stop-git-push-force-a-hook-can-if-you.md)
 
