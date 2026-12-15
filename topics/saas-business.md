@@ -27,7 +27,7 @@ Open Code Review is an open-source review tool built for AI-assisted development
 
 "Launch on Product Hunt — it's the front page of the internet for makers."
 
-[telegra.ph](https://telegra.ph/Top-5-on-Product-Hunt-Zero-Paying-Customers-The-Channel-Ledger-That-Decides-Your-Launch-Budget-12-15)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/106) · [telegra.ph](https://telegra.ph/Top-5-on-Product-Hunt-Zero-Paying-Customers-The-Channel-Ledger-That-Decides-Your-Launch-Budget-12-15)
 
 ### [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 

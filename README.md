@@ -175,7 +175,7 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 "Launch on Product Hunt — it's the front page of the internet for makers."
 
-`Digital Marketing` `Product Launch` `SaaS Business` `Startup Strategy` · [telegra.ph](https://telegra.ph/Top-5-on-Product-Hunt-Zero-Paying-Customers-The-Channel-Ledger-That-Decides-Your-Launch-Budget-12-15)
+`Digital Marketing` `Product Launch` `SaaS Business` `Startup Strategy` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/106) · [telegra.ph](https://telegra.ph/Top-5-on-Product-Hunt-Zero-Paying-Customers-The-Channel-Ledger-That-Decides-Your-Launch-Budget-12-15)
 
 ### [Your CLAUDE.md Can't Stop `git push --force`. A Hook Can — If You Exit 2](articles/your-claude-md-can-t-stop-git-push-force-a-hook-can-if-you.md)
 

@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/106) — that copy has a reply box under it, and this one does not.*
+
 "Launch on Product Hunt — it's the front page of the internet for makers."
 
 That advice is half right, and the half that's wrong costs real money. Three founders followed it in November 2024: one paid an agency, landed in the day's Top 5, got into Product Hunt's own newsletter, and then counted paying customers. **Zero.** Same team, same week, a single Reddit post with 70 upvotes and a bit over 10,000 views brought in roughly five paying customers. A LinkedIn video brought in the other five. That was the entire first ten.
@@ -90,6 +92,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** How many paying customers did your own most recent launch channel actually return — reply with that one number below. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/106).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Ftop-5-on-product-hunt-zero-paying-customers-the-channel.md). One required field, and the page you came from is already filled
