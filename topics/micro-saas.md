@@ -21,7 +21,7 @@
 
 ReelDrop had been live for two months.
 
-[telegra.ph](https://telegra.ph/1215-of-My-1463-Google-Clicks-Were-Brand-Searches--Auditing-First-Touch-Attribution-Before-You-Cut-Another-Channel-12-17)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/107) · [telegra.ph](https://telegra.ph/1215-of-My-1463-Google-Clicks-Were-Brand-Searches--Auditing-First-Touch-Attribution-Before-You-Cut-Another-Channel-12-17)
 
 ### [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 

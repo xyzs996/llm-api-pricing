@@ -27,7 +27,7 @@ Open Code Review is an open-source review tool built for AI-assisted development
 
 ReelDrop had been live for two months.
 
-[telegra.ph](https://telegra.ph/1215-of-My-1463-Google-Clicks-Were-Brand-Searches--Auditing-First-Touch-Attribution-Before-You-Cut-Another-Channel-12-17)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/107) · [telegra.ph](https://telegra.ph/1215-of-My-1463-Google-Clicks-Were-Brand-Searches--Auditing-First-Touch-Attribution-Before-You-Cut-Another-Channel-12-17)
 
 ### [Top 5 on Product Hunt, Zero Paying Customers: The Channel Ledger That Decides Your Launch Budget](../articles/top-5-on-product-hunt-zero-paying-customers-the-channel.md)
 

@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/107) — that copy has a reply box under it, and this one does not.*
+
 ReelDrop had been live for two months. PostHog showed 1,118 signups. Stripe showed 28 paying customers and about CA$2,150 collected after refunds, before Stripe fees. Put those two numbers side by side and you get a signup-to-paid rate of roughly 2.5%.
 
 That is the number most of us would build a channel plan on. It is also the number that turned out to be nearly useless, because of one line in Search Console: of the 1,463 clicks that arrived with a query attached, 1,215 were people typing the brand name "reeldrop."
@@ -100,6 +102,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** What share of your own Search Console clicks carry your brand name? Reply with that percentage — reply in one number, from memory, no lookup needed. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/107).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2F1-215-of-my-1-463-google-clicks-were-brand-searches.md). One required field, and the page you came from is already filled
