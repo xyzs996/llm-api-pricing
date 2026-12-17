@@ -73,15 +73,15 @@ Reddit's returns are the lumpiest on the board. A giveaway post that drew 20k+ v
 
 **Read next**
 
+- [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 - [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 - [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](107-signups-0-customers-a-channel-by-channel-paid.md)
-- [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 
-[All 87 write-ups](../README.md)
+[All 88 write-ups](../README.md)
 
-The 8 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1114 more, as JSON and CSV.
+The 8 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1128 more, as JSON and CSV.
 
-Topics: [SaaS Business](../topics/saas-business.md) · [Startup Strategy](../topics/startup-strategy.md)
+Topics: [SaaS Business](../topics/saas-business.md) · [Startup Strategy](../topics/startup-strategy.md) · [Digital Marketing](../topics/digital-marketing.md)
 
 
 ---

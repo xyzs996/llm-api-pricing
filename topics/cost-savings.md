@@ -1,6 +1,6 @@
 # Cost Savings
 
-9 of the 87 write-ups here are tagged Cost Savings. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+9 of the 88 write-ups here are tagged Cost Savings. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **70%** — In that WeChat publication, 70% of the solo workflow was repetitive: organizing source material, checking drafts for AI-sounding prose, making covers, converting to HTML layout and publishing. [→](../articles/how-to-turn-the-workflows-you-won-t-document-into-agent.md)
 - **60%** — The tool has been through 28 iterations, and repetitive work on public recruiting platforms got 60% more efficient. [→](../articles/how-to-turn-the-workflows-you-won-t-document-into-agent.md)
 
-[All figures, 1122 rows](../figures.md)
+[All figures, 1136 rows](../figures.md)
 
 ## The write-ups
 
@@ -73,7 +73,7 @@ OmniRoute aggregates 237 providers and advertises roughly 1.6 billion free token
 
 ---
 
-[All 87 write-ups](../README.md)
+[All 88 write-ups](../README.md)
 
 ---
 

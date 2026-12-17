@@ -7,13 +7,13 @@
 > 115 models · re-read from OpenRouter every day · no signup · CC BY 4.0
 
 Two things: a price table re-read from OpenRouter's catalog every day, and
-87 write-ups on what those bills looked like in production.
+88 write-ups on what those bills looked like in production.
 
 ## What the agent models cost (115 models)
 
 A coding agent re-reads its context every step, so **95.6% of the tokens
 it sends are cache reads**. Repriced at that mix, the list input price every other table sorts by overstates the bill by a
-median **6.5×** (0.8×–18.4×). Read **2026-12-16**; the three cheapest *to run*:
+median **6.5×** (0.8×–18.4×). Read **2026-12-17**; the three cheapest *to run*:
 
 | $ / 1M at agent mix | $ cache read | $ in | $ out | Model | Best agents rank |
 | --- | --- | --- | --- | --- | --- |
@@ -67,9 +67,9 @@ a run we did. Numbers we could not trace were cut before publishing,
 not rounded or guessed. Each piece says up front that it was drafted
 with AI assistance.
 
-## The figures, as data (1122 rows)
+## The figures, as data (1136 rows)
 
-Every figure published across the 87 write-ups —
+Every figure published across the 88 write-ups —
 prices, percentages, multiples, token counts and durations — pulled into one table. Each row carries
 the **full sentence it came from** and a link to the piece, so
 you can check it without reading all of them.
@@ -79,6 +79,7 @@ recent write-ups — quoted verbatim, not summarised:
 
 | Figure | The sentence it came from | Write-up |
 | --- | --- | --- |
+| `$4,500` | One AI micro-SaaS built 90% of its traffic from raw native content on TikTok and Instagram Reels — messy voice notes versus the cleaned-up output — and reached roughly 6,000 users and $4,500 MRR before selling at a low-to-mid five-figure price. | [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md) |
 | `$5` | One founder started Google Ads at $5 per day across India and US campaigns, saw 7-8 users per day arrive, and converted that into more than 20 paying customers over 65 days. | [Top 5 on Product Hunt, Zero Paying Customers: The Channel Ledger That Decides Your Launch Budget](articles/top-5-on-product-hunt-zero-paying-customers-the-channel.md) |
 | `$1` | Because per-million-token pricing is the least informative number in the entire market, the high-end tier — GLM5.2, Qwen3.7 Max and friends — sits around $1 per million tokens, roughly 5x the low-end tier, with inference gross margins of 10–20%, which is the kind of figure that tells you far less than it seems to about what you actually get for the money you spend. | [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md) |
 | `$9` | A product charging $9/month picked up its second and third customers from a subreddit post while still "pretty primitive." Another landed its first two paying users on a Pro tier at $3.99/month or $24.99/year, with only the household organizer needing a subscription. | [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md) |
@@ -90,9 +91,8 @@ recent write-ups — quoted verbatim, not summarised:
 | `$0.87` | If you think in dollars, another data point puts DeepSeek V4 at $0.87 per million output tokens, against GLM-5.2 at $4.4 and Kimi K3 at $15, while a third puts V4-Flash at $0.028 per million tokens, which is an order of magnitude off the previous figures. | [I Ran DeepSeek V4-Pro and GLM-4-Flash in the Same Coding Agent. One Took 24 Minutes and Deployed Without Asking.](articles/i-ran-deepseek-v4-pro-and-glm-4-flash-in-the-same-coding.md) |
 | `$0.26` | DeepSeek V3.2 under the OpenClaw framework comes in at $0.26 per million input tokens and $0.38 output, the lowest-cost model in that particular comparison, while MiniMax M2.7 sits at $0.30 input and $1.20 output with a 204.8K context window, built for coding and agent workflows. | [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.md) |
 | `$3` | One user running three agents for email, calendar, and research put their monthly bill at $3–5 on DeepSeek V4 Flash against $200–260 on Opus 4.7, and described the quality gap as small rather than night-and-day. | [The Cheap Model Is 50x Cheaper Until It Gets Banned: Real Per-Token Costs vs. What Actually Breaks](articles/the-cheap-model-is-50x-cheaper-until-it-gets-banned-real.md) |
-| `$7` | One developer launched a SaaS and waited 2.5 months for the first paying customer, a $7 sale, and reported that the customer found the product through Google organic search. | [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md) |
 
-[All 1122 rows](figures.md) — or as data:
+[All 1136 rows](figures.md) — or as data:
 
 ```
 curl -s https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json
@@ -153,9 +153,9 @@ write-ups land there first.
 **Reading this with a model?** [llms.txt](https://spectracodeai.com/llms.txt)
 — the dataset first, then every write-up with one line of what it says.
 
-**By provider.** [Claude](providers/claude.md) (72) · [DeepSeek](providers/deepseek.md) (69) · [GLM](providers/glm.md) (37) · [Fable 5](providers/fable-5.md) (24) · [GPT-5.6](providers/gpt-5-6.md) (22) · [Gemini](providers/gemini.md) (22) · [Kimi](providers/kimi.md) (20) · [OpenAI](providers/openai.md) (20) · [WorkBuddy](providers/workbuddy.md) (14) · [BrowserAct](providers/browseract.md) (12) · [Klarna](providers/klarna.md) (12) · [ChatGPT](providers/chatgpt.md) (11) · [Codex](providers/codex.md) (11) · [MiniMax](providers/minimax.md) (7) · [GPT-5](providers/gpt-5.md) (6) — prices where there are prices, and every figure whose sentence names it, with the date.
+**By provider.** [Claude](providers/claude.md) (72) · [DeepSeek](providers/deepseek.md) (69) · [GLM](providers/glm.md) (37) · [Fable 5](providers/fable-5.md) (24) · [GPT-5.6](providers/gpt-5-6.md) (22) · [Gemini](providers/gemini.md) (22) · [Kimi](providers/kimi.md) (20) · [OpenAI](providers/openai.md) (20) · [WorkBuddy](providers/workbuddy.md) (14) · [BrowserAct](providers/browseract.md) (12) · [ChatGPT](providers/chatgpt.md) (12) · [Klarna](providers/klarna.md) (12) · [Codex](providers/codex.md) (11) · [MiniMax](providers/minimax.md) (7) · [GPT-5](providers/gpt-5.md) (6) — prices where there are prices, and every figure whose sentence names it, with the date.
 
-**By topic.** [Indie Development](topics/indie-development.md) (18) · [SaaS Business](topics/saas-business.md) (18) · [AI Programming](topics/ai-programming.md) (16) · [Automation Systems](topics/automation-systems.md) (16) · [Artificial Intelligence](topics/artificial-intelligence.md) (13) · [AI](topics/ai.md) (12) · [Niche Market](topics/niche-market.md) (11) · [Productivity](topics/productivity.md) (11) · [Token Optimization](topics/token-optimization.md) (11) · [AI Costs](topics/ai-costs.md) (9) · [AI Implementation](topics/ai-implementation.md) (9) · [Cost Savings](topics/cost-savings.md) (9) · [Development Tools](topics/development-tools.md) (9) · [AI Features](topics/ai-features.md) (8) · [Chinese AI](topics/chinese-ai.md) (8) · [Software Development](topics/software-development.md) (8) · [AI Agents](topics/ai-agents.md) (7) · [Code Review](topics/code-review.md) (7) · [Developer Productivity](topics/developer-productivity.md) (7) · [Revenue Growth](topics/revenue-growth.md) (7) · [AI Automation](topics/ai-automation.md) (5) · [LLM](topics/llm.md) (5) · [Startup Strategy](topics/startup-strategy.md) (5) · [AI Tools](topics/ai-tools.md) (4) · [Automation](topics/automation.md) (4) · [Indie Developer](topics/indie-developer.md) (4) · [Micro SaaS](topics/micro-saas.md) (4) · [AI Pricing](topics/ai-pricing.md) (3) · [Enterprise Automation](topics/enterprise-automation.md) (3) · [Programming](topics/programming.md) (3) · [SEO](topics/seo.md) (3)
+**By topic.** [SaaS Business](topics/saas-business.md) (19) · [Indie Development](topics/indie-development.md) (18) · [AI Programming](topics/ai-programming.md) (16) · [Automation Systems](topics/automation-systems.md) (16) · [Artificial Intelligence](topics/artificial-intelligence.md) (13) · [AI](topics/ai.md) (12) · [Niche Market](topics/niche-market.md) (11) · [Productivity](topics/productivity.md) (11) · [Token Optimization](topics/token-optimization.md) (11) · [AI Costs](topics/ai-costs.md) (9) · [AI Implementation](topics/ai-implementation.md) (9) · [Cost Savings](topics/cost-savings.md) (9) · [Development Tools](topics/development-tools.md) (9) · [AI Features](topics/ai-features.md) (8) · [Chinese AI](topics/chinese-ai.md) (8) · [Software Development](topics/software-development.md) (8) · [AI Agents](topics/ai-agents.md) (7) · [Code Review](topics/code-review.md) (7) · [Developer Productivity](topics/developer-productivity.md) (7) · [Revenue Growth](topics/revenue-growth.md) (7) · [Startup Strategy](topics/startup-strategy.md) (6) · [AI Automation](topics/ai-automation.md) (5) · [LLM](topics/llm.md) (5) · [Micro SaaS](topics/micro-saas.md) (5) · [AI Tools](topics/ai-tools.md) (4) · [Automation](topics/automation.md) (4) · [Indie Developer](topics/indie-developer.md) (4) · [AI Pricing](topics/ai-pricing.md) (3) · [Digital Marketing](topics/digital-marketing.md) (3) · [Enterprise Automation](topics/enterprise-automation.md) (3) · [Programming](topics/programming.md) (3) · [SEO](topics/seo.md) (3)
 
 ## The write-ups
 
@@ -170,6 +170,12 @@ Open Code Review is an open-source review tool built for AI-assisted development
 Chinese AI agent tools offer a game-changing strategy for independent developers to access a massive pool of 1.6 billion free tokens monthly.
 
 `Token Optimization` `Cost Savings` `Chinese AI` `Automation Systems` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/10) · [telegra.ph](https://telegra.ph/How-Chinese-AI-Agent-Tools-Leverage-16-Billion-Free-Tokens-08-19)
+
+### [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
+
+ReelDrop had been live for two months.
+
+`Digital Marketing` `Micro SaaS` `SaaS Business` `Startup Strategy` · [telegra.ph](https://telegra.ph/1215-of-My-1463-Google-Clicks-Were-Brand-Searches--Auditing-First-Touch-Attribution-Before-You-Cut-Another-Channel-12-17)
 
 ### [Top 5 on Product Hunt, Zero Paying Customers: The Channel Ledger That Decides Your Launch Budget](articles/top-5-on-product-hunt-zero-paying-customers-the-channel.md)
 

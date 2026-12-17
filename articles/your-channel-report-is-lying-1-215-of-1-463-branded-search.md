@@ -79,13 +79,13 @@ One of them is right.
 
 **Read next**
 
+- [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 - [The Hidden Cost of AI Automation: Turning Human Instincts into Rules](the-hidden-cost-of-ai-automation-turning-human-instincts.md)
 - [A 30-Line Script, 200 Users, and a Niche Nobody Wanted](a-30-line-script-200-users-and-a-niche-nobody-wanted.md)
-- [Top 5 on Product Hunt, Zero Paying Customers: The Channel Ledger That Decides Your Launch Budget](top-5-on-product-hunt-zero-paying-customers-the-channel.md)
 
-[All 87 write-ups](../README.md)
+[All 88 write-ups](../README.md)
 
-The 18 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1104 more, as JSON and CSV.
+The 18 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1118 more, as JSON and CSV.
 
 Topics: [SaaS Business](../topics/saas-business.md) · [AI](../topics/ai.md) · [Startup Strategy](../topics/startup-strategy.md) · [Micro SaaS](../topics/micro-saas.md)
 
