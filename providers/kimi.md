@@ -1,29 +1,29 @@
 # Kimi API pricing: what 8 models cost a coding agent
 
-Every Kimi model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-20**.
+Every Kimi model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-21**.
 
 **List price is not the bill.** A coding agent re-reads its context every step, so about 95.6% of the tokens it sends are cache reads — and how deep Kimi discounts a cache read decides the bill more than the number printed in the row. That discount is a vendor policy, not a per-model one, and no published rate card puts it next to the other vendors'.
 
 ## What Kimi charges per million tokens
 
-8 Kimi models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-20**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
+8 Kimi models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-21**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
 
-**Kimi does not have one cache-read rate — it has 8.** Across 8 rows the discount runs from 7.6% to 94.8% of that row's own input price. So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, Kimi's list input price overstates what an agent pays by a median **3.2×** (range 0.8×–7.8×).
+**Kimi does not have one cache-read rate — it has 8.** Across 8 rows the discount runs from 7.6% to 94.8% of that row's own input price. So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, Kimi's list input price overstates what an agent pays by a median **3.6×** (range 0.8×–7.8×).
 
 2 rows are marked `batch` — the batch entries the catalog lists separately. They are kept apart on purpose: folding them in would read as if a normal call cost half of what it does.
 
 | $ / 1M at agent mix | $ in / 1M | $ cache read / 1M | $ out / 1M | Model | Context | Long-context step | Best agents rank |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **$0.127** | $0.372 | $0.10 | $5.583 | [Kimi K3.1 Pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro:batch) `batch` | 1M | — | #1 python-pptxslides |
-| **$0.1711** | $0.50 | $0.15 | $2.50 | [Kimi K2.5](https://openrouter.ai/moonshotai/kimi-k2.5) | 262K | — | #8 godotgamedev |
+| **$0.1288** | $0.60 | $0.10 | $3.00 | [Kimi K2.5](https://openrouter.ai/moonshotai/kimi-k2.5) | 262K | — | #8 godotgamedev |
 | **$0.1793** | $0.63 | $0.15 | $3.50 | [Kimi K2.7 Code](https://openrouter.ai/moonshotai/kimi-k2.7-code) | 262K | — | #11 htmlslides |
 | **$0.1798** | $0.65 | $0.15 | $3.41 | [Kimi K2.6](https://openrouter.ai/moonshotai/kimi-k2.6) | 262K | — | #2 agentichtmlslides |
-| **$0.1802** | $0.207 | $0.155 | $8.10 | [Kimi K3.1 Pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) | 1M | — | #1 python-pptxslides |
+| **$0.20** | $0.2298 | $0.1721 | $8.991 | [Kimi K3.1 Pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) | 1M | — | #1 python-pptxslides |
 | **$0.228** | $0.192 | $0.182 | $15.90 | [Kimi K3](https://openrouter.ai/moonshotai/kimi-k3) | 1M | — | #4 agenticgamedev |
 | **$0.2368** | $1.85 | $0.14 | $9.50 | [Kimi K3 (TEE)](https://openrouter.ai/moonshotai/kimi-k3:tee) | 1M | — | #4 agenticgamedev |
 | **$0.3439** | $2.28 | $0.228 | $11.40 | [Kimi K3](https://openrouter.ai/moonshotai/kimi-k3:batch) `batch` | 1M | — | #4 agenticgamedev |
 
-Cheapest Kimi row an agent can call normally is **Kimi K2.5** at $0.1711 per million; the dearest is $0.2368, 1× more. Both numbers exclude the `batch` rows above. Both are computed, not quoted — the arithmetic and the weights are in the JSON.
+Cheapest Kimi row an agent can call normally is **Kimi K2.5** at $0.1288 per million; the dearest is $0.2368, 2× more. Both numbers exclude the `batch` rows above. Both are computed, not quoted — the arithmetic and the weights are in the JSON.
 
 
 ## Kimi against the other vendors, on the same arithmetic
@@ -34,7 +34,7 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | --- | --- | --- | --- | --- |
 | xiaomi | 1 | 0.8% | 18.4× | $0.0237 |
 | tencent | 1 | 5% | 10.3× | $0.0407 |
-| DeepSeek | 4 | 2–22.7% | 10.2× | $0.0077 |
+| DeepSeek | 7 | 2–48.5% | 7.6× | $0.0077 |
 | baidu | 1 | 10% | 6.8× | $0.0415 |
 | Claude | 25 | 2.5–10% | 6.6× | $0.0151 |
 | Gemini | 20 | 5–10% | 6.6× | $0.0769 |
@@ -43,15 +43,15 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | Llama | 7 | 5–13.3% | 6.0× | $0.0539 |
 | nvidia | 2 | 13.3–20% | 4.9× | $0.0266 |
 | Grok | 8 | 15–25% | 4.2× | $0.2494 |
+| thinkingmachines | 3 | 10–22.5% | 4.1× | $0.0362 |
 | Qwen | 4 | 20% | 4.1× | $0.0779 |
 | MiniMax | 3 | 20% | 4.1× | $0.0731 |
-| GLM | 13 | 15–98.9% | 4.1× | $0.0162 |
 | upstage | 1 | 20% | 4.1× | $0.0365 |
+| GLM | 14 | 15–98.8% | 4.1× | $0.0162 |
 | stepfun | 1 | 20% | 4.0× | $0.0497 |
-| thinkingmachines | 2 | 20–22.5% | 3.9× | $0.0362 |
-| **Kimi** | 8 | 7.6–94.8% | 3.2× | $0.1711 |
+| **Kimi** | 8 | 7.6–94.8% | 3.6× | $0.1288 |
 
-The spread in that fourth column is the whole point: Claude at 6.6× against Kimi at 3.2×, across 25 and 8 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
+The spread in that fourth column is the whole point: DeepSeek at 7.6× against Kimi at 3.6×, across 7 and 8 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
 
 
 [All models, every vendor, one table](../prices.md) · [Put your own token counts in](https://xyzs996.github.io/llm-cost-calculator/) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
