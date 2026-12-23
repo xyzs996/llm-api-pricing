@@ -8,13 +8,13 @@
 
 ## 跑 agent 的模型,今天多少钱
 
-123 个在 Design Arena 的 agents 各档里排过名的模型,每百万 token 的**挂牌价**——不是账单:缓存命中、batch、不同接入方各有各的价。取自 OpenRouter 的公开目录,最后核到 2026-12-22。最便宜的三个:
+123 个在 Design Arena 的 agents 各档里排过名的模型,每百万 token 的**挂牌价**——不是账单:缓存命中、batch、不同接入方各有各的价。取自 OpenRouter 的公开目录,最后核到 2026-12-23。最便宜的三个:
 
 | $ in / 1M | $ out / 1M | Model | Best agents rank |
 | --- | --- | --- | --- |
+| $0.019 | $0.13 | DeepSeek V4.1 Flash 1214 | #4 codetovideo |
 | $0.023 | $0.068 | GLM 5.3 Flash `batch` | #29 pdf |
-| $0.034 | $0.46 | DeepSeek V4.1 Flash 1214 | #4 codetovideo |
-| $0.035 | $0.149 | DeepSeek V4.1 Flash 1017 `batch` | #13 spreadsheet |
+| $0.025 | $0.095 | DeepSeek V4.1 Flash 1214 `batch` | #4 codetovideo |
 
 [全部 123 个](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 

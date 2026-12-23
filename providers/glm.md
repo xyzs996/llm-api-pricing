@@ -1,14 +1,14 @@
 # GLM API pricing: what 14 models cost a coding agent
 
-Every GLM model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-22**.
+Every GLM model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-23**.
 
 **List price is not the bill.** A coding agent re-reads its context every step, so about 95.6% of the tokens it sends are cache reads — and how deep GLM discounts a cache read decides the bill more than the number printed in the row. That discount is a vendor policy, not a per-model one, and no published rate card puts it next to the other vendors'.
 
 ## What GLM charges per million tokens
 
-14 GLM models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-22**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
+14 GLM models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-23**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
 
-**GLM does not have one cache-read rate — it has 10.** Across 14 rows the discount runs from 15.0% to 98.8% of that row's own input price. So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, GLM's list input price overstates what an agent pays by a median **4.1×** (range 1.0×–4.9×).
+**GLM does not have one cache-read rate — it has 9.** Across 14 rows the discount runs from 15.0% to 98.8% of that row's own input price. So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, GLM's list input price overstates what an agent pays by a median **4.1×** (range 1.0×–4.9×).
 
 2 rows are marked `batch` — the batch entries the catalog lists separately. They are kept apart on purpose: folding them in would read as if a normal call cost half of what it does.
 
@@ -16,9 +16,9 @@ Every GLM model in the catalog that has been ranked in an agent category, priced
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **$0.0097** | $0.023 | $0.009 | $0.068 | [GLM 5.3 Flash](https://openrouter.ai/z-ai/glm-5.3-flash:batch) `batch` | 1M | — | #29 pdf |
 | **$0.0162** | $0.08 | $0.012 | $0.50 | [GLM 5.3 Flash (TEE)](https://openrouter.ai/z-ai/glm-5.3-flash:tee) | 1M | — | #29 pdf |
-| **$0.0253** | $0.11 | $0.02 | $0.60 | [GLM 5.3 Flash](https://openrouter.ai/z-ai/glm-5.3-flash) | 1M | — | #29 pdf |
-| **$0.0734** | $0.28 | $0.061 | $1.249 | [GLM 5.3](https://openrouter.ai/z-ai/glm-5.3:batch) `batch` | 1M | — | #2 htmlslides |
-| **$0.0808** | $0.0774 | $0.0765 | $1.554 | [GLM 5.3](https://openrouter.ai/z-ai/glm-5.3) | 1M | — | #2 htmlslides |
+| **$0.0181** | $0.075 | $0.015 | $0.25 | [GLM 5.3 Flash](https://openrouter.ai/z-ai/glm-5.3-flash) | 1M | — | #29 pdf |
+| **$0.0734** | $0.28 | $0.061 | $1.249 | [GLM 5.3](https://openrouter.ai/z-ai/glm-5.3:batch) `batch` | 1M | — | #7 htmlslides |
+| **$0.0808** | $0.0774 | $0.0765 | $1.554 | [GLM 5.3](https://openrouter.ai/z-ai/glm-5.3) | 1M | — | #7 htmlslides |
 | **$0.0979** | $0.40 | $0.08 | $1.75 | [GLM 4.7](https://openrouter.ai/z-ai/glm-4.7) | 202K | — | #33 godotgamedev |
 | **$0.1218** | $0.50 | $0.10 | $2.00 | [GLM 4.6](https://openrouter.ai/z-ai/glm-4.6) | 202K | — | #15 godotgamedev |
 | **$0.1448** | $0.60 | $0.12 | $1.92 | [GLM 5](https://openrouter.ai/z-ai/glm-5) | 204K | — | #18 godotgamedev |
@@ -27,7 +27,7 @@ Every GLM model in the catalog that has been ranked in an agent category, priced
 | **$0.2538** | $1.25 | $0.20 | $4.00 | [GLM 5.1 (TEE)](https://openrouter.ai/z-ai/glm-5.1:tee) | 202K | — | #2 agenticslides |
 | **$0.29** | $1.20 | $0.24 | $4.00 | [GLM 5V Turbo](https://openrouter.ai/z-ai/glm-5v-turbo) | 202K | — | #5 agenticslides |
 | **$0.3184** | $1.40 | $0.26 | $4.40 | [GLM 5.4](https://openrouter.ai/z-ai/glm-5.4) | 1M | — | #5 mobileapps |
-| **$0.5203** | $1.80 | $0.45 | $5.75 | [GLM 5.3 (TEE)](https://openrouter.ai/z-ai/glm-5.3:tee) | 1M | — | #2 htmlslides |
+| **$0.5203** | $1.80 | $0.45 | $5.75 | [GLM 5.3 (TEE)](https://openrouter.ai/z-ai/glm-5.3:tee) | 1M | — | #7 htmlslides |
 
 Cheapest GLM row an agent can call normally is **GLM 5.3 Flash (TEE)** at $0.0162 per million; the dearest is $0.5203, 32× more. Both numbers exclude the `batch` rows above. Both are computed, not quoted — the arithmetic and the weights are in the JSON.
 
@@ -39,9 +39,9 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | Vendor | Rows | Cache read, % of its own input | List price overstates the agent bill by | Cheapest non-`batch` row at agent mix |
 | --- | --- | --- | --- | --- |
 | xiaomi | 1 | 0.8% | 18.4× | $0.0237 |
+| DeepSeek | 7 | 2–22.5% | 11.0× | $0.0017 |
 | tencent | 1 | 5% | 10.3× | $0.0407 |
 | Gemini | 22 | 5–10% | 8.2× | $0.0769 |
-| DeepSeek | 7 | 2–26.5% | 7.6× | $0.0077 |
 | baidu | 1 | 10% | 6.8× | $0.0415 |
 | Claude | 25 | 2.5–10% | 6.6× | $0.0151 |
 | OpenAI | 13 | 5–10.4% | 6.5× | $0.2042 |
@@ -57,7 +57,7 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | stepfun | 1 | 20% | 4.0× | $0.0497 |
 | Kimi | 9 | 7.6–94.8% | 3.6× | $0.1288 |
 
-The spread in that fourth column is the whole point: Gemini at 8.2× against Kimi at 3.6×, across 22 and 9 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
+The spread in that fourth column is the whole point: DeepSeek at 11.0× against Kimi at 3.6×, across 7 and 9 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
 
 
 [All models, every vendor, one table](../prices.md) · [Put your own token counts in](https://xyzs996.github.io/llm-cost-calculator/) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)

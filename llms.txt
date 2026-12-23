@@ -22,133 +22,133 @@ The write-ups are in English. The dataset itself is language-neutral (figures pl
 - [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json): the same rows, machine-readable.
 - [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv): the same rows, one line each.
 
-## Model list prices (123 models, read 2026-12-22)
+## Model list prices (123 models, read 2026-12-23)
 
 Per million tokens, for models ranked in an agents category of the Design Arena. Quoted from OpenRouter's public catalog on the date above — this is list price, not a bill: cache hits, batch tiers and providers all price differently, and rows marked (batch) are the catalog's separate batch entries. Full table: https://spectracodeai.com/prices.html
 
-- **GLM 5.3 Flash (batch)** — $0.023 in / $0.068 out per 1M tokens, 1048576 token context, best agents rank #29 in pdf (2026-12-22). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
-- **DeepSeek V4.1 Flash 1214** — $0.034 in / $0.46 out per 1M tokens, 1048576 token context, best agents rank #4 in codetovideo (2026-12-22).
-- **DeepSeek V4.1 Flash 1017 (batch)** — $0.035 in / $0.149 out per 1M tokens, 1048576 token context, best agents rank #13 in spreadsheet (2026-12-22).
-- **DeepSeek V4.1 Flash 1214 (batch)** — $0.045 in / $0.194 out per 1M tokens, 1048576 token context, best agents rank #4 in codetovideo (2026-12-22).
-- **Claude Haiku 5.5 (batch)** — $0.05 in / $0.25 out per 1M tokens, 1000000 token context, best agents rank #21 in spreadsheet (2026-12-22).
-- **GLM 5.3** — $0.0774 in / $1.554 out per 1M tokens, 1048576 token context, best agents rank #2 in htmlslides (2026-12-22). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
-- **GLM 5.3 Flash (TEE)** — $0.08 in / $0.5 out per 1M tokens, 1048576 token context, best agents rank #29 in pdf (2026-12-22).
-- **DeepSeek V4.1 Flash 1017** — $0.098 in / $0.294 out per 1M tokens, 1048576 token context, best agents rank #13 in spreadsheet (2026-12-22).
-- **Claude Haiku 5.5** — $0.1 in / $0.5 out per 1M tokens, 1000000 token context, best agents rank #21 in spreadsheet (2026-12-22).
-- **GLM 5.3 Flash** — $0.11 in / $0.6 out per 1M tokens, 1048576 token context, best agents rank #29 in pdf (2026-12-22). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
-- **Beam 1.0 501B A23B** — $0.125 in / $0.4 out per 1M tokens, 1048576 token context, best agents rank #36 in spreadsheet (2026-12-22).
-- **Nemotron 3.5 Super VL** — $0.15 in / $0.47 out per 1M tokens, 1048576 token context, best agents rank #38 in codetovideo (2026-12-22).
-- **Inkling 2 Small** — $0.15 in / $0.5 out per 1M tokens, 1048576 token context, best agents rank #6 in spreadsheet (2026-12-22).
-- **Solar Pro 4** — $0.15 in / $0.6 out per 1M tokens, 524288 token context, best agents rank #47 in webapps (2026-12-22).
-- **Kimi K3** — $0.192 in / $15.9 out per 1M tokens, 1048576 token context, best agents rank #4 in agenticgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
-- **Step 3.7 Flash** — $0.2 in / $1.15 out per 1M tokens, 256000 token context, best agents rank #39 in codetovideo (2026-12-22).
-- **MiniMax M3 (batch)** — $0.224 in / $0.88 out per 1M tokens, 524288 token context, best agents rank #13 in htmlslides (2026-12-22). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
-- **Kimi K3.1 Pro** — $0.2298 in / $8.991 out per 1M tokens, 1048576 token context, best agents rank #1 in python-pptxslides (2026-12-22).
-- **Qwen3.7 Plus (batch)** — $0.23 in / $0.92 out per 1M tokens, 262144 token context, best agents rank #5 in spreadsheet (2026-12-22).
-- **Muse Glimmer 30B (batch)** — $0.24 in / $0.96 out per 1M tokens, 131072 token context, best agents rank #37 in codetovideo (2026-12-22).
-- **Gemini 3 Flash Preview (batch)** — $0.25 in / $1.5 out per 1M tokens, 1048576 token context, best agents rank #8 in agenticslides (2026-12-22).
-- **ERNIE-5.5-Flash-Preview** — $0.28 in / $1.13 out per 1M tokens, 1024000 token context, best agents rank #34 in pdf (2026-12-22).
-- **GLM 5.3 (batch)** — $0.28 in / $1.249 out per 1M tokens, 1048576 token context, best agents rank #2 in htmlslides (2026-12-22). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
-- **Inkling 2 Small (TEE)** — $0.3 in / $1.0 out per 1M tokens, 524288 token context, best agents rank #6 in spreadsheet (2026-12-22).
-- **DeepSeek V4.1 Flash 1017 (TEE)** — $0.3 in / $1.2 out per 1M tokens, 1048576 token context, best agents rank #13 in spreadsheet (2026-12-22).
-- **Muse Glimmer 30B** — $0.3 in / $1.2 out per 1M tokens, 131072 token context, best agents rank #37 in codetovideo (2026-12-22).
-- **MiniMax M3** — $0.3 in / $1.2 out per 1M tokens, 1048576 token context, best agents rank #13 in htmlslides (2026-12-22). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
-- **Nemotron 3 Ultra** — $0.3 in / $1.2 out per 1M tokens, 262144 token context, best agents rank #25 in spreadsheet (2026-12-22).
-- **Qwen3.7 Plus** — $0.32 in / $1.28 out per 1M tokens, 1000000 token context, best agents rank #5 in spreadsheet (2026-12-22).
-- **Qwen3.6 Plus** — $0.325 in / $1.95 out per 1M tokens, 1000000 token context, best agents rank #36 in codetovideo (2026-12-22).
-- **Kimi K3.1 Pro (batch)** — $0.372 in / $5.583 out per 1M tokens, 1048576 token context, best agents rank #1 in python-pptxslides (2026-12-22).
-- **Gemini 3.6 Flash (batch)** — $0.375 in / $1.875 out per 1M tokens, 1048576 token context, best agents rank #16 in agenticgamedev (2026-12-22).
-- **Gemini 3.7 Flash (batch)** — $0.375 in / $1.875 out per 1M tokens, 1048576 token context, best agents rank #7 in agenticgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
-- **Gemini 3.8 Flash (batch)** — $0.375 in / $1.875 out per 1M tokens, 1048576 token context, best agents rank #5 in godotgamedev (2026-12-22).
-- **GLM 4.7** — $0.4 in / $1.75 out per 1M tokens, 202752 token context, best agents rank #33 in godotgamedev (2026-12-22).
-- **Hy4** — $0.417 in / $1.2505 out per 1M tokens, 1048576 token context, best agents rank #9 in spreadsheet (2026-12-22).
-- **MiMo-V2.6-Pro** — $0.435 in / $0.87 out per 1M tokens, 1048576 token context, best agents rank #18 in webapps (2026-12-22). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
-- **GLM 4.6** — $0.5 in / $2.0 out per 1M tokens, 202752 token context, best agents rank #15 in godotgamedev (2026-12-22).
-- **Gemini 3 Flash Preview** — $0.5 in / $3.0 out per 1M tokens, 1048576 token context, best agents rank #8 in agenticslides (2026-12-22).
-- **DeepSeek V4.1 Flash 1214 (TEE)** — $0.55 in / $1.4 out per 1M tokens, 1048576 token context, best agents rank #4 in codetovideo (2026-12-22).
-- **MiniMax M2.7** — $0.6 in / $1.8 out per 1M tokens, 196608 token context, best agents rank #19 in spreadsheet (2026-12-22). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
-- **GLM 5** — $0.6 in / $1.92 out per 1M tokens, 204800 token context, best agents rank #18 in godotgamedev (2026-12-22).
-- **Kimi K2.5** — $0.6 in / $3.0 out per 1M tokens, 262144 token context, best agents rank #8 in godotgamedev (2026-12-22).
-- **GLM 5.2** — $0.62 in / $2.42 out per 1M tokens, 1048576 token context, best agents rank #9 in agenticgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/bypass-codex-rate-limits-the-local-proxy-path-to-70-cost.html
-- **Kimi K2.7 Code** — $0.63 in / $3.5 out per 1M tokens, 262144 token context, best agents rank #11 in htmlslides (2026-12-22).
-- **Kimi K2.6** — $0.65 in / $3.41 out per 1M tokens, 262144 token context, best agents rank #2 in agentichtmlslides (2026-12-22). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
-- **Gemini 3.6 Flash** — $0.75 in / $3.75 out per 1M tokens, 1048576 token context, best agents rank #16 in agenticgamedev (2026-12-22).
-- **Gemini 3.7 Flash** — $0.75 in / $3.75 out per 1M tokens, 1048576 token context, best agents rank #7 in agenticgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
-- **Gemini 4 Hydrogen (batch)** — $0.75 in / $3.75 out per 1M tokens, 1048576 token context, best agents rank #8 in codetovideo (2026-12-22).
-- **Gemini Helium (batch)** — $0.75 in / $3.75 out per 1M tokens, 1048576 token context, best agents rank #6 in pdf (2026-12-22).
-- **Gemini 3.5 Flash (batch)** — $0.75 in / $4.5 out per 1M tokens, 1048576 token context, best agents rank #2 in agenticslides(python-pptx) (2026-12-22).
-- **Gemini 3.8 Flash** — $0.825 in / $4.125 out per 1M tokens, 1048576 token context, best agents rank #5 in godotgamedev (2026-12-22).
-- **GPT-5.2 (batch)** — $0.875 in / $7.0 out per 1M tokens, 400000 token context, best agents rank #20 in godotgamedev (2026-12-22).
-- **DeepSeek V4 Pro 0423** — $0.888188 in / $1.5082 out per 1M tokens, 1048576 token context, best agents rank #32 in godotgamedev (2026-12-22).
-- **GLM 5.1** — $0.966 in / $3.036 out per 1M tokens, 204800 token context, best agents rank #2 in agenticslides (2026-12-22).
-- **Grok 4.3 (batch)** — $1.0 in / $2.0 out per 1M tokens, 1000000 token context, best agents rank #8 in pptxslides (2026-12-22).
-- **Claude Sonnet 5.5 (batch)** — $1.0 in / $5.0 out per 1M tokens, 1000000 token context, best agents rank #4 in fullstack (2026-12-22).
-- **Claude Sonnet 5 (batch)** — $1.0 in / $5.0 out per 1M tokens, 1000000 token context, best agents rank #8 in agenticgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
-- **GPT-6.1 Sol (batch)** — $1.0 in / $5.0 out per 1M tokens, 1050000 token context, best agents rank #4 in blender3d (2026-12-22). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
-- **Gemini 3.1 Pro Preview (batch)** — $1.0 in / $6.0 out per 1M tokens, 1048576 token context, best agents rank #4 in agentichtmlslides (2026-12-22).
-- **GLM 5V Turbo** — $1.2 in / $4.0 out per 1M tokens, 202752 token context, best agents rank #5 in agenticslides (2026-12-22).
-- **Inkling** — $1.2 in / $5.0 out per 1M tokens, 1048576 token context, best agents rank #35 in webapps (2026-12-22).
-- **Grok 4.20** — $1.25 in / $2.5 out per 1M tokens, 2000000 token context, best agents rank #4 in htmlslides (2026-12-22).
-- **Grok 4.3** — $1.25 in / $2.5 out per 1M tokens, 1000000 token context, best agents rank #8 in pptxslides (2026-12-22).
-- **GLM 5.1 (TEE)** — $1.25 in / $4.0 out per 1M tokens, 202752 token context, best agents rank #2 in agenticslides (2026-12-22).
-- **Muse Spark 1.1** — $1.25 in / $4.25 out per 1M tokens, 1048576 token context, best agents rank #12 in agenticgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.html
-- **Muse Spark 1.2** — $1.25 in / $4.25 out per 1M tokens, 1048576 token context, best agents rank #14 in agenticgamedev (2026-12-22).
-- **Muse Spark 1.3** — $1.25 in / $4.25 out per 1M tokens, 1048576 token context, best agents rank #9 in androidnative (2026-12-22).
-- **Muse Spark Open** — $1.25 in / $4.25 out per 1M tokens, 1048576 token context, best agents rank #27 in mobileapps (2026-12-22).
-- **GPT-5.4 (batch)** — $1.25 in / $7.5 out per 1M tokens, 1050000 token context, best agents rank #23 in godotgamedev (2026-12-22).
-- **GPT-5.1-Codex** — $1.25 in / $10.0 out per 1M tokens, 400000 token context, best agents rank #29 in mobileapps (2026-12-22).
-- **GLM 5.4** — $1.4 in / $4.4 out per 1M tokens, 1048576 token context, best agents rank #5 in mobileapps (2026-12-22).
-- **Qwen3.7 Max** — $1.475 in / $4.425 out per 1M tokens, 1000000 token context, best agents rank #17 in godotgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
-- **Claude Sonnet 4.6 (batch)** — $1.5 in / $7.5 out per 1M tokens, 1000000 token context, best agents rank #6 in godotgamedev (2026-12-22).
-- **Gemini 4 Hydrogen** — $1.5 in / $7.5 out per 1M tokens, 1048576 token context, best agents rank #8 in codetovideo (2026-12-22).
-- **Gemini 4 Neon (batch)** — $1.5 in / $7.5 out per 1M tokens, 1048576 token context, best agents rank #1 in codeart (2026-12-22).
-- **Gemini Helium** — $1.5 in / $7.5 out per 1M tokens, 1048576 token context, best agents rank #6 in pdf (2026-12-22).
-- **Gemini 3.5 Flash** — $1.5 in / $9.0 out per 1M tokens, 1048576 token context, best agents rank #2 in agenticslides(python-pptx) (2026-12-22).
-- **Grok 4.6 (batch)** — $1.6 in / $4.8 out per 1M tokens, 500000 token context, best agents rank #4 in godotgamedev (2026-12-22).
-- **Grok 4.7 (batch)** — $1.6 in / $4.8 out per 1M tokens, 500000 token context, best agents rank #2 in spreadsheet (2026-12-22).
-- **GPT-5.2** — $1.75 in / $14.0 out per 1M tokens, 400000 token context, best agents rank #20 in godotgamedev (2026-12-22).
-- **GPT-5.2-Codex** — $1.75 in / $14.0 out per 1M tokens, 400000 token context, best agents rank #20 in androidnative (2026-12-22).
-- **GPT-5.3-Codex** — $1.75 in / $14.0 out per 1M tokens, 400000 token context, best agents rank #25 in godotgamedev (2026-12-22).
-- **GLM 5.3 (TEE)** — $1.8 in / $5.75 out per 1M tokens, 1048576 token context, best agents rank #2 in htmlslides (2026-12-22).
-- **Kimi K3 (TEE)** — $1.85 in / $9.5 out per 1M tokens, 1048576 token context, best agents rank #4 in agenticgamedev (2026-12-22).
-- **Grok 4.5** — $2.0 in / $6.0 out per 1M tokens, 500000 token context, best agents rank #6 in agenticgamedev (2026-12-22).
-- **Grok 4.6** — $2.0 in / $6.0 out per 1M tokens, 500000 token context, best agents rank #4 in godotgamedev (2026-12-22).
-- **Grok 4.7** — $2.0 in / $6.0 out per 1M tokens, 500000 token context, best agents rank #2 in spreadsheet (2026-12-22).
-- **Claude Opus 5.5 (batch)** — $2.0 in / $10.0 out per 1M tokens, 1000000 token context, best agents rank #2 in androidnative (2026-12-22). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
-- **Claude Sonnet 5** — $2.0 in / $10.0 out per 1M tokens, 1000000 token context, best agents rank #8 in agenticgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
-- **Claude Sonnet 5.5** — $2.0 in / $10.0 out per 1M tokens, 1000000 token context, best agents rank #4 in fullstack (2026-12-22).
-- **Gemini 4 Argon (batch)** — $2.0 in / $10.0 out per 1M tokens, 1048576 token context, best agents rank #1 in agenticgamedev (2026-12-22).
-- **Gemini 4 Carbon (batch)** — $2.0 in / $10.0 out per 1M tokens, 1048576 token context, best agents rank #1 in pdf (2026-12-22). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
-- **GPT-6.1 Sol** — $2.0 in / $10.0 out per 1M tokens, 1050000 token context, best agents rank #4 in blender3d (2026-12-22). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
-- **Gemini 3.1 Pro Preview** — $2.0 in / $12.0 out per 1M tokens, 1048576 token context, best agents rank #4 in agentichtmlslides (2026-12-22).
-- **Kimi K3 (batch)** — $2.28 in / $11.4 out per 1M tokens, 1048576 token context, best agents rank #4 in agenticgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
-- **Claude Opus 4.5 (batch)** — $2.5 in / $12.5 out per 1M tokens, 200000 token context, best agents rank #30 in androidnative (2026-12-22).
-- **Claude Opus 4.6 (batch)** — $2.5 in / $12.5 out per 1M tokens, 1000000 token context, best agents rank #11 in agenticgamedev (2026-12-22).
-- **Claude Opus 4.8 (batch)** — $2.5 in / $12.5 out per 1M tokens, 1000000 token context, best agents rank #1 in agenticslides (2026-12-22).
-- **Claude Opus 5 (batch)** — $2.5 in / $12.5 out per 1M tokens, 1000000 token context, best agents rank #2 in mobileapps (2026-12-22). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
-- **GPT-5.4** — $2.5 in / $15.0 out per 1M tokens, 1050000 token context, best agents rank #23 in godotgamedev (2026-12-22).
-- **GPT-5.5 (batch)** — $2.5 in / $15.0 out per 1M tokens, 1050000 token context, best agents rank #6 in agenticslides (2026-12-22).
-- **Claude Sonnet 4.5** — $3.0 in / $15.0 out per 1M tokens, 1000000 token context, best agents rank #49 in webapps (2026-12-22). Written up: https://spectracodeai.com/articles/shipping-a-swiftui-app-with-ai-where-it-shines-and-where-it.html
-- **Claude Sonnet 4.6** — $3.0 in / $15.0 out per 1M tokens, 1000000 token context, best agents rank #6 in godotgamedev (2026-12-22).
-- **Gemini 4 Neon** — $3.0 in / $15.0 out per 1M tokens, 1048576 token context, best agents rank #1 in codeart (2026-12-22).
-- **Claude Fable 5.2 (batch)** — $4.0 in / $20.0 out per 1M tokens, 1000000 token context, best agents rank #1 in spreadsheet (2026-12-22). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
-- **Claude Opus 5.5** — $4.0 in / $20.0 out per 1M tokens, 1000000 token context, best agents rank #2 in androidnative (2026-12-22). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
-- **Gemini 4 Argon** — $4.0 in / $20.0 out per 1M tokens, 1048576 token context, best agents rank #1 in agenticgamedev (2026-12-22).
-- **Gemini 4 Carbon** — $4.0 in / $20.0 out per 1M tokens, 1048576 token context, best agents rank #1 in pdf (2026-12-22). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
-- **Muse Wonder** — $4.0 in / $20.0 out per 1M tokens, 1048576 token context, best agents rank #7 in htmlslides (2026-12-22).
-- **Kimi K3.1 Pro (TEE)** — $4.0 in / $20.0 out per 1M tokens, 1048576 token context, best agents rank #1 in python-pptxslides (2026-12-22).
-- **GPT-6.3 Astra (batch)** — $4.0 in / $20.0 out per 1M tokens, 1050000 token context, best agents rank #1 in androidnative (2026-12-22).
-- **Claude Fable 5.1 (batch)** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #1 in godotgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.html
-- **Claude Fable 5 (batch)** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #1 in agentichtmlslides (2026-12-22). Written up: https://spectracodeai.com/articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.html
-- **Claude Opus 4.5** — $5.0 in / $25.0 out per 1M tokens, 200000 token context, best agents rank #30 in androidnative (2026-12-22).
-- **Claude Opus 4.6** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #11 in agenticgamedev (2026-12-22).
-- **Claude Opus 4.8** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #1 in agenticslides (2026-12-22).
-- **Claude Opus 5** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #2 in mobileapps (2026-12-22). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
-- **GPT-5.5** — $5.0 in / $30.0 out per 1M tokens, 1050000 token context, best agents rank #6 in agenticslides (2026-12-22).
-- **Claude Fable 5.2** — $8.0 in / $40.0 out per 1M tokens, 1000000 token context, best agents rank #1 in spreadsheet (2026-12-22). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
-- **GPT-6.3 Astra** — $8.0 in / $40.0 out per 1M tokens, 1050000 token context, best agents rank #1 in androidnative (2026-12-22).
-- **Claude Fable 5** — $10.0 in / $50.0 out per 1M tokens, 1000000 token context, best agents rank #1 in agentichtmlslides (2026-12-22). Written up: https://spectracodeai.com/articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.html
-- **Claude Fable 5.1** — $10.0 in / $50.0 out per 1M tokens, 1000000 token context, best agents rank #1 in godotgamedev (2026-12-22). Written up: https://spectracodeai.com/articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.html
+- **DeepSeek V4.1 Flash 1214** — $0.019 in / $0.13 out per 1M tokens, 1048576 token context, best agents rank #4 in codetovideo (2026-12-23).
+- **GLM 5.3 Flash (batch)** — $0.023 in / $0.068 out per 1M tokens, 1048576 token context, best agents rank #29 in pdf (2026-12-23). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
+- **DeepSeek V4.1 Flash 1214 (batch)** — $0.025 in / $0.095 out per 1M tokens, 1048576 token context, best agents rank #4 in codetovideo (2026-12-23).
+- **DeepSeek V4.1 Flash 1017 (batch)** — $0.035 in / $0.149 out per 1M tokens, 1048576 token context, best agents rank #14 in spreadsheet (2026-12-23).
+- **Claude Haiku 5.5 (batch)** — $0.05 in / $0.25 out per 1M tokens, 1000000 token context, best agents rank #21 in spreadsheet (2026-12-23).
+- **GLM 5.3 Flash** — $0.075 in / $0.25 out per 1M tokens, 1048576 token context, best agents rank #29 in pdf (2026-12-23). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
+- **GLM 5.3** — $0.0774 in / $1.554 out per 1M tokens, 1048576 token context, best agents rank #7 in htmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
+- **GLM 5.3 Flash (TEE)** — $0.08 in / $0.5 out per 1M tokens, 1048576 token context, best agents rank #29 in pdf (2026-12-23).
+- **DeepSeek V4.1 Flash 1017** — $0.098 in / $0.294 out per 1M tokens, 1048576 token context, best agents rank #14 in spreadsheet (2026-12-23).
+- **Claude Haiku 5.5** — $0.1 in / $0.5 out per 1M tokens, 1000000 token context, best agents rank #21 in spreadsheet (2026-12-23).
+- **Beam 1.0 501B A23B** — $0.125 in / $0.4 out per 1M tokens, 1048576 token context, best agents rank #37 in spreadsheet (2026-12-23).
+- **Nemotron 3.5 Super VL** — $0.15 in / $0.47 out per 1M tokens, 1048576 token context, best agents rank #38 in codetovideo (2026-12-23).
+- **Inkling 2 Small** — $0.15 in / $0.5 out per 1M tokens, 1048576 token context, best agents rank #5 in spreadsheet (2026-12-23).
+- **Solar Pro 4** — $0.15 in / $0.6 out per 1M tokens, 524288 token context, best agents rank #47 in webapps (2026-12-23).
+- **Kimi K3** — $0.192 in / $15.9 out per 1M tokens, 1048576 token context, best agents rank #3 in htmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
+- **Step 3.7 Flash** — $0.2 in / $1.15 out per 1M tokens, 256000 token context, best agents rank #39 in codetovideo (2026-12-23).
+- **MiniMax M3 (batch)** — $0.224 in / $0.88 out per 1M tokens, 524288 token context, best agents rank #12 in htmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
+- **Qwen3.7 Plus (batch)** — $0.23 in / $0.92 out per 1M tokens, 262144 token context, best agents rank #6 in spreadsheet (2026-12-23).
+- **Muse Glimmer 30B (batch)** — $0.24 in / $0.96 out per 1M tokens, 131072 token context, best agents rank #37 in codetovideo (2026-12-23).
+- **Gemini 3 Flash Preview (batch)** — $0.25 in / $1.5 out per 1M tokens, 1048576 token context, best agents rank #8 in agenticslides (2026-12-23).
+- **ERNIE-5.5-Flash-Preview** — $0.28 in / $1.13 out per 1M tokens, 1024000 token context, best agents rank #34 in pdf (2026-12-23).
+- **GLM 5.3 (batch)** — $0.28 in / $1.249 out per 1M tokens, 1048576 token context, best agents rank #7 in htmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
+- **Inkling 2 Small (TEE)** — $0.3 in / $1.0 out per 1M tokens, 524288 token context, best agents rank #5 in spreadsheet (2026-12-23).
+- **DeepSeek V4.1 Flash 1017 (TEE)** — $0.3 in / $1.2 out per 1M tokens, 1048576 token context, best agents rank #14 in spreadsheet (2026-12-23).
+- **Muse Glimmer 30B** — $0.3 in / $1.2 out per 1M tokens, 131072 token context, best agents rank #37 in codetovideo (2026-12-23).
+- **MiniMax M3** — $0.3 in / $1.2 out per 1M tokens, 1048576 token context, best agents rank #12 in htmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
+- **Nemotron 3 Ultra** — $0.3 in / $1.2 out per 1M tokens, 262144 token context, best agents rank #25 in spreadsheet (2026-12-23).
+- **Kimi K3.1 Pro** — $0.3 in / $8.0 out per 1M tokens, 1048576 token context, best agents rank #1 in python-pptxslides (2026-12-23).
+- **Qwen3.7 Plus** — $0.32 in / $1.28 out per 1M tokens, 1000000 token context, best agents rank #6 in spreadsheet (2026-12-23).
+- **Qwen3.6 Plus** — $0.325 in / $1.95 out per 1M tokens, 1000000 token context, best agents rank #36 in codetovideo (2026-12-23).
+- **Kimi K3.1 Pro (batch)** — $0.372 in / $5.583 out per 1M tokens, 1048576 token context, best agents rank #1 in python-pptxslides (2026-12-23).
+- **Gemini 3.6 Flash (batch)** — $0.375 in / $1.875 out per 1M tokens, 1048576 token context, best agents rank #16 in agenticgamedev (2026-12-23).
+- **Gemini 3.7 Flash (batch)** — $0.375 in / $1.875 out per 1M tokens, 1048576 token context, best agents rank #7 in agenticgamedev (2026-12-23). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
+- **Gemini 3.8 Flash (batch)** — $0.375 in / $1.875 out per 1M tokens, 1048576 token context, best agents rank #5 in godotgamedev (2026-12-23).
+- **GLM 4.7** — $0.4 in / $1.75 out per 1M tokens, 202752 token context, best agents rank #33 in godotgamedev (2026-12-23).
+- **Hy4** — $0.417 in / $1.2505 out per 1M tokens, 1048576 token context, best agents rank #9 in spreadsheet (2026-12-23).
+- **MiMo-V2.6-Pro** — $0.435 in / $0.87 out per 1M tokens, 1048576 token context, best agents rank #18 in webapps (2026-12-23). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
+- **GLM 4.6** — $0.5 in / $2.0 out per 1M tokens, 202752 token context, best agents rank #15 in godotgamedev (2026-12-23).
+- **Gemini 3 Flash Preview** — $0.5 in / $3.0 out per 1M tokens, 1048576 token context, best agents rank #8 in agenticslides (2026-12-23).
+- **DeepSeek V4.1 Flash 1214 (TEE)** — $0.55 in / $1.4 out per 1M tokens, 1048576 token context, best agents rank #4 in codetovideo (2026-12-23).
+- **MiniMax M2.7** — $0.6 in / $1.8 out per 1M tokens, 196608 token context, best agents rank #19 in spreadsheet (2026-12-23). Written up: https://spectracodeai.com/articles/same-model-230x-the-price-how-provider-routing-quietly.html
+- **GLM 5** — $0.6 in / $1.92 out per 1M tokens, 204800 token context, best agents rank #18 in godotgamedev (2026-12-23).
+- **Kimi K2.5** — $0.6 in / $3.0 out per 1M tokens, 262144 token context, best agents rank #8 in godotgamedev (2026-12-23).
+- **GLM 5.2** — $0.62 in / $2.42 out per 1M tokens, 1048576 token context, best agents rank #9 in agenticgamedev (2026-12-23). Written up: https://spectracodeai.com/articles/bypass-codex-rate-limits-the-local-proxy-path-to-70-cost.html
+- **Kimi K2.7 Code** — $0.63 in / $3.5 out per 1M tokens, 262144 token context, best agents rank #10 in htmlslides (2026-12-23).
+- **Kimi K2.6** — $0.65 in / $3.41 out per 1M tokens, 262144 token context, best agents rank #2 in agentichtmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
+- **Gemini 3.6 Flash** — $0.75 in / $3.75 out per 1M tokens, 1048576 token context, best agents rank #16 in agenticgamedev (2026-12-23).
+- **Gemini 3.7 Flash** — $0.75 in / $3.75 out per 1M tokens, 1048576 token context, best agents rank #7 in agenticgamedev (2026-12-23). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
+- **Gemini 4 Hydrogen (batch)** — $0.75 in / $3.75 out per 1M tokens, 1048576 token context, best agents rank #8 in codetovideo (2026-12-23).
+- **Gemini Helium (batch)** — $0.75 in / $3.75 out per 1M tokens, 1048576 token context, best agents rank #2 in pdf (2026-12-23).
+- **Gemini 3.5 Flash (batch)** — $0.75 in / $4.5 out per 1M tokens, 1048576 token context, best agents rank #2 in agenticslides(python-pptx) (2026-12-23).
+- **Gemini 3.8 Flash** — $0.825 in / $4.125 out per 1M tokens, 1048576 token context, best agents rank #5 in godotgamedev (2026-12-23).
+- **GPT-5.2 (batch)** — $0.875 in / $7.0 out per 1M tokens, 400000 token context, best agents rank #20 in godotgamedev (2026-12-23).
+- **DeepSeek V4 Pro 0423** — $0.888188 in / $1.5082 out per 1M tokens, 1048576 token context, best agents rank #32 in godotgamedev (2026-12-23).
+- **GLM 5.1** — $0.966 in / $3.036 out per 1M tokens, 204800 token context, best agents rank #2 in agenticslides (2026-12-23).
+- **Grok 4.3 (batch)** — $1.0 in / $2.0 out per 1M tokens, 1000000 token context, best agents rank #8 in pptxslides (2026-12-23).
+- **Claude Sonnet 5.5 (batch)** — $1.0 in / $5.0 out per 1M tokens, 1000000 token context, best agents rank #4 in fullstack (2026-12-23).
+- **Claude Sonnet 5 (batch)** — $1.0 in / $5.0 out per 1M tokens, 1000000 token context, best agents rank #6 in htmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
+- **GPT-6.1 Sol (batch)** — $1.0 in / $5.0 out per 1M tokens, 1050000 token context, best agents rank #4 in blender3d (2026-12-23). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
+- **Gemini 3.1 Pro Preview (batch)** — $1.0 in / $6.0 out per 1M tokens, 1048576 token context, best agents rank #4 in agentichtmlslides (2026-12-23).
+- **GLM 5V Turbo** — $1.2 in / $4.0 out per 1M tokens, 202752 token context, best agents rank #5 in agenticslides (2026-12-23).
+- **Inkling** — $1.2 in / $5.0 out per 1M tokens, 1048576 token context, best agents rank #35 in webapps (2026-12-23).
+- **Grok 4.20** — $1.25 in / $2.5 out per 1M tokens, 2000000 token context, best agents rank #8 in htmlslides (2026-12-23).
+- **Grok 4.3** — $1.25 in / $2.5 out per 1M tokens, 1000000 token context, best agents rank #8 in pptxslides (2026-12-23).
+- **GLM 5.1 (TEE)** — $1.25 in / $4.0 out per 1M tokens, 202752 token context, best agents rank #2 in agenticslides (2026-12-23).
+- **Muse Spark 1.1** — $1.25 in / $4.25 out per 1M tokens, 1048576 token context, best agents rank #11 in htmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.html
+- **Muse Spark 1.2** — $1.25 in / $4.25 out per 1M tokens, 1048576 token context, best agents rank #14 in agenticgamedev (2026-12-23).
+- **Muse Spark 1.3** — $1.25 in / $4.25 out per 1M tokens, 1048576 token context, best agents rank #9 in androidnative (2026-12-23).
+- **Muse Spark Open** — $1.25 in / $4.25 out per 1M tokens, 1048576 token context, best agents rank #28 in mobileapps (2026-12-23).
+- **GPT-5.4 (batch)** — $1.25 in / $7.5 out per 1M tokens, 1050000 token context, best agents rank #23 in godotgamedev (2026-12-23).
+- **GPT-5.1-Codex** — $1.25 in / $10.0 out per 1M tokens, 400000 token context, best agents rank #32 in mobileapps (2026-12-23).
+- **GLM 5.4** — $1.4 in / $4.4 out per 1M tokens, 1048576 token context, best agents rank #5 in mobileapps (2026-12-23).
+- **Qwen3.7 Max** — $1.475 in / $4.425 out per 1M tokens, 1000000 token context, best agents rank #17 in godotgamedev (2026-12-23). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
+- **Claude Sonnet 4.6 (batch)** — $1.5 in / $7.5 out per 1M tokens, 1000000 token context, best agents rank #6 in godotgamedev (2026-12-23).
+- **Gemini 4 Hydrogen** — $1.5 in / $7.5 out per 1M tokens, 1048576 token context, best agents rank #8 in codetovideo (2026-12-23).
+- **Gemini 4 Neon (batch)** — $1.5 in / $7.5 out per 1M tokens, 1048576 token context, best agents rank #1 in codeart (2026-12-23).
+- **Gemini Helium** — $1.5 in / $7.5 out per 1M tokens, 1048576 token context, best agents rank #2 in pdf (2026-12-23).
+- **Gemini 3.5 Flash** — $1.5 in / $9.0 out per 1M tokens, 1048576 token context, best agents rank #2 in agenticslides(python-pptx) (2026-12-23).
+- **Grok 4.6 (batch)** — $1.6 in / $4.8 out per 1M tokens, 500000 token context, best agents rank #4 in godotgamedev (2026-12-23).
+- **Grok 4.7 (batch)** — $1.6 in / $4.8 out per 1M tokens, 500000 token context, best agents rank #2 in spreadsheet (2026-12-23).
+- **GPT-5.2** — $1.75 in / $14.0 out per 1M tokens, 400000 token context, best agents rank #20 in godotgamedev (2026-12-23).
+- **GPT-5.2-Codex** — $1.75 in / $14.0 out per 1M tokens, 400000 token context, best agents rank #20 in androidnative (2026-12-23).
+- **GPT-5.3-Codex** — $1.75 in / $14.0 out per 1M tokens, 400000 token context, best agents rank #25 in godotgamedev (2026-12-23).
+- **GLM 5.3 (TEE)** — $1.8 in / $5.75 out per 1M tokens, 1048576 token context, best agents rank #7 in htmlslides (2026-12-23).
+- **Kimi K3 (TEE)** — $1.85 in / $9.5 out per 1M tokens, 1048576 token context, best agents rank #3 in htmlslides (2026-12-23).
+- **Grok 4.5** — $2.0 in / $6.0 out per 1M tokens, 500000 token context, best agents rank #6 in agenticgamedev (2026-12-23).
+- **Grok 4.6** — $2.0 in / $6.0 out per 1M tokens, 500000 token context, best agents rank #4 in godotgamedev (2026-12-23).
+- **Grok 4.7** — $2.0 in / $6.0 out per 1M tokens, 500000 token context, best agents rank #2 in spreadsheet (2026-12-23).
+- **Claude Opus 5.5 (batch)** — $2.0 in / $10.0 out per 1M tokens, 1000000 token context, best agents rank #2 in androidnative (2026-12-23). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
+- **Claude Sonnet 5** — $2.0 in / $10.0 out per 1M tokens, 1000000 token context, best agents rank #6 in htmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.html
+- **Claude Sonnet 5.5** — $2.0 in / $10.0 out per 1M tokens, 1000000 token context, best agents rank #4 in fullstack (2026-12-23).
+- **Gemini 4 Argon (batch)** — $2.0 in / $10.0 out per 1M tokens, 1048576 token context, best agents rank #1 in agenticgamedev (2026-12-23).
+- **Gemini 4 Carbon (batch)** — $2.0 in / $10.0 out per 1M tokens, 1048576 token context, best agents rank #1 in pdf (2026-12-23). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
+- **GPT-6.1 Sol** — $2.0 in / $10.0 out per 1M tokens, 1050000 token context, best agents rank #4 in blender3d (2026-12-23). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
+- **Gemini 3.1 Pro Preview** — $2.0 in / $12.0 out per 1M tokens, 1048576 token context, best agents rank #4 in agentichtmlslides (2026-12-23).
+- **Kimi K3 (batch)** — $2.28 in / $11.4 out per 1M tokens, 1048576 token context, best agents rank #3 in htmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
+- **Claude Opus 4.5 (batch)** — $2.5 in / $12.5 out per 1M tokens, 200000 token context, best agents rank #30 in androidnative (2026-12-23).
+- **Claude Opus 4.6 (batch)** — $2.5 in / $12.5 out per 1M tokens, 1000000 token context, best agents rank #11 in agenticgamedev (2026-12-23).
+- **Claude Opus 4.8 (batch)** — $2.5 in / $12.5 out per 1M tokens, 1000000 token context, best agents rank #1 in agenticslides (2026-12-23).
+- **Claude Opus 5 (batch)** — $2.5 in / $12.5 out per 1M tokens, 1000000 token context, best agents rank #2 in mobileapps (2026-12-23). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
+- **GPT-5.4** — $2.5 in / $15.0 out per 1M tokens, 1050000 token context, best agents rank #23 in godotgamedev (2026-12-23).
+- **GPT-5.5 (batch)** — $2.5 in / $15.0 out per 1M tokens, 1050000 token context, best agents rank #6 in agenticslides (2026-12-23).
+- **Claude Sonnet 4.5** — $3.0 in / $15.0 out per 1M tokens, 1000000 token context, best agents rank #49 in webapps (2026-12-23). Written up: https://spectracodeai.com/articles/shipping-a-swiftui-app-with-ai-where-it-shines-and-where-it.html
+- **Claude Sonnet 4.6** — $3.0 in / $15.0 out per 1M tokens, 1000000 token context, best agents rank #6 in godotgamedev (2026-12-23).
+- **Gemini 4 Neon** — $3.0 in / $15.0 out per 1M tokens, 1048576 token context, best agents rank #1 in codeart (2026-12-23).
+- **Claude Fable 5.2 (batch)** — $4.0 in / $20.0 out per 1M tokens, 1000000 token context, best agents rank #1 in spreadsheet (2026-12-23). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
+- **Claude Opus 5.5** — $4.0 in / $20.0 out per 1M tokens, 1000000 token context, best agents rank #2 in androidnative (2026-12-23). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
+- **Gemini 4 Argon** — $4.0 in / $20.0 out per 1M tokens, 1048576 token context, best agents rank #1 in agenticgamedev (2026-12-23).
+- **Gemini 4 Carbon** — $4.0 in / $20.0 out per 1M tokens, 1048576 token context, best agents rank #1 in pdf (2026-12-23). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
+- **Muse Wonder** — $4.0 in / $20.0 out per 1M tokens, 1048576 token context, best agents rank #13 in blender3d (2026-12-23).
+- **Kimi K3.1 Pro (TEE)** — $4.0 in / $20.0 out per 1M tokens, 1048576 token context, best agents rank #1 in python-pptxslides (2026-12-23).
+- **GPT-6.3 Astra (batch)** — $4.0 in / $20.0 out per 1M tokens, 1050000 token context, best agents rank #1 in androidnative (2026-12-23).
+- **Claude Fable 5.1 (batch)** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #1 in godotgamedev (2026-12-23). Written up: https://spectracodeai.com/articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.html
+- **Claude Fable 5 (batch)** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #1 in agentichtmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.html
+- **Claude Opus 4.5** — $5.0 in / $25.0 out per 1M tokens, 200000 token context, best agents rank #30 in androidnative (2026-12-23).
+- **Claude Opus 4.6** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #11 in agenticgamedev (2026-12-23).
+- **Claude Opus 4.8** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #1 in agenticslides (2026-12-23).
+- **Claude Opus 5** — $5.0 in / $25.0 out per 1M tokens, 1000000 token context, best agents rank #2 in mobileapps (2026-12-23). Written up: https://spectracodeai.com/articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.html
+- **GPT-5.5** — $5.0 in / $30.0 out per 1M tokens, 1050000 token context, best agents rank #6 in agenticslides (2026-12-23).
+- **Claude Fable 5.2** — $8.0 in / $40.0 out per 1M tokens, 1000000 token context, best agents rank #1 in spreadsheet (2026-12-23). Written up: https://spectracodeai.com/articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.html
+- **GPT-6.3 Astra** — $8.0 in / $40.0 out per 1M tokens, 1050000 token context, best agents rank #1 in androidnative (2026-12-23).
+- **Claude Fable 5** — $10.0 in / $50.0 out per 1M tokens, 1000000 token context, best agents rank #1 in agentichtmlslides (2026-12-23). Written up: https://spectracodeai.com/articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.html
+- **Claude Fable 5.1** — $10.0 in / $50.0 out per 1M tokens, 1000000 token context, best agents rank #1 in godotgamedev (2026-12-23). Written up: https://spectracodeai.com/articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.html
 
 ## DeepSeek peak / off-peak hours
 

@@ -13,13 +13,13 @@ Two things: a price table re-read from OpenRouter's catalog every day, and
 
 A coding agent re-reads its context every step, so **95.6% of the tokens
 it sends are cache reads**. Repriced at that mix, the list input price every other table sorts by overstates the bill by a
-median **6.5×** (0.8×–18.4×). Read **2026-12-22**; the three cheapest *to run*:
+median **6.5×** (0.8×–18.4×). Read **2026-12-23**; the three cheapest *to run*:
 
 | $ / 1M at agent mix | $ cache read | $ in | $ out | Model | Best agents rank |
 | --- | --- | --- | --- | --- | --- |
-| **$0.0043** | $0.002 | $0.045 | $0.194 | DeepSeek V4.1 Flash 1214 `batch` | #4 codetovideo |
-| **$0.0046** | $0.0029 | $0.035 | $0.149 | DeepSeek V4.1 Flash 1017 `batch` | #13 spreadsheet |
-| **$0.0075** | $0.005 | $0.05 | $0.25 | Claude Haiku 5.5 `batch` | #21 spreadsheet |
+| **$0.0017** | $0.0006 | $0.019 | $0.13 | DeepSeek V4.1 Flash 1214 | #4 codetovideo |
+| **$0.0022** | $0.001 | $0.025 | $0.095 | DeepSeek V4.1 Flash 1214 `batch` | #4 codetovideo |
+| **$0.0046** | $0.0029 | $0.035 | $0.149 | DeepSeek V4.1 Flash 1017 `batch` | #14 spreadsheet |
 
 [All 123 models](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 
