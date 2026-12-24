@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/109) — that copy has a reply box under it, and this one does not.*
+
 On September 8, 2026, DeepSeek opened a test API for V4.1 Flash. Twenty concurrent requests per account, and the model name carried its own expiry: the window closed on September 10. Two days. Around the same time, LongCat was handing new users 10 million tokens for completing verification, with an API that speaks both OpenAI and Claude formats, so it drops straight into Claude Code, OpenClaw, or Qoder.
 
 The English-language writing on Chinese free tiers is almost entirely lists. Sign up, get X tokens, repeat. What nobody writes about is what happens after you paste that key into an agent. The pricing page says free. The agent finds the three walls the pricing page doesn't mention.
@@ -118,6 +120,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** For the Chinese free tier you personally tried, reply with one word — did real-name verification block your first API call, yes or no? [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/109).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Fi-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md). One required field, and the page you came from is already filled

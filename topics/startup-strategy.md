@@ -21,7 +21,7 @@
 
 On 20 October 2026, the founder of ReelDrop posted two months of numbers to r/SaaS: 1,118 signups in PostHog, 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stri…
 
-[telegra.ph](https://telegra.ph/1118-Signups-28-Paying-Customers--and-Why-83-of-That-Google-Traffic-Was-Fake-Attribution-12-24)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/108) · [telegra.ph](https://telegra.ph/1118-Signups-28-Paying-Customers--and-Why-83-of-That-Google-Traffic-Was-Fake-Attribution-12-24)
 
 ### [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 

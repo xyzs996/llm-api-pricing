@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/108) — that copy has a reply box under it, and this one does not.*
+
 On 20 October 2026, the founder of ReelDrop posted two months of numbers to r/SaaS: 1,118 signups in PostHog, 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stripe fees. In the same post, one channel was clearly the hero — search, with 472 signups and 8 paid conversions, a 1.7% rate, measured on first-touch attribution.
 
 Then the post did what most channel reports never do. It opened Search Console. Of 1,463 clicks that had a query attached, 1,215 were people typing "reeldrop." That's 83%. Every one of those people already knew the product's name before they searched. Whatever put the name in their head, the report booked the credit to Google.
@@ -103,6 +105,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** For your own product, what share of your search clicks are brand-name queries? Reply with that rough percentage — a single number from memory — saying where the answer goes. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/108).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2F1-118-signups-28-paying-customers-and-why-83-of-that-google.md). One required field, and the page you came from is already filled
