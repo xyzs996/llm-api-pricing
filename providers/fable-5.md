@@ -1,6 +1,6 @@
 # Fable 5 costs and claims: every figure from a sentence that names it
 
-24 of the 1136 figures in these field notes come from a sentence that names Fable 5. Each one is quoted verbatim from the write-up it appeared in, with the day that write-up went out.
+25 of the 1176 figures in these field notes come from a sentence that names Fable 5. Each one is quoted verbatim from the write-up it appeared in, with the day that write-up went out.
 
 Some of these are about Fable 5 and some only measure against it — a competitor's price quoted next to Fable 5's belongs here too, because that is the sentence someone searching for the comparison is looking for. The sentence tells you which is which.
 
@@ -8,6 +8,7 @@ Some of these are about Fable 5 and some only measure against it — a competito
 
 ## The figures
 
+- **$3 per million input tokens** — “While Kimi K3 sits higher at $3 per million input tokens and $15 per million output, against $10/$50 for Anthropic's Fable 5, or 30% of the cost, with an intelligence index of 59.7 against 62.1, that three-point gap is what the discount buys for translation, Q&A and code generation.” (2026-12-24) [→](../articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 - **41.2%** — “"More expensive means more reliable" is simply false on this task set, and anyone selling you Fable 5 on quality grounds owes you a number better than 41.2%.” (2026-12-03) [→](../articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
 - **$9.05 per run** — “Fable 5: $9.05 per run, 41.2% Pass@1.” (2026-12-03) [→](../articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
 - **$9.05** — “Fable 5 at $9.05 and 41.2% works out to about $21.97.” (2026-12-03) [→](../articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
@@ -33,14 +34,15 @@ Some of these are about Fable 5 and some only measure against it — a competito
 - **$9.05 per run** — “The most affordable AI model option, Fable 5, costs just $9.05 per run, but delivers only 41.2% accuracy in React projects.” (2026-08-12) [→](../articles/choosing-the-right-ai-model-for-coding-cost-vs-efficiency.md)
 - **$1.43** — “On ReactBench, one run of GPT-5.6 Sol costs about $1.43 while Fable 5 costs $9.05 for the same work — a gap that no per-token price list would have predicted, because the expensive model is not six times more expensive per token, it is six times less efficient at finishing the job.” (2026-08-10) [→](../articles/the-token-cost-war-why-price-per-million-tokens-now-decides.md)
 
-[All 1136 figures, every kind](../figures.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv)
+[All 1176 figures, every kind](../figures.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv)
 
-## Where these 24 came from
+## Where these 25 came from
 
 - [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](../articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/12) · [telegra.ph](https://telegra.ph/16-Billion-Free-Tokens-Is-a-Compression-Ratio-Not-a-Strategy-08-19)
 - [Choosing the Right AI Model for Coding: Cost vs. Efficiency](../articles/choosing-the-right-ai-model-for-coding-cost-vs-efficiency.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/22) · [telegra.ph](https://telegra.ph/Choosing-the-Right-AI-Model-for-Coding-Cost-vs-Efficiency-08-19)
 - [DeepSeek's Peak-Hour Price Is Double — How to Schedule Your Batch Agent Jobs Around It](../articles/deepseek-s-peak-hour-price-is-double-how-to-schedule-your.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/99) · [telegra.ph](https://telegra.ph/DeepSeeks-Peak-Hour-Price-Is-Double--How-to-Schedule-Your-Batch-Agent-Jobs-Around-It-11-27)
 - [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](../articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/104) · [telegra.ph](https://telegra.ph/GPT-56-Sol-Costs-143-per-Run-Fable-5-Costs-905--and-Neither-Clears-50-on-Real-React-Tasks-12-03)
+- [I Moved My Coding Agent Off Claude to Chinese Free Tiers. Here's What the Pricing Pages Don't Tell You](../articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md) · [telegra.ph](https://telegra.ph/I-Moved-My-Coding-Agent-Off-Claude-to-Chinese-Free-Tiers-Heres-What-the-Pricing-Pages-Dont-Tell-You-12-24)
 - [Running DeepSeek V4-Pro Inside Claude Code: A Cost-and-Failure Checklist for Cheap Chinese Coding Models](../articles/running-deepseek-v4-pro-inside-claude-code-a-cost-and.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/93) · [telegra.ph](https://telegra.ph/Running-DeepSeek-V4-Pro-Inside-Claude-Code-A-Cost-and-Failure-Checklist-for-Cheap-Chinese-Coding-Models-11-19)
 - [Stop Hitting the 5-Hour Limit: Routing Your IDE’s AI Requests to Local Models](../articles/stop-hitting-the-5-hour-limit-routing-your-ide-s-ai.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/76) · [telegra.ph](https://telegra.ph/Stop-Hitting-the-5-Hour-Limit-Routing-Your-IDEs-AI-Requests-to-Local-Models-09-25)
 - [The "10x Cheaper" Trap: How to Read AI Coding Costs](../articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/85) · [telegra.ph](https://telegra.ph/The-10x-Cheaper-Trap-How-to-Read-AI-Coding-Costs-11-07)
@@ -54,7 +56,7 @@ Some of these are about Fable 5 and some only measure against it — a competito
 
 **A Fable 5 figure that is not here yet?** Say which metric, which unit, and where you read it — [in one line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=Fable+5). The form already knows it is about Fable 5.
 
-**Or is one of the 24 above already out of date?** [Say which one](https://github.com/xyzs996/llm-api-pricing/issues/new?template=correction.yml&where=Fable+5&title=%5Bcorrection%5D+Fable+5) — the form already knows it is about Fable 5; you only have to say what the number is now.
+**Or is one of the 25 above already out of date?** [Say which one](https://github.com/xyzs996/llm-api-pricing/issues/new?template=correction.yml&where=Fable+5&title=%5Bcorrection%5D+Fable+5) — the form already knows it is about Fable 5; you only have to say what the number is now.
 
 ---
 

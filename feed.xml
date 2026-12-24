@@ -4,8 +4,24 @@
   <id>https://spectracodeai.com/</id>
   <link href="https://spectracodeai.com/"/>
   <link rel="self" href="https://spectracodeai.com/feed.xml"/>
-  <updated>2026-12-17T09:23:00Z</updated>
+  <updated>2026-12-24T09:29:00Z</updated>
   <author><name>xyzs996</name></author>
+  <entry>
+    <title>1,118 Signups, 28 Paying Customers — and Why 83% of That "Google" Traffic Was Fake Attribution</title>
+    <link href="https://spectracodeai.com/articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.html"/>
+    <id>https://spectracodeai.com/articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.html</id>
+    <updated>2026-12-24T09:29:00Z</updated>
+    <published>2026-12-24T09:29:00Z</published>
+    <summary>On 20 October 2026, the founder of ReelDrop posted two months of numbers to r/SaaS: 1,118 signups in PostHog, 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stri…</summary>
+  </entry>
+  <entry>
+    <title>I Moved My Coding Agent Off Claude to Chinese Free Tiers. Here's What the Pricing Pages Don't Tell You</title>
+    <link href="https://spectracodeai.com/articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.html"/>
+    <id>https://spectracodeai.com/articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.html</id>
+    <updated>2026-12-24T07:33:00Z</updated>
+    <published>2026-12-24T07:33:00Z</published>
+    <summary>On September 8, 2026, DeepSeek opened a test API for V4.1 Flash.</summary>
+  </entry>
   <entry>
     <title>1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel</title>
     <link href="https://spectracodeai.com/articles/1-215-of-my-1-463-google-clicks-were-brand-searches.html"/>

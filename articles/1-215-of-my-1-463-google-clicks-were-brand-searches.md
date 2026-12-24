@@ -87,9 +87,9 @@ Those two rarely agree, and only one of them pays rent.
 - [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 - [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 
-[All 88 write-ups](../README.md)
+[All 90 write-ups](../README.md)
 
-The 14 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1122 more, as JSON and CSV.
+The 14 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1162 more, as JSON and CSV.
 
 Topics: [SaaS Business](../topics/saas-business.md) · [Startup Strategy](../topics/startup-strategy.md) · [Micro SaaS](../topics/micro-saas.md) · [Digital Marketing](../topics/digital-marketing.md)
 

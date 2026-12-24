@@ -1,6 +1,6 @@
 # Every figure we published, with the sentence it came from
 
-1136 figures pulled out of 87 write-ups in
+1176 figures pulled out of 89 write-ups in
 [llm-api-pricing](https://github.com/xyzs996/llm-api-pricing) — prices, percentages, multiples, token counts and durations, each
 with the full sentence it appeared in and a link to the piece.
 
@@ -88,6 +88,60 @@ Published 2026-08-07. Originally published on Medium; [the copy here](https://sp
 | `35%` | percent | The GNM Head tool, with its 636 adjustable parameters, enables real-time expression and posture control via MediaPipe, resulting in a 35% increase in user retention. |
 | `5 minutes` | duration | The combination of WorkBuddy and BrowserAct allows developers to generate competitor price lists in just 5 minutes, proving useful for individual sellers and product selectors. |
 | `35%` | percent | The ATOM camera system, tracking 34 key points and analyzing joint angles, provides more specific fitness feedback than existing applications, leading to a 35% increase in user retention. |
+
+## [1,118 Signups, 28 Paying Customers — and Why 83% of That "Google" Traffic Was Fake Attribution](https://spectracodeai.com/articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.html)
+
+Published 2026-12-24.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `$2,150` | price | On 20 October 2026, the founder of ReelDrop posted two months of numbers to r/SaaS: 1,118 signups in PostHog, 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stripe fees. |
+| `1.7%` | percent | In the same post, one channel was clearly the hero — search, with 472 signups and 8 paid conversions, a 1.7% rate, measured on first-touch attribution. |
+| `83%` | percent | Of 1,463 clicks that had a query attached, 1,215 were people typing "reeldrop." That's 83%. |
+| `1.7%` | percent | Search: 472 signups, 8 paid, 1.7% |
+| `1.2%` | percent | ChatGPT: 83 signups, 6 confirmed paid, 1.2% |
+| `7%` | percent | X: 42 signups, 3 paid, about 7% |
+| `1.7%` | percent | The biggest row by signups converts at 1.7%. |
+| `7%` | percent | The smallest row converts at about 7%. |
+| `$5` per day | price | Another developer started Google Ads at $5 a day across India and US campaigns, picked up 7–8 users a day, and reached 20+ paying customers inside 65 days. |
+| `65 days` | duration | Another developer started Google Ads at $5 a day across India and US campaigns, picked up 7–8 users a day, and reached 20+ paying customers inside 65 days. |
+| `2.5 months` | duration | One developer launched, waited 2.5 months with no paying customer at all, and then got their first $7 from someone who found the product through Google organic search. |
+| `$7` | price | One developer launched, waited 2.5 months with no paying customer at all, and then got their first $7 from someone who found the product through Google organic search. |
+| `2.5-month` | duration | I'd call that 2.5-month figure inflated. |
+| `7%` | percent | ReelDrop's own numbers put 107 signups from UGC creators at zero paid customers and 17 referral signups at zero paid, while X produced 3 paid customers from 42 signups — roughly 7%, an order of magnitude better than either high-volume channel. |
+| `7%` | percent | X produced 42 signups and 3 paid customers at roughly 7%, four times the conversion of the search row. |
+| `5%` | percent | For a benchmark on what deliberate, unscalable work converts at: one operator ran 20 real conversations a day with potential customers on Reddit, at roughly a 5% conversion rate, which works out to about one productive conversation per day and 30 warm prospects in 30 days — 30 paying customers in six weeks. |
+| `30 days` | duration | For a benchmark on what deliberate, unscalable work converts at: one operator ran 20 real conversations a day with potential customers on Reddit, at roughly a 5% conversion rate, which works out to about one productive conversation per day and 30 warm prospects in 30 days — 30 paying customers in six weeks. |
+
+## [I Moved My Coding Agent Off Claude to Chinese Free Tiers. Here's What the Pricing Pages Don't Tell You](https://spectracodeai.com/articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.html)
+
+Published 2026-12-24.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `10 million tokens` | tokens | Around the same time, LongCat was handing new users 10 million tokens for completing verification, with an API that speaks both OpenAI and Claude formats, so it drops straight into Claude Code, OpenClaw, or Qoder. |
+| `20 million tokens` | tokens | New accounts also get 20 million tokens that don't expire, while one description of the platform puts it as "permanently free, no token limit," which is the phrasing that matters if you're leaving an agent running all day. |
+| `20 million tokens` | tokens | SiliconFlow gives new users 20 million tokens and makes everything under 9B parameters permanently free, but the useful part isn't the gift, it's the aggregation—one key, many models, instead of registering on five platforms to compare them, which is what actually saves you from that hassle. |
+| `30 days` | duration | DeepSeek gives away tens of millions of tokens at registration, and its V4 input price sits at 0.27 yuan per million tokens, but the catch — which is buried in the corner of the pricing page rather than the headline — is that those tokens expire in 30 days. |
+| `500,000 tokens` | tokens | ByteDance's Doubao gives 500,000 tokens after real-name verification, plus a collaboration rewards program that adds 2–5 million tokens per day. |
+| `5 million tokens` | tokens | ByteDance's Doubao gives 500,000 tokens after real-name verification, plus a collaboration rewards program that adds 2–5 million tokens per day. |
+| `1%` | percent | When the free balance runs out, the number that decides whether an agent can run all day is the paid output rate, and DeepSeek's V4 Flash prices output at 2 yuan per million tokens, roughly 1% of Claude Opus, which is why it has become the default for high-frequency agent calls. |
+| `$3` per million input tokens | price | While Kimi K3 sits higher at $3 per million input tokens and $15 per million output, against $10/$50 for Anthropic's Fable 5, or 30% of the cost, with an intelligence index of 59.7 against 62.1, that three-point gap is what the discount buys for translation, Q&A and code generation. |
+| `$15` per million | price | While Kimi K3 sits higher at $3 per million input tokens and $15 per million output, against $10/$50 for Anthropic's Fable 5, or 30% of the cost, with an intelligence index of 59.7 against 62.1, that three-point gap is what the discount buys for translation, Q&A and code generation. |
+| `$10` per million | price | While Kimi K3 sits higher at $3 per million input tokens and $15 per million output, against $10/$50 for Anthropic's Fable 5, or 30% of the cost, with an intelligence index of 59.7 against 62.1, that three-point gap is what the discount buys for translation, Q&A and code generation. |
+| `$50` | price | While Kimi K3 sits higher at $3 per million input tokens and $15 per million output, against $10/$50 for Anthropic's Fable 5, or 30% of the cost, with an intelligence index of 59.7 against 62.1, that three-point gap is what the discount buys for translation, Q&A and code generation. |
+| `30%` | percent | While Kimi K3 sits higher at $3 per million input tokens and $15 per million output, against $10/$50 for Anthropic's Fable 5, or 30% of the cost, with an intelligence index of 59.7 against 62.1, that three-point gap is what the discount buys for translation, Q&A and code generation. |
+| `20 million tokens` | tokens | Note also that this quota is counted in calls, not tokens — 2,000 calls a day is a completely different budget shape from 20 million tokens. |
+| `500,000 tokens` | tokens | Doubao's 500,000 tokens sit behind the same gate: complete real-name verification first. |
+| `5 million token` | tokens | Only then does the daily 2–5 million token rewards program unlock. |
+| `10 million tokens` | tokens | LongCat's 10 million tokens require new users to complete verification too. |
+| `30 days` | duration | DeepSeek's registration gift of tens of millions of tokens is valid for 30 days. |
+| `1M-token` | tokens | LongCat-2.0 has a native 1M-token context window and is positioned for repo-level code modification and multi-step agent tool calls. |
+| `10 million tokens` | tokens | How many rounds 10 million tokens buys you depends entirely on that window size, and the pricing page won't do the division for you. |
+| `10 million tokens` | tokens | 10 million tokens looks inflated to me. |
+| `$3` per month | price | DeepSeek v4 Flash running three agents for email, calendar, and research costs roughly $3–5 per month. |
+| `$200` | price | Opus 4.7 on the same workload runs about $200–260. |
+| `30 days` | duration | For an agent running continuously, permanent free with no token limit and 30 concurrent requests beats a large gift that expires in 30 days. |
 
 ## [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](https://spectracodeai.com/articles/1-215-of-my-1-463-google-clicks-were-brand-searches.html)
 
@@ -1800,5 +1854,5 @@ Published 2026-08-05.
 | `3 weeks` | duration | Version your skills like software. treats AI skills as packages with rollback and permission control, which is the difference between a team that can undo a bad change and a team whose output quality quietly degrades because somebody edited a prompt in place 3 weeks ago. |
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1136 figures pulled out of 87 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-17", "dateModified": "2026-12-17"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1176 figures pulled out of 89 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-24", "dateModified": "2026-12-24"}
 </script>

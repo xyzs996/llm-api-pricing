@@ -1,6 +1,6 @@
 # Digital Marketing
 
-3 of the 88 write-ups here are tagged Digital Marketing. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+3 of the 90 write-ups here are tagged Digital Marketing. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -11,7 +11,7 @@
 - **$63,000** — Jordan's success with Resellbot, a Micro-SaaS that automates Poshmark sharing, is a notable example: he earns $63,000 a month with just 30 lines of JavaScript. [→](../articles/automating-short-video-marketing-with-ai-a-low-cost-growth.md)
 - **$500** — After generating content, they can rent these websites to local businesses for monthly subscriptions, earning $500-$3,000 per website per month. [→](../articles/automating-short-video-marketing-with-ai-a-low-cost-growth.md)
 
-[All figures, 1136 rows](../figures.md)
+[All figures, 1176 rows](../figures.md)
 
 ## The write-ups
 
@@ -35,7 +35,7 @@ Jordan earns $63,000 a month with just 30 lines of JavaScript for his Micro-SaaS
 
 ---
 
-[All 88 write-ups](../README.md)
+[All 90 write-ups](../README.md)
 
 ---
 

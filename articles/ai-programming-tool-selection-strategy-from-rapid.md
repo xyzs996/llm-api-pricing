@@ -71,15 +71,15 @@ Start hosted if you are still deciding what to build. Move to files when the pro
 
 **Read next**
 
+- [I Moved My Coding Agent Off Claude to Chinese Free Tiers. Here's What the Pricing Pages Don't Tell You](i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 - [When AI Customer Service Backfired: Klarna’s Case and the Four-Stage Path to Enterprise AI Adoption](when-ai-customer-service-backfired-klarna-s-case-and-the.md)
 - [MonkeyCode: The Open-Source AI Coding Platform With 900 Million Free Tokens](monkeycode-the-open-source-ai-coding-platform-with-900.md)
-- [AI Took Over My Coding. What Broke Was How I Learn.](ai-took-over-my-coding-what-broke-was-how-i-learn.md)
 
-[All 88 write-ups](../README.md)
+[All 90 write-ups](../README.md)
 
-The 3 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1133 more, as JSON and CSV.
+The 3 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1173 more, as JSON and CSV.
 
-Topics: [AI Costs](../topics/ai-costs.md) · [AI Implementation](../topics/ai-implementation.md) · [Development Tools](../topics/development-tools.md) · [Enterprise Automation](../topics/enterprise-automation.md)
+Topics: [AI Costs](../topics/ai-costs.md) · [Development Tools](../topics/development-tools.md) · [AI Implementation](../topics/ai-implementation.md) · [Enterprise Automation](../topics/enterprise-automation.md)
 
 
 ---

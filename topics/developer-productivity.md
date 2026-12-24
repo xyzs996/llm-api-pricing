@@ -1,6 +1,6 @@
 # Developer Productivity
 
-7 of the 88 write-ups here are tagged Developer Productivity. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+7 of the 90 write-ups here are tagged Developer Productivity. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **80%** — The Claude Code team itself found that 80% of system prompts degrade performance. [→](../articles/how-alibaba-s-open-code-review-slashed-ai-code-review-costs.md)
 - **$5** — The tool runs on a $5/month VPS using Docker. [→](../articles/how-alibaba-s-open-code-review-slashed-ai-code-review-costs.md)
 
-[All figures, 1136 rows](../figures.md)
+[All figures, 1176 rows](../figures.md)
 
 ## The write-ups
 
@@ -61,7 +61,7 @@ When the Claude Code team decided to slash 80% of their system prompts, most dev
 
 ---
 
-[All 88 write-ups](../README.md)
+[All 90 write-ups](../README.md)
 
 ---
 
