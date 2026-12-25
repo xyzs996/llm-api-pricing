@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/110) — that copy has a reply box under it, and this one does not.*
+
 If you're picking a model for a coding agent and your selection process is "sort by price per million tokens, take the cheapest," this article is for you, whereas if you're running a single chat completion a few times a day, it mostly isn't — the differences I'm describing here wash out at low volume.
 
 For everyone else—for whom the number on the pricing page is not the number on your invoice—I'm going to walk through why, give you a formula to compute the gap yourself, and list the four traps I'd check before committing to a model. I'll also tell you which step I think is easiest to get wrong, because it isn't the arithmetic.
@@ -110,6 +112,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** What's your own cost-per-acceptable-task figure for the model you currently run — reply with that single dollar number below, from memory, no lookup. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/110).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Fthe-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md). One required field, and the page you came from is already filled
