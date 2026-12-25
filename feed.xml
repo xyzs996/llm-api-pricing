@@ -4,8 +4,16 @@
   <id>https://spectracodeai.com/</id>
   <link href="https://spectracodeai.com/"/>
   <link rel="self" href="https://spectracodeai.com/feed.xml"/>
-  <updated>2026-12-24T09:29:00Z</updated>
+  <updated>2026-12-25T07:43:00Z</updated>
   <author><name>xyzs996</name></author>
+  <entry>
+    <title>The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think</title>
+    <link href="https://spectracodeai.com/articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.html"/>
+    <id>https://spectracodeai.com/articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.html</id>
+    <updated>2026-12-25T07:43:00Z</updated>
+    <published>2026-12-25T07:43:00Z</published>
+    <summary>If you're picking a model for a coding agent and your selection process is "sort by price per million tokens, take the cheapest," this article is for you, whereas if you're running a single chat co…</summary>
+  </entry>
   <entry>
     <title>1,118 Signups, 28 Paying Customers — and Why 83% of That "Google" Traffic Was Fake Attribution</title>
     <link href="https://spectracodeai.com/articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.html"/>

@@ -1,6 +1,6 @@
 # Revenue Growth
 
-8 of the 90 write-ups here are tagged Revenue Growth. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+8 of the 91 write-ups here are tagged Revenue Growth. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$62.50** — It does about 80,000 visits a month and around ¥5,000 a month in affiliate revenue, an effective RPM of $62.50 — five to ten times what most content sites earn per thousand reads. [→](../articles/63-billion-tokens-in-one-month-spent-writing-google-ads-for.md)
 - **$10** — An AI image generation tool used Google Ads to boost its monthly paying subscribers from approximately 80 to over 500, maintaining a customer acquisition cost of around $10 per paying user. [→](../articles/63-billion-tokens-in-one-month-spent-writing-google-ads-for.md)
 
-[All figures, 1176 rows](../figures.md)
+[All figures, 1206 rows](../figures.md)
 
 ## The write-ups
 
@@ -67,7 +67,7 @@ Zhang Qianchao runs a custom baseball cap export business on Alibaba.com with 8 
 
 ---
 
-[All 90 write-ups](../README.md)
+[All 91 write-ups](../README.md)
 
 ---
 

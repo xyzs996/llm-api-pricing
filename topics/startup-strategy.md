@@ -1,6 +1,6 @@
 # Startup Strategy
 
-7 of the 90 write-ups here are tagged Startup Strategy. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+7 of the 91 write-ups here are tagged Startup Strategy. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$9** — A product charging $9/month picked up its second and third customers from a subreddit post while still "pretty primitive." Another landed its first two paying users on a Pro tier at $3.99/month or $24.99/year, with only the household organizer needing a subscription. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 - **$7** — The math doesn't leave you a choice — a handful of customers at $7 a month is a rounding error against any agency retainer, so the only budget that survives is your own hours. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 
-[All figures, 1176 rows](../figures.md)
+[All figures, 1206 rows](../figures.md)
 
 ## The write-ups
 
@@ -61,7 +61,7 @@ This guide is for solo developers or small teams who’ve hit the wall with AI a
 
 ---
 
-[All 90 write-ups](../README.md)
+[All 91 write-ups](../README.md)
 
 ---
 

@@ -1,9 +1,11 @@
 # AI Model Evaluation
 
-3 of the 90 write-ups here are tagged AI Model Evaluation. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+4 of the 91 write-ups here are tagged AI Model Evaluation. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
+- **$1,000** — One backend generation benchmark run is roughly 200–300M tokens, about $1,000–$1,500 per model at GPT-5.5 pricing, which is why the practical filter becomes endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. [→](../articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
+- **$0.06** — Models in the low tier price at $0.06–$0.20 per million tokens, and DeepSeek's V4 series adds peak-hour pricing on top of that, which means that if your agent runs during business hours, you're paying the peak rate for most of your traffic. [→](../articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
 - **$3** — While Kimi K3 sits higher at $3 per million input tokens and $15 per million output, against $10/$50 for Anthropic's Fable 5, or 30% of the cost, with an intelligence index of 59.7 against 62.1, that three-point gap is what the discount buys for translation, Q&A and code generation. [→](../articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 - **$3** — DeepSeek v4 Flash running three agents for email, calendar, and research costs roughly $3–5 per month. [→](../articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 - **$1** — Because per-million-token pricing is the least informative number in the entire market, the high-end tier — GLM5.2, Qwen3.7 Max and friends — sits around $1 per million tokens, roughly 5x the low-end tier, with inference gross margins of 10–20%, which is the kind of figure that tells you far less than it seems to about what you actually get for the money you spend. [→](../articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
@@ -11,9 +13,15 @@
 - **$60** — "Just pick a cheap model and move on." That's the standard advice for anyone building a coding agent on a budget, and it sounds reasonable until you look at what you actually paid, because on OpenRouter, selecting Alibaba as the inference provider for Qwen 3 Coder can push output cost to $60 per million tokens — for the same model that costs a fraction of that elsewhere. [→](../articles/same-model-230x-the-price-how-provider-routing-quietly.md)
 - **$0.30** — MiniMax M2.7 sat at $0.30 in and $1.20 out with a 204.8K context, aimed at coding, reasoning, multi-turn dialogue, and agent workflows, while Qwen3.5 Plus stretched to a 1M context with input between $0.12 and $0.57 and output between $0.69 and $3.44, which makes the two models differ sharply in both context window and pricing structure across the comparison. [→](../articles/same-model-230x-the-price-how-provider-routing-quietly.md)
 
-[All figures, 1176 rows](../figures.md)
+[All figures, 1206 rows](../figures.md)
 
 ## The write-ups
+
+### [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](../articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
+
+If you're picking a model for a coding agent and your selection process is "sort by price per million tokens, take the cheapest," this article is for you, whereas if you're running a single chat co…
+
+[telegra.ph](https://telegra.ph/The-Hidden-Costs-of-Cheap-AI-Tokens-Why-Your-Bill-Might-Be-Higher-Than-You-Think-12-25)
 
 ### [I Moved My Coding Agent Off Claude to Chinese Free Tiers. Here's What the Pricing Pages Don't Tell You](../articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 
@@ -35,7 +43,7 @@ Same batch of ReactBench tasks.
 
 ---
 
-[All 90 write-ups](../README.md)
+[All 91 write-ups](../README.md)
 
 ---
 

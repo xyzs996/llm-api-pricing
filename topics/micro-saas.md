@@ -1,6 +1,6 @@
 # Micro SaaS
 
-5 of the 90 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+5 of the 91 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$10,000** — Sam Shore handed roughly two-thirds of Typeshare's equity to two people with established audiences, Dickie and Cole, and monthly revenue moved from $10,000 to $15,000 inside 30 days. [→](../articles/how-to-build-a-micro-saas-without-spending-a-dime-on-ads.md)
 - **$500** — Using AI tools to batch generate local SEO content reduces development costs for independent developers, accelerating website ranking on Google, after which the optimized site can be rented to local businesses for monthly revenue ranging from $500 to $3,000. [→](../articles/a-30-line-script-200-users-and-a-niche-nobody-wanted.md)
 
-[All figures, 1176 rows](../figures.md)
+[All figures, 1206 rows](../figures.md)
 
 ## The write-ups
 
@@ -49,7 +49,7 @@ Jordan posted an introduction thread across 3 Reddit sub-boards and had 200 peop
 
 ---
 
-[All 90 write-ups](../README.md)
+[All 91 write-ups](../README.md)
 
 ---
 

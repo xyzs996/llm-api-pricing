@@ -1,6 +1,6 @@
 # Every figure we published, with the sentence it came from
 
-1176 figures pulled out of 89 write-ups in
+1206 figures pulled out of 90 write-ups in
 [llm-api-pricing](https://github.com/xyzs996/llm-api-pricing) — prices, percentages, multiples, token counts and durations, each
 with the full sentence it appeared in and a link to the piece.
 
@@ -88,6 +88,43 @@ Published 2026-08-07. Originally published on Medium; [the copy here](https://sp
 | `35%` | percent | The GNM Head tool, with its 636 adjustable parameters, enables real-time expression and posture control via MediaPipe, resulting in a 35% increase in user retention. |
 | `5 minutes` | duration | The combination of WorkBuddy and BrowserAct allows developers to generate competitor price lists in just 5 minutes, proving useful for individual sellers and product selectors. |
 | `35%` | percent | The ATOM camera system, tracking 34 key points and analyzing joint angles, provides more specific fitness feedback than existing applications, leading to a 35% increase in user retention. |
+
+## [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](https://spectracodeai.com/articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.html)
+
+Published 2026-12-25.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `$0.06` per million tokens | price | Models in the low tier price at $0.06–$0.20 per million tokens, and DeepSeek's V4 series adds peak-hour pricing on top of that, which means that if your agent runs during business hours, you're paying the peak rate for most of your traffic. |
+| `$0.20` per million tokens | price | Models in the low tier price at $0.06–$0.20 per million tokens, and DeepSeek's V4 series adds peak-hour pricing on top of that, which means that if your agent runs during business hours, you're paying the peak rate for most of your traffic. |
+| `60%` | percent | I don't think a wholesale swap is the point here; the point is that a 60% sticker gap can vanish once a chattier model burns through more tokens per task. |
+| `$0.06` per million tokens | price | Low-end models from MiniMax sit at $0.06–$0.20 per million tokens, with 60–70% of revenue coming from overseas markets — meaning the price is set for a global customer base, not a domestic subsidy. |
+| `$0.20` per million tokens | price | Low-end models from MiniMax sit at $0.06–$0.20 per million tokens, with 60–70% of revenue coming from overseas markets — meaning the price is set for a global customer base, not a domestic subsidy. |
+| `70%` | percent | Low-end models from MiniMax sit at $0.06–$0.20 per million tokens, with 60–70% of revenue coming from overseas markets — meaning the price is set for a global customer base, not a domestic subsidy. |
+| `$1` per million tokens | price | The high end tells a different story: GLM-5.2 and Qwen3.7 Max sit around $1 per million tokens, roughly five times the low tier, on inference gross margins of just 10–20%. |
+| `20%` | percent | The high end tells a different story: GLM-5.2 and Qwen3.7 Max sit around $1 per million tokens, roughly five times the low tier, on inference gross margins of just 10–20%. |
+| `60%` | percent | Cheap token pricing does not mean cheaper task completion: if a model thinks more and produces longer output chains, a 60% price gap can be eaten by consumption volume, and the real bill only shows up once the task is actually finished. |
+| `$0.06` | price | DeepSeek V4 Pro: $0.06 input, $0.20 output, plus $0.06 for thinking tokens. |
+| `$0.20` | price | DeepSeek V4 Pro: $0.06 input, $0.20 output, plus $0.06 for thinking tokens. |
+| `$3` | price | Kimi K3: $3 input and $15 output per million tokens. |
+| `$15` | price | Kimi K3: $3 input and $15 output per million tokens. |
+| `$10` | price | Against Anthropic's $10/$50, K3's API cost runs about 30% of Fable 5's, with an intelligence index of 59.7 versus 62.1 — a 3-point gap. |
+| `$50,` | price | Against Anthropic's $10/$50, K3's API cost runs about 30% of Fable 5's, with an intelligence index of 59.7 versus 62.1 — a 3-point gap. |
+| `30%` | percent | Against Anthropic's $10/$50, K3's API cost runs about 30% of Fable 5's, with an intelligence index of 59.7 versus 62.1 — a 3-point gap. |
+| `$25.46` | price | Attackers using DeepSeek V4 Pro and Claude Opus 4.6 through OpenRouter kept their own cost records: 101 completed vulnerability scans averaged $25.46 in model cost, with the cheapest single scan at $3.13. |
+| `$3.13` | price | Attackers using DeepSeek V4 Pro and Claude Opus 4.6 through OpenRouter kept their own cost records: 101 completed vulnerability scans averaged $25.46 in model cost, with the cheapest single scan at $3.13. |
+| `2x` | multiple | If you benchmarked on a Saturday and deployed on a Tuesday, your projections are off by up to 2x on the dominant cost line. |
+| `$60` per million tokens | price | On OpenRouter, selecting Alibaba as the inference provider for Qwen 3 Coder can push output cost to as much as $60 per million tokens. |
+| `$0.26` per million input tokens | price | The cheap end of that comparison is concrete: DeepSeek V3.2 on OpenClaw bills $0.26 per million input tokens and $0.38 per million output, the lowest in the set, and it handles structured output. |
+| `$0.38` per million | price | The cheap end of that comparison is concrete: DeepSeek V3.2 on OpenClaw bills $0.26 per million input tokens and $0.38 per million output, the lowest in the set, and it handles structured output. |
+| `$0.38` | price | DeepSeek's $0.38 doesn't reach me. |
+| `300M tokens` | tokens | One backend generation benchmark run is roughly 200–300M tokens, about $1,000–$1,500 per model at GPT-5.5 pricing, which is why the practical filter becomes endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. |
+| `$1,000` | price | One backend generation benchmark run is roughly 200–300M tokens, about $1,000–$1,500 per model at GPT-5.5 pricing, which is why the practical filter becomes endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. |
+| `$1,500` | price | One backend generation benchmark run is roughly 200–300M tokens, about $1,000–$1,500 per model at GPT-5.5 pricing, which is why the practical filter becomes endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. |
+| `$0.25` per million tokens | price | One backend generation benchmark run is roughly 200–300M tokens, about $1,000–$1,500 per model at GPT-5.5 pricing, which is why the practical filter becomes endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. |
+| `90%` | percent | Price cached tokens at 1/100 the time of uncached ones and a window of 60k input, 50k cached, 2k output at 90% uptime lands nowhere near the flat per-token multiply. |
+| `$3` | price | Kimi K3 at $3/$15 per million tokens delivers roughly 1/50th the cost of Anthropic's models for near-comparable agent performance — but its output price is also 50 times DeepSeek V4 Flash's. |
+| `$15` per million tokens | price | Kimi K3 at $3/$15 per million tokens delivers roughly 1/50th the cost of Anthropic's models for near-comparable agent performance — but its output price is also 50 times DeepSeek V4 Flash's. |
 
 ## [1,118 Signups, 28 Paying Customers — and Why 83% of That "Google" Traffic Was Fake Attribution](https://spectracodeai.com/articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.html)
 
@@ -1854,5 +1891,5 @@ Published 2026-08-05.
 | `3 weeks` | duration | Version your skills like software. treats AI skills as packages with rollback and permission control, which is the difference between a team that can undo a bad change and a team whose output quality quietly degrades because somebody edited a prompt in place 3 weeks ago. |
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1176 figures pulled out of 89 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-24", "dateModified": "2026-12-24"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1206 figures pulled out of 90 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-25", "dateModified": "2026-12-25"}
 </script>

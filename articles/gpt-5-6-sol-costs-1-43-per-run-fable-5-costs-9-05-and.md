@@ -95,11 +95,11 @@ Run twenty of your own tickets through both. Divide by what you'd actually merge
 
 - [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](same-model-230x-the-price-how-provider-routing-quietly.md)
 - [DeepSeek's Peak-Hour Price Is Double — How to Schedule Your Batch Agent Jobs Around It](deepseek-s-peak-hour-price-is-double-how-to-schedule-your.md)
-- [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
+- [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
 
-[All 90 write-ups](../README.md)
+[All 91 write-ups](../README.md)
 
-The 54 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1122 more, as JSON and CSV.
+The 54 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1152 more, as JSON and CSV.
 
 Topics: [AI](../topics/ai.md) · [Cost Savings](../topics/cost-savings.md) · [Developer Productivity](../topics/developer-productivity.md) · [AI Model Evaluation](../topics/ai-model-evaluation.md)
 
