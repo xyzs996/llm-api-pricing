@@ -1,6 +1,6 @@
 # AI Model Evaluation
 
-4 of the 91 write-ups here are tagged AI Model Evaluation. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+4 of the 92 write-ups here are tagged AI Model Evaluation. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$60** — "Just pick a cheap model and move on." That's the standard advice for anyone building a coding agent on a budget, and it sounds reasonable until you look at what you actually paid, because on OpenRouter, selecting Alibaba as the inference provider for Qwen 3 Coder can push output cost to $60 per million tokens — for the same model that costs a fraction of that elsewhere. [→](../articles/same-model-230x-the-price-how-provider-routing-quietly.md)
 - **$0.30** — MiniMax M2.7 sat at $0.30 in and $1.20 out with a 204.8K context, aimed at coding, reasoning, multi-turn dialogue, and agent workflows, while Qwen3.5 Plus stretched to a 1M context with input between $0.12 and $0.57 and output between $0.69 and $3.44, which makes the two models differ sharply in both context window and pricing structure across the comparison. [→](../articles/same-model-230x-the-price-how-provider-routing-quietly.md)
 
-[All figures, 1206 rows](../figures.md)
+[All figures, 1222 rows](../figures.md)
 
 ## The write-ups
 
@@ -43,7 +43,7 @@ Same batch of ReactBench tasks.
 
 ---
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
 ---
 

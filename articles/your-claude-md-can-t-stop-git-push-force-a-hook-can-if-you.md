@@ -89,7 +89,7 @@ If you take one thing from that post about hook scripts, take the smallest versi
 - [The Cheap Model Is 50x Cheaper Until It Gets Banned: Real Per-Token Costs vs. What Actually Breaks](the-cheap-model-is-50x-cheaper-until-it-gets-banned-real.md)
 - [Why Your AI Agent Goes Off the Rails: Give It Boring Work First](why-your-ai-agent-goes-off-the-rails-give-it-boring-work.md)
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
 Topics: [AI Programming](../topics/ai-programming.md) · [AI Agents](../topics/ai-agents.md)
 

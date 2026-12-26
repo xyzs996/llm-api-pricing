@@ -87,12 +87,12 @@ An hour, no spend, one column of percentages. That's the whole cost of not being
 **Read next**
 
 - [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](107-signups-0-customers-a-channel-by-channel-paid.md)
+- [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](1-215-of-my-1-463-google-clicks-were-brand-searches.md)
-- [Top 5 on Product Hunt, Zero Paying Customers: The Channel Ledger That Decides Your Launch Budget](top-5-on-product-hunt-zero-paying-customers-the-channel.md)
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
-The 17 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1189 more, as JSON and CSV.
+The 17 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1205 more, as JSON and CSV.
 
 Topics: [Revenue Growth](../topics/revenue-growth.md) · [Startup Strategy](../topics/startup-strategy.md) · [SEO](../topics/seo.md) · [Technology](../topics/technology.md)
 

@@ -105,9 +105,9 @@ And re-verify every number in this piece before you act on it. All of it comes f
 - [MonkeyCode: The Open-Source AI Coding Platform With 900 Million Free Tokens](monkeycode-the-open-source-ai-coding-platform-with-900.md)
 - [Choosing the Right AI Model for Coding: Cost vs. Efficiency](choosing-the-right-ai-model-for-coding-cost-vs-efficiency.md)
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
-The 23 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1183 more, as JSON and CSV.
+The 23 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1199 more, as JSON and CSV.
 
 Topics: [Artificial Intelligence](../topics/artificial-intelligence.md) · [AI Costs](../topics/ai-costs.md) · [Development Tools](../topics/development-tools.md) · [AI Model Evaluation](../topics/ai-model-evaluation.md)
 

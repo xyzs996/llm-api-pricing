@@ -97,9 +97,9 @@ I'd argue the cheap tier is the right default for high-volume, low-stakes work, 
 - [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
 - [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](same-model-230x-the-price-how-provider-routing-quietly.md)
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
-The 30 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1176 more, as JSON and CSV.
+The 30 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1192 more, as JSON and CSV.
 
 Topics: [Artificial Intelligence](../topics/artificial-intelligence.md) · [Cost Savings](../topics/cost-savings.md) · [LLM](../topics/llm.md) · [AI Model Evaluation](../topics/ai-model-evaluation.md)
 

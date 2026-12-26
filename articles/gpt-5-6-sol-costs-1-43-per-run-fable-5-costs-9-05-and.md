@@ -97,9 +97,9 @@ Run twenty of your own tickets through both. Divide by what you'd actually merge
 - [DeepSeek's Peak-Hour Price Is Double — How to Schedule Your Batch Agent Jobs Around It](deepseek-s-peak-hour-price-is-double-how-to-schedule-your.md)
 - [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
-The 54 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1152 more, as JSON and CSV.
+The 54 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1168 more, as JSON and CSV.
 
 Topics: [AI](../topics/ai.md) · [Cost Savings](../topics/cost-savings.md) · [Developer Productivity](../topics/developer-productivity.md) · [AI Model Evaluation](../topics/ai-model-evaluation.md)
 

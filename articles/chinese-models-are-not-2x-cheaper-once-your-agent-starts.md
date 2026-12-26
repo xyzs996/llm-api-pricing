@@ -121,9 +121,9 @@ Better to ship the arithmetic than the conclusion. Three prices per host, three 
 - [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
 - [DeepSeek's Peak-Hour Price Is Double — How to Schedule Your Batch Agent Jobs Around It](deepseek-s-peak-hour-price-is-double-how-to-schedule-your.md)
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
-The 64 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1142 more, as JSON and CSV.
+The 64 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1158 more, as JSON and CSV.
 
 Topics: [LLM](../topics/llm.md)
 

@@ -68,14 +68,14 @@ The takeaway from the 27 cases is not that you should use all five. It is that t
 **Read next**
 
 - [A 30-Line Script, 200 Users, and a Niche Nobody Wanted](a-30-line-script-200-users-and-a-niche-nobody-wanted.md)
+- [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](1-215-of-my-1-463-google-clicks-were-brand-searches.md)
-- [Your Channel Report Is Lying — 1,215 of 1,463 Branded Search Clicks Came From Somewhere Else](your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
-The 14 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1192 more, as JSON and CSV.
+The 14 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1208 more, as JSON and CSV.
 
-Topics: [AI Automation](../topics/ai-automation.md) · [Micro SaaS](../topics/micro-saas.md) · [Indie Developer](../topics/indie-developer.md)
+Topics: [Micro SaaS](../topics/micro-saas.md) · [AI Automation](../topics/ai-automation.md) · [Indie Developer](../topics/indie-developer.md)
 
 
 ---

@@ -1,21 +1,27 @@
 # Revenue Growth
 
-8 of the 91 write-ups here are tagged Revenue Growth. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+9 of the 92 write-ups here are tagged Revenue Growth. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
+- **$5** — I'm not going to tell you ads never work — there's a developer who started at a $5/day Google Ads budget, got 7–8 users a day early on, and reached 20-plus paying customers in 65 days. [→](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
+- **$10k** — And if you already have an audience, none of this applies to you — 55k followers and a 6k email list got one founder 10 paying customers in two weeks and $10k ARR in six months, with no cold outreach at all. [→](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - **$7** — One developer launched, waited 2.5 months with no paying customer at all, and then got their first $7 from someone who found the product through Google organic search. [→](../articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.md)
 - **$2,150** — On 20 October 2026, the founder of ReelDrop posted two months of numbers to r/SaaS: 1,118 signups in PostHog, 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stripe fees. [→](../articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.md)
 - **$90** — One product got its first sale exactly 5 hours after the paywall went up, then $90 across 3 sales in the next 3 days. [→](../articles/107-signups-0-customers-a-channel-by-channel-paid.md)
 - **$2,150** — The method below is a straight read of one product's numbers: ReelDrop, two months after launch, 1,118 signups in PostHog against 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stripe fees. [→](../articles/107-signups-0-customers-a-channel-by-channel-paid.md)
 - **$5** — For contrast, consider a developer who ran Google Ads at $5/day, initially picking up 7–8 users per day, and reached 20-plus paying customers in 65 days. [→](../articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
 - **$2,150** — ReelDrop's first two months produced 1,118 signups and 28 paying customers, about CA$2,150 collected after refunds and before Stripe fees. [→](../articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
-- **$62.50** — It does about 80,000 visits a month and around ¥5,000 a month in affiliate revenue, an effective RPM of $62.50 — five to ten times what most content sites earn per thousand reads. [→](../articles/63-billion-tokens-in-one-month-spent-writing-google-ads-for.md)
-- **$10** — An AI image generation tool used Google Ads to boost its monthly paying subscribers from approximately 80 to over 500, maintaining a customer acquisition cost of around $10 per paying user. [→](../articles/63-billion-tokens-in-one-month-spent-writing-google-ads-for.md)
 
-[All figures, 1206 rows](../figures.md)
+[All figures, 1222 rows](../figures.md)
 
 ## The write-ups
+
+### [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
+
+"Just do content marketing and run ads — the users will come."
+
+[telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-30-Paying-Customers-in-6-Weeks--Why-Manual-Beats-Every-Channel-12-26)
 
 ### [1,118 Signups, 28 Paying Customers — and Why 83% of That "Google" Traffic Was Fake Attribution](../articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.md)
 
@@ -67,7 +73,7 @@ Zhang Qianchao runs a custom baseball cap export business on Alibaba.com with 8 
 
 ---
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
 ---
 

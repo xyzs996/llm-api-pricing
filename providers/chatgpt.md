@@ -1,6 +1,6 @@
 # ChatGPT costs and claims: every figure from a sentence that names it
 
-13 of the 1206 figures in these field notes come from a sentence that names ChatGPT. Each one is quoted verbatim from the write-up it appeared in, with the day that write-up went out.
+13 of the 1222 figures in these field notes come from a sentence that names ChatGPT. Each one is quoted verbatim from the write-up it appeared in, with the day that write-up went out.
 
 Some of these are about ChatGPT and some only measure against it — a competitor's price quoted next to ChatGPT's belongs here too, because that is the sentence someone searching for the comparison is looking for. The sentence tells you which is which.
 
@@ -8,8 +8,8 @@ Some of these are about ChatGPT and some only measure against it — a competito
 
 ## The figures
 
+- **1.2%** — “ChatGPT brought 83 signups and 6 confirmed paid, 1.2%.” (2026-12-26) [→](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - **1.2%** — “ChatGPT: 83 signups, 6 confirmed paid, 1.2%” (2026-12-24) [→](../articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.md)
-- **1.2%** — “ChatGPT brought 83 signups and 6 confirmed paid, 1.2%.” (2026-12-17) [→](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 - **1.2%** — “ChatGPT brought 83 signups and 6 confirmed paid, about 1.2%.” (2026-11-29) [→](../articles/107-signups-0-customers-a-channel-by-channel-paid.md)
 - **1.7%** — “ReelDrop's aligned numbers are search 1.7%, ChatGPT 1.2%, X about 7%, UGC and referral 0%.” (2026-11-28) [→](../articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
 - **1.7%** — “ReelDrop's joined output is the template: search 1.7%, ChatGPT 1.2%, X about 7%, UGC and referral 0%.” (2026-11-28) [→](../articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
@@ -22,14 +22,14 @@ Some of these are about ChatGPT and some only measure against it — a competito
 - **20%** — “ChatGPT Work's user profile is projected to shift from 20% non-programmers to 60% within 12 months, showing its growing appeal across different professional backgrounds.” (2026-08-07) [→](../articles/how-chinese-ai-agent-tools-leverage-1-6-billion-free-tokens.md)
 - **70%** — “Meanwhile ChatGPT Work saves non-technical staff up to 70% of their time on cross-application tasks, and those same people would get nothing out of an IDE.” (2026-08-07) [→](../articles/ai-programming-tool-selection-strategy-from-rapid.md)
 
-[All 1206 figures, every kind](../figures.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv)
+[All 1222 figures, every kind](../figures.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv)
 
 ## Where these 13 came from
 
 - [1,118 Signups, 28 Paying Customers — and Why 83% of That "Google" Traffic Was Fake Attribution](../articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/108) · [telegra.ph](https://telegra.ph/1118-Signups-28-Paying-Customers--and-Why-83-of-That-Google-Traffic-Was-Fake-Attribution-12-24)
-- [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/107) · [telegra.ph](https://telegra.ph/1215-of-My-1463-Google-Clicks-Were-Brand-Searches--Auditing-First-Touch-Attribution-Before-You-Cut-Another-Channel-12-17)
 - [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](../articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/12) · [telegra.ph](https://telegra.ph/16-Billion-Free-Tokens-Is-a-Compression-Ratio-Not-a-Strategy-08-19)
 - [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](../articles/107-signups-0-customers-a-channel-by-channel-paid.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/101) · [telegra.ph](https://telegra.ph/107-Signups-0-Customers--A-Channel-by-Channel-Paid-Conversion-Teardown-11-29)
+- [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md) · [telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-30-Paying-Customers-in-6-Weeks--Why-Manual-Beats-Every-Channel-12-26)
 - [AI Programming Tool Selection Strategy: From Rapid Prototyping to Long-term Collaboration](../articles/ai-programming-tool-selection-strategy-from-rapid.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/16) · [telegra.ph](https://telegra.ph/AI-Programming-Tool-Selection-Strategy-From-Rapid-Prototyping-to-Long-term-Collaboration-08-19)
 - [Choosing the Right AI Model for Coding: Cost vs. Efficiency](../articles/choosing-the-right-ai-model-for-coding-cost-vs-efficiency.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/22) · [telegra.ph](https://telegra.ph/Choosing-the-Right-AI-Model-for-Coding-Cost-vs-Efficiency-08-19)
 - [Four Circuit Breakers Every Unattended AI Pipeline Needs (Learned the Expensive Way)](../articles/four-circuit-breakers-every-unattended-ai-pipeline-needs.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/75) · [telegra.ph](https://telegra.ph/Four-Circuit-Breakers-Every-Unattended-AI-Pipeline-Needs-Learned-the-Expensive-Way-09-24)

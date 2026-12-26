@@ -1,28 +1,28 @@
 # DeepSeek API pricing: what 7 models cost a coding agent
 
-Every DeepSeek model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-25**.
+Every DeepSeek model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-26**.
 
 **List price is not the bill.** A coding agent re-reads its context every step, so about 95.6% of the tokens it sends are cache reads — and how deep DeepSeek discounts a cache read decides the bill more than the number printed in the row. That discount is a vendor policy, not a per-model one, and no published rate card puts it next to the other vendors'.
 
 ## What DeepSeek charges per million tokens
 
-7 DeepSeek models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-25**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
+7 DeepSeek models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-26**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
 
-**DeepSeek does not have one cache-read rate — it has 6.** Across 7 rows the discount runs from 1.0% to 46.2% of that row's own input price (1%, 3%, 4%, 8.3%, 22.5%, 46.2%). So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, DeepSeek's list input price overstates what an agent pays by a median **10.4×** (range 1.9×–15.3×).
+**DeepSeek does not have one cache-read rate — it has 6.** Across 7 rows the discount runs from 1.0% to 90.0% of that row's own input price (1%, 3.8%, 5.6%, 8.3%, 22.5%, 90%). So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, DeepSeek's list input price overstates what an agent pays by a median **9.1×** (range 1.1×–15.3×).
 
 2 rows are marked `batch` — the batch entries the catalog lists separately. They are kept apart on purpose: folding them in would read as if a normal call cost half of what it does.
 
 | $ / 1M at agent mix | $ in / 1M | $ cache read / 1M | $ out / 1M | Model | Context | Long-context step | Best agents rank |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **$0.0024** | $0.025 | $0.001 | $0.15 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch) `batch` | 1M | — | #4 codetovideo |
+| **$0.0025** | $0.026 | $0.001 | $0.151 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch) `batch` | 1M | — | #4 codetovideo |
 | **$0.0046** | $0.035 | $0.0029 | $0.149 | [DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch) `batch` | 1M | — | #14 spreadsheet |
-| **$0.0069** | $0.013 | $0.006 | $0.21 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | 1M | — | #4 codetovideo |
-| **$0.0076** | $0.098 | $0.0029 | $0.294 | [DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) | 1M | — | #14 spreadsheet |
+| **$0.0049** | $0.045 | $0.0025 | $0.25 | [DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) | 1M | — | #14 spreadsheet |
 | **$0.0137** | $0.21 | $0.0021 | $1.10 | [DeepSeek V4.1 Flash 1017 (TEE)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee) | 1M | — | #14 spreadsheet |
 | **$0.0137** | $0.21 | $0.0021 | $1.10 | [DeepSeek V4.1 Flash 1214 (TEE)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee) | 1M | — | #4 codetovideo |
+| **$0.0183** | $0.02 | $0.018 | $0.10 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | 1M | — | #4 codetovideo |
 | **$0.2319** | $0.89 | $0.20 | $1.5069 | [DeepSeek V4 Pro 0423](https://openrouter.ai/deepseek/deepseek-v4-pro) | 1M | — | #32 godotgamedev |
 
-Cheapest DeepSeek row an agent can call normally is **DeepSeek V4.1 Flash 1214** at $0.0069 per million; the dearest is $0.2319, 34× more. Both numbers exclude the `batch` rows above. Both are computed, not quoted — the arithmetic and the weights are in the JSON.
+Cheapest DeepSeek row an agent can call normally is **DeepSeek V4.1 Flash 1017** at $0.0049 per million; the dearest is $0.2319, 47× more. Both numbers exclude the `batch` rows above. Both are computed, not quoted — the arithmetic and the weights are in the JSON.
 
 
 ## DeepSeek against the other vendors, on the same arithmetic
@@ -32,14 +32,15 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | Vendor | Rows | Cache read, % of its own input | List price overstates the agent bill by | Cheapest non-`batch` row at agent mix |
 | --- | --- | --- | --- | --- |
 | xiaomi | 1 | 0.8% | 18.4× | $0.0237 |
-| **DeepSeek** | 7 | 1–46.2% | 10.4× | $0.0069 |
 | tencent | 1 | 5% | 10.3× | $0.0407 |
+| **DeepSeek** | 7 | 1–90% | 9.1× | $0.0049 |
 | Gemini | 22 | 5–10% | 8.2× | $0.0769 |
 | baidu | 1 | 10% | 6.8× | $0.0415 |
 | Claude | 25 | 2.5–10% | 6.6× | $0.0151 |
 | OpenAI | 13 | 5–10.4% | 6.5× | $0.2042 |
 | reflection | 1 | 12% | 6.1× | $0.0206 |
 | Llama | 7 | 5–13.3% | 6.0× | $0.0539 |
+| stepfun | 2 | 10–20% | 5.5× | $0.0497 |
 | nvidia | 2 | 13.3–20% | 4.9× | $0.0266 |
 | Grok | 8 | 15–25% | 4.2× | $0.2494 |
 | Qwen | 4 | 10–20% | 4.2× | $0.05 |
@@ -47,10 +48,9 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | thinkingmachines | 3 | 10–22.5% | 4.1× | $0.0362 |
 | MiniMax | 3 | 20% | 4.1× | $0.0731 |
 | upstage | 1 | 20% | 4.1× | $0.0365 |
-| stepfun | 1 | 20% | 4.0× | $0.0497 |
 | Kimi | 9 | 7.6–94.8% | 3.6× | $0.1288 |
 
-The spread in that fourth column is the whole point: DeepSeek at 10.4× against Kimi at 3.6×, across 7 and 9 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
+The spread in that fourth column is the whole point: DeepSeek at 9.1× against Kimi at 3.6×, across 7 and 9 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
 
 
 [All models, every vendor, one table](../prices.md) · [Put your own token counts in](https://xyzs996.github.io/llm-cost-calculator/) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
@@ -139,7 +139,7 @@ The spread in that fourth column is the whole point: DeepSeek at 10.4× against 
 - **$1 per million tokens** — “Top-tier Chinese models such as GLM5.2 and DeepSeek V4 Pro sit near $1 per million tokens at inference gross margins of 10% to 20%.” (2026-08-19) [→](../articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.md)
 - **$1 per million tokens** — “DeepSeek V4 Pro and GLM5.2 charge roughly $1 per million tokens and reportedly run at a 10 to 20 percent margin.” (2026-08-05) [→](../articles/ai-model-costs-beyond-per-token-pricing.md)
 
-[All 1206 figures, every kind](../figures.md)
+[All 1222 figures, every kind](../figures.md)
 
 - [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](../articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/12) · [telegra.ph](https://telegra.ph/16-Billion-Free-Tokens-Is-a-Compression-Ratio-Not-a-Strategy-08-19)
 - [63 Billion Tokens in One Month, Spent Writing Google Ads for Amazon Sellers](../articles/63-billion-tokens-in-one-month-spent-writing-google-ads-for.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/73) · [telegra.ph](https://telegra.ph/63-Billion-Tokens-in-One-Month-Spent-Writing-Google-Ads-for-Amazon-Sellers-09-16)

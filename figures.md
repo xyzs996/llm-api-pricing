@@ -1,6 +1,6 @@
 # Every figure we published, with the sentence it came from
 
-1206 figures pulled out of 90 write-ups in
+1222 figures pulled out of 91 write-ups in
 [llm-api-pricing](https://github.com/xyzs996/llm-api-pricing) — prices, percentages, multiples, token counts and durations, each
 with the full sentence it appeared in and a link to the piece.
 
@@ -88,6 +88,29 @@ Published 2026-08-07. Originally published on Medium; [the copy here](https://sp
 | `35%` | percent | The GNM Head tool, with its 636 adjustable parameters, enables real-time expression and posture control via MediaPipe, resulting in a 35% increase in user retention. |
 | `5 minutes` | duration | The combination of WorkBuddy and BrowserAct allows developers to generate competitor price lists in just 5 minutes, proving useful for individual sellers and product selectors. |
 | `35%` | percent | The ATOM camera system, tracking 34 key points and analyzing joint angles, provides more specific fitness feedback than existing applications, leading to a 35% increase in user retention. |
+
+## [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](https://spectracodeai.com/articles/20-reddit-conversations-a-day-30-paying-customers-in-6.html)
+
+Published 2026-12-26.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `$2,150` | price | ReelDrop had been live for two months: 1,118 signups, 28 paying customers, roughly CA$2,150 collected after refunds and before Stripe fees. |
+| `5%` | percent | The manual playbook is almost embarrassingly simple on paper: twenty real conversations a day on Reddit, and at a 5% conversion rate that's one new conversation per day that leads somewhere. |
+| `1.7%` | percent | Search brought 472 signups and 8 paid customers, a 1.7% conversion. |
+| `1.2%` | percent | ChatGPT brought 83 signups and 6 confirmed paid, 1.2%. |
+| `7%` | percent | Forty-two signups producing three paid customers at roughly 7% is four times the conversion rate of search. |
+| `$10k` | price | Beta pricing got them 10 paying customers in the first two weeks, and six months in they crossed $10k ARR. |
+| `$2,150` | price | Against 1,118 total signups producing 28 paid customers and about CA$2,150. |
+| `60%` | percent | Compare that to a B2B productivity micro-SaaS for LinkedIn content creators, built by a solo non-technical founder in three weeks, launched with 60% of the planned features. |
+| `47%` | percent | Twenty-three paying customers in the first five days, and 47% of them came from a single Reddit comment. |
+| `$5` per day | price | I'm not going to tell you ads never work — there's a developer who started at a $5/day Google Ads budget, got 7–8 users a day early on, and reached 20-plus paying customers in 65 days. |
+| `65 days` | duration | I'm not going to tell you ads never work — there's a developer who started at a $5/day Google Ads budget, got 7–8 users a day early on, and reached 20-plus paying customers in 65 days. |
+| `5%` | percent | Twenty conversations a day, 5% conversion, one qualified lead per day, thirty in a month. |
+| `3 hours` | duration | Find posts where people describe the problem in their own words — someone writing "I'm spending 3 hours a day looking for leads on Reddit" is your customer talking, in the exact language you should be using. |
+| `87.5%` | percent | 87.5% conversion, from being useful first. |
+| `5%` | percent | The 5% figure is a founder's self-report, not audited data. |
+| `$10k` | price | And if you already have an audience, none of this applies to you — 55k followers and a 6k email list got one founder 10 paying customers in two weeks and $10k ARR in six months, with no cold outreach at all. |
 
 ## [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](https://spectracodeai.com/articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.html)
 
@@ -1891,5 +1914,5 @@ Published 2026-08-05.
 | `3 weeks` | duration | Version your skills like software. treats AI skills as packages with rollback and permission control, which is the difference between a team that can undo a bad change and a team whose output quality quietly degrades because somebody edited a prompt in place 3 weeks ago. |
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1206 figures pulled out of 90 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-25", "dateModified": "2026-12-25"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1222 figures pulled out of 91 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-26", "dateModified": "2026-12-26"}
 </script>

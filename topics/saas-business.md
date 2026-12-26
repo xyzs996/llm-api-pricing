@@ -1,6 +1,6 @@
 # SaaS Business
 
-19 of the 91 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+19 of the 92 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$90** — One product got its first sale exactly 5 hours after the paywall went up, then $90 across 3 sales in the next 3 days. [→](../articles/107-signups-0-customers-a-channel-by-channel-paid.md)
 - **$2,150** — The method below is a straight read of one product's numbers: ReelDrop, two months after launch, 1,118 signups in PostHog against 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stripe fees. [→](../articles/107-signups-0-customers-a-channel-by-channel-paid.md)
 
-[All figures, 1206 rows](../figures.md)
+[All figures, 1222 rows](../figures.md)
 
 ## The write-ups
 
@@ -133,7 +133,7 @@ Two brothers ran a single short-video account until one piece of content took of
 
 ---
 
-[All 91 write-ups](../README.md)
+[All 92 write-ups](../README.md)
 
 ---
 
