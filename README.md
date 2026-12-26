@@ -175,7 +175,7 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 "Just do content marketing and run ads — the users will come."
 
-`Micro SaaS` `Revenue Growth` `Startup Strategy` `Reddit Marketing` · [telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-30-Paying-Customers-in-6-Weeks--Why-Manual-Beats-Every-Channel-12-26)
+`Micro SaaS` `Revenue Growth` `Startup Strategy` `Reddit Marketing` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/111) · [telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-30-Paying-Customers-in-6-Weeks--Why-Manual-Beats-Every-Channel-12-26)
 
 ### [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
 

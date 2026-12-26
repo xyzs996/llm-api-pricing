@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/111) — that copy has a reply box under it, and this one does not.*
+
 "Just do content marketing and run ads — the users will come."
 
 That advice cost ReelDrop 107 signups from UGC creators and zero paying customers. Meanwhile, twenty manual Reddit conversations a day produced 30 paying customers in six weeks. Both numbers come from the same founder's public write-up, and the gap between them is the whole argument of this piece.
@@ -110,6 +112,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** How many real Reddit conversations per day are you actually having right now — reply with that one number in the thread. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/111).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2F20-reddit-conversations-a-day-30-paying-customers-in-6.md). One required field, and the page you came from is already filled

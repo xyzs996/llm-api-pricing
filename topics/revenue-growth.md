@@ -21,7 +21,7 @@
 
 "Just do content marketing and run ads — the users will come."
 
-[telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-30-Paying-Customers-in-6-Weeks--Why-Manual-Beats-Every-Channel-12-26)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/111) · [telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-30-Paying-Customers-in-6-Weeks--Why-Manual-Beats-Every-Channel-12-26)
 
 ### [1,118 Signups, 28 Paying Customers — and Why 83% of That "Google" Traffic Was Fake Attribution](../articles/1-118-signups-28-paying-customers-and-why-83-of-that-google.md)
 
