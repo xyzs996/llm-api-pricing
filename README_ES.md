@@ -8,13 +8,13 @@ Un conjunto de datos abierto. Cada cifra publicada en 92 notas de campo — prec
 
 ## Lo que cuestan hoy los modelos de agente
 
-123 modelos clasificados en alguna categoría *agents* de la Design Arena, con su **precio de lista** por millón de tokens — no es tu factura: la caché, los lotes y cada proveedor cobran distinto. Del catálogo público de OpenRouter, leído por última vez el 2026-12-27. Los tres más baratos:
+123 modelos clasificados en alguna categoría *agents* de la Design Arena, con su **precio de lista** por millón de tokens — no es tu factura: la caché, los lotes y cada proveedor cobran distinto. Del catálogo público de OpenRouter, leído por última vez el 2026-12-28. Los tres más baratos:
 
 | $ in / 1M | $ out / 1M | Model | Best agents rank |
 | --- | --- | --- | --- |
-| $0.02 | $0.10 | DeepSeek V4.1 Flash 1214 | #5 codetovideo |
-| $0.02 | $0.115 | DeepSeek V4.1 Flash 1214 `batch` | #5 codetovideo |
+| $0.02 | $0.10 | DeepSeek V4.1 Flash 1214 | #5 androidnative |
 | $0.023 | $0.068 | GLM 5.3 Flash `batch` | #29 pdf |
+| $0.024 | $0.143 | DeepSeek V4.1 Flash 1214 `batch` | #5 androidnative |
 
 [Los 123 modelos](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 

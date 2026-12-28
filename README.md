@@ -13,11 +13,11 @@ Two things: a price table re-read from OpenRouter's catalog every day, and
 
 A coding agent re-reads its context every step, so **95.6% of the tokens
 it sends are cache reads**. Repriced at that mix, the list input price every other table sorts by overstates the bill by a
-median **6.5×** (0.8×–18.4×). Read **2026-12-27**; the three cheapest *to run*:
+median **6.5×** (0.8×–18.4×). Read **2026-12-28**; the three cheapest *to run*:
 
 | $ / 1M at agent mix | $ cache read | $ in | $ out | Model | Best agents rank |
 | --- | --- | --- | --- | --- | --- |
-| **$0.0021** | $0.001 | $0.02 | $0.115 | DeepSeek V4.1 Flash 1214 `batch` | #5 codetovideo |
+| **$0.0023** | $0.001 | $0.024 | $0.143 | DeepSeek V4.1 Flash 1214 `batch` | #5 androidnative |
 | **$0.0046** | $0.0029 | $0.035 | $0.149 | DeepSeek V4.1 Flash 1017 `batch` | #14 spreadsheet |
 | **$0.0075** | $0.005 | $0.05 | $0.25 | Claude Haiku 5.5 `batch` | #21 spreadsheet |
 

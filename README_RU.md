@@ -8,13 +8,13 @@
 
 ## Сколько сегодня стоят модели для агентов
 
-123 моделей, занявших место в одной из категорий *agents* на Design Arena, с **прейскурантной ценой** за миллион токенов — это не ваш счёт: кэш, пакетный режим и каждый провайдер считают по-своему. Из открытого каталога OpenRouter, последнее чтение 2026-12-27. Три самые дешёвые:
+123 моделей, занявших место в одной из категорий *agents* на Design Arena, с **прейскурантной ценой** за миллион токенов — это не ваш счёт: кэш, пакетный режим и каждый провайдер считают по-своему. Из открытого каталога OpenRouter, последнее чтение 2026-12-28. Три самые дешёвые:
 
 | $ in / 1M | $ out / 1M | Model | Best agents rank |
 | --- | --- | --- | --- |
-| $0.02 | $0.10 | DeepSeek V4.1 Flash 1214 | #5 codetovideo |
-| $0.02 | $0.115 | DeepSeek V4.1 Flash 1214 `batch` | #5 codetovideo |
+| $0.02 | $0.10 | DeepSeek V4.1 Flash 1214 | #5 androidnative |
 | $0.023 | $0.068 | GLM 5.3 Flash `batch` | #29 pdf |
+| $0.024 | $0.143 | DeepSeek V4.1 Flash 1214 `batch` | #5 androidnative |
 
 [Все 123 моделей](prices.md) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 

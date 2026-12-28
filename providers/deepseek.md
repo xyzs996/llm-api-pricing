@@ -1,12 +1,12 @@
 # DeepSeek API pricing: what 7 models cost a coding agent
 
-Every DeepSeek model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-27**.
+Every DeepSeek model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-28**.
 
 **List price is not the bill.** A coding agent re-reads its context every step, so about 95.6% of the tokens it sends are cache reads — and how deep DeepSeek discounts a cache read decides the bill more than the number printed in the row. That discount is a vendor policy, not a per-model one, and no published rate card puts it next to the other vendors'.
 
 ## What DeepSeek charges per million tokens
 
-7 DeepSeek models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-27**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
+7 DeepSeek models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-28**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
 
 **DeepSeek does not have one cache-read rate — it has 7.** Across 7 rows the discount runs from 1.0% to 90.0% of that row's own input price. So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, DeepSeek's list input price overstates what an agent pays by a median **7.6×** (range 1.1×–15.3×).
 
@@ -14,13 +14,13 @@ Every DeepSeek model in the catalog that has been ranked in an agent category, p
 
 | $ / 1M at agent mix | $ in / 1M | $ cache read / 1M | $ out / 1M | Model | Context | Long-context step | Best agents rank |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **$0.0021** | $0.02 | $0.001 | $0.115 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch) `batch` | 1M | — | #5 codetovideo |
+| **$0.0023** | $0.024 | $0.001 | $0.143 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch) `batch` | 1M | — | #5 androidnative |
 | **$0.0046** | $0.035 | $0.0029 | $0.149 | [DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch) `batch` | 1M | — | #14 spreadsheet |
 | **$0.0131** | $0.04 | $0.0111 | $0.30 | [DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) | 1M | — | #14 spreadsheet |
-| **$0.0137** | $0.21 | $0.0021 | $1.10 | [DeepSeek V4.1 Flash 1214 (TEE)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee) | 1M | — | #5 codetovideo |
-| **$0.0183** | $0.02 | $0.018 | $0.10 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | 1M | — | #5 codetovideo |
+| **$0.0137** | $0.21 | $0.0021 | $1.10 | [DeepSeek V4.1 Flash 1214 (TEE)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee) | 1M | — | #5 androidnative |
+| **$0.0183** | $0.02 | $0.018 | $0.10 | [DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | 1M | — | #5 androidnative |
 | **$0.0214** | $0.30 | $0.006 | $1.20 | [DeepSeek V4.1 Flash 1017 (TEE)](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee) | 1M | — | #14 spreadsheet |
-| **$0.2319** | $0.89 | $0.20 | $1.5069 | [DeepSeek V4 Pro 0423](https://openrouter.ai/deepseek/deepseek-v4-pro) | 1M | — | #32 godotgamedev |
+| **$0.2319** | $0.89 | $0.20 | $1.5069 | [DeepSeek V4 Pro 0423](https://openrouter.ai/deepseek/deepseek-v4-pro) | 1M | — | #30 godotgamedev |
 
 Cheapest DeepSeek row an agent can call normally is **DeepSeek V4.1 Flash 1017** at $0.0131 per million; the dearest is $0.2319, 18× more. Both numbers exclude the `batch` rows above. Both are computed, not quoted — the arithmetic and the weights are in the JSON.
 
