@@ -1,12 +1,12 @@
 # Kimi API pricing: what 8 models cost a coding agent
 
-Every Kimi model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-28**.
+Every Kimi model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-29**.
 
 **List price is not the bill.** A coding agent re-reads its context every step, so about 95.6% of the tokens it sends are cache reads — and how deep Kimi discounts a cache read decides the bill more than the number printed in the row. That discount is a vendor policy, not a per-model one, and no published rate card puts it next to the other vendors'.
 
 ## What Kimi charges per million tokens
 
-8 Kimi models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-28**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
+8 Kimi models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-29**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
 
 **Kimi does not have one cache-read rate — it has 7.** Across 8 rows the discount runs from 10.0% to 94.8% of that row's own input price. So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, Kimi's list input price overstates what an agent pays by a median **3.6×** (range 0.8×–6.6×).
 
@@ -15,7 +15,7 @@ Every Kimi model in the catalog that has been ranked in an agent category, price
 | $ / 1M at agent mix | $ in / 1M | $ cache read / 1M | $ out / 1M | Model | Context | Long-context step | Best agents rank |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **$0.127** | $0.372 | $0.10 | $5.583 | [Kimi K3.1 Pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro:batch) `batch` | 1M | — | #1 python-pptxslides |
-| **$0.1288** | $0.60 | $0.10 | $3.00 | [Kimi K2.5](https://openrouter.ai/moonshotai/kimi-k2.5) | 262K | — | #5 godotgamedev |
+| **$0.1288** | $0.60 | $0.10 | $3.00 | [Kimi K2.5](https://openrouter.ai/moonshotai/kimi-k2.5) | 262K | — | #6 godotgamedev |
 | **$0.1789** | $0.30 | $0.15 | $8.00 | [Kimi K3.1 Pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) | 1M | — | #1 python-pptxslides |
 | **$0.1793** | $0.63 | $0.15 | $3.50 | [Kimi K2.7 Code](https://openrouter.ai/moonshotai/kimi-k2.7-code) | 262K | — | #10 htmlslides |
 | **$0.1798** | $0.65 | $0.15 | $3.41 | [Kimi K2.6](https://openrouter.ai/moonshotai/kimi-k2.6) | 262K | — | #2 agentichtmlslides |
@@ -34,24 +34,24 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | --- | --- | --- | --- | --- |
 | xiaomi | 1 | 0.8% | 18.4× | $0.0237 |
 | tencent | 1 | 5% | 10.3× | $0.0407 |
+| DeepSeek | 7 | 1–27.8% | 9.9× | $0.0011 |
 | Gemini | 22 | 5–10% | 8.2× | $0.0769 |
-| DeepSeek | 7 | 1–90% | 7.6× | $0.0131 |
 | baidu | 1 | 10% | 6.8× | $0.0415 |
-| Claude | 25 | 2.5–10% | 6.6× | $0.0151 |
+| Claude | 29 | 2.5–10% | 6.6× | $0.0151 |
 | OpenAI | 13 | 5–10.4% | 6.5× | $0.2042 |
 | reflection | 1 | 12% | 6.1× | $0.0206 |
 | Llama | 7 | 5–13.3% | 6.0× | $0.0539 |
 | stepfun | 2 | 10–20% | 5.5× | $0.0497 |
+| thinkingmachines | 3 | 10–22.5% | 5.3× | $0.0438 |
 | nvidia | 2 | 13.3–20% | 4.9× | $0.0266 |
 | Grok | 8 | 15–25% | 4.2× | $0.2494 |
 | Qwen | 4 | 10–20% | 4.2× | $0.05 |
 | GLM | 14 | 15–39.1% | 4.1× | $0.0162 |
-| thinkingmachines | 3 | 10–22.5% | 4.1× | $0.0362 |
 | MiniMax | 3 | 20% | 4.1× | $0.0731 |
 | upstage | 1 | 20% | 4.1× | $0.0365 |
 | **Kimi** | 8 | 10–94.8% | 3.6× | $0.1288 |
 
-The spread in that fourth column is the whole point: Gemini at 8.2× against Kimi at 3.6×, across 22 and 8 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
+The spread in that fourth column is the whole point: DeepSeek at 9.9× against Kimi at 3.6×, across 7 and 8 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
 
 
 [All models, every vendor, one table](../prices.md) · [Put your own token counts in](https://xyzs996.github.io/llm-cost-calculator/) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
@@ -77,7 +77,7 @@ The spread in that fourth column is the whole point: Gemini at 8.2× against Kim
 - **$0.4525** — “Kimi K3 prices at $0.4525 effective.” (2026-08-24) [→](../articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.md)
 - **60 percent** — “Microsoft's evaluation of Kimi K3 landed on a number that should change how you read a pricing page: about 60 percent of the cost difference between models comes from the thinking depth a task requires, not from the price per token.” (2026-08-05) [→](../articles/ai-model-costs-beyond-per-token-pricing.md)
 
-[All 1222 figures, every kind](../figures.md)
+[All 1253 figures, every kind](../figures.md)
 
 - [AI Model Costs: Beyond Per-Token Pricing](../articles/ai-model-costs-beyond-per-token-pricing.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/20) · [telegra.ph](https://telegra.ph/Beyond-Token-Pricing-How-Indie-Devs-Should-Really-Evaluate-AI-Model-Costs-08-19)
 - [Chinese Models Are Not 2x Cheaper Once Your Agent Starts Caching](../articles/chinese-models-are-not-2x-cheaper-once-your-agent-starts.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/66) · [telegra.ph](https://telegra.ph/Chinese-Models-Are-Not-2x-Cheaper-Once-Your-Agent-Starts-Caching-08-24)

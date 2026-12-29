@@ -1,6 +1,6 @@
 # Every figure we published, with the sentence it came from
 
-1222 figures pulled out of 91 write-ups in
+1253 figures pulled out of 92 write-ups in
 [llm-api-pricing](https://github.com/xyzs996/llm-api-pricing) — prices, percentages, multiples, token counts and durations, each
 with the full sentence it appeared in and a link to the piece.
 
@@ -88,6 +88,44 @@ Published 2026-08-07. Originally published on Medium; [the copy here](https://sp
 | `35%` | percent | The GNM Head tool, with its 636 adjustable parameters, enables real-time expression and posture control via MediaPipe, resulting in a 35% increase in user retention. |
 | `5 minutes` | duration | The combination of WorkBuddy and BrowserAct allows developers to generate competitor price lists in just 5 minutes, proving useful for individual sellers and product selectors. |
 | `35%` | percent | The ATOM camera system, tracking 34 key points and analyzing joint angles, provides more specific fitness feedback than existing applications, leading to a 35% increase in user retention. |
+
+## [Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math](https://spectracodeai.com/articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.html)
+
+Published 2026-12-29.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `$10,000` per month | price | A lean setup with a single 8×A100 node, one part-time ML engineer, and basic monitoring clears $10,000 a month before it serves its first user. |
+| `$800` per month | price | Against an $800/month API bill, a $2,400 RTX 5090 breaks even in about 3.2 months. |
+| `$2,400` | price | Against an $800/month API bill, a $2,400 RTX 5090 breaks even in about 3.2 months. |
+| `3.2 months` | duration | Against an $800/month API bill, a $2,400 RTX 5090 breaks even in about 3.2 months. |
+| `$800` | price | So if you're a solo developer with a 32B workload and an $800 cloud bill, close this tab and go buy the card. |
+| `$10k` per month | price | That $10k/month figure for a single 8×A100 node plus a part-time ML engineer plus basic monitoring is a lean setup. |
+| `$40,000` per month | price | A company routinely using Codex and Claude on very large codebases reports spending $40,000 to $50,000 a month, and the costs are rising as usage grows — even though they're getting positive ROI. |
+| `$50,000` per month | price | A company routinely using Codex and Claude on very large codebases reports spending $40,000 to $50,000 a month, and the costs are rising as usage grows — even though they're getting positive ROI. |
+| `$300k` | price | They've even floated the number: $300k on hardware would recoup quickly if it really replaced frontier model use, but they don't know how realistic that is. |
+| `8%` | percent | A fine-tuned Mistral looked great on a static benchmark until a junior engineer noticed it invented client names in 8% of summaries. |
+| `90%` | percent | The realistic scenario the model uses is 60k input / 50k cached / 2k output at 90% uptime — and notice the shape of it. |
+| `$40` | price | Now apply it to the $40–50k/month company. |
+| `$300k` | price | $300k in hardware against that run rate implies a static payback measured in months, not years. |
+| `$0.26` per million input tokens | price | DeepSeek V3.2 under the OpenClaw framework runs $0.26 per million input tokens and $0.38 per million output — the cheapest option in that comparison, with structured output. |
+| `$0.38` per million | price | DeepSeek V3.2 under the OpenClaw framework runs $0.26 per million input tokens and $0.38 per million output — the cheapest option in that comparison, with structured output. |
+| `$3` per month | price | For three agents doing email, calendar, and research work, DeepSeek v4 Flash comes to roughly $3–5 a month, against $200–260 for Opus 4.7. |
+| `$200` | price | For three agents doing email, calendar, and research work, DeepSeek v4 Flash comes to roughly $3–5 a month, against $200–260 for Opus 4.7. |
+| `3 months` | duration | Four variables decide whether your break-even is 3 months or never. |
+| `300M tokens` | tokens | One benchmark run on a frontier model is about 200–300M tokens, which at GPT 5.5 pricing is $1,000–$1,500 per model. |
+| `$1,000` | price | One benchmark run on a frontier model is about 200–300M tokens, which at GPT 5.5 pricing is $1,000–$1,500 per model. |
+| `$1,500` | price | One benchmark run on a frontier model is about 200–300M tokens, which at GPT 5.5 pricing is $1,000–$1,500 per model. |
+| `$0.25` | price | That's why the comparison set for that benchmark is being restricted to OpenRouter endpoints under $0.25/M or models that fit on a 64GB unified-memory laptop. |
+| `3 tokens` | tokens | At 2–3 tokens per second, scanning and reasoning through a few thousand files can take an hour. |
+| `13 tokens` | tokens | For reference, a 30B MoE at 6-bit with expert offload on a 16GB laptop reports 13 tokens per second. |
+| `$60` per million output tokens | price | Running Qwen 3 Coder through OpenRouter with Alibaba kept as the inference provider can hit $60 per million output tokens. |
+| `$300k` | price | Copying someone else's numbers is how people end up with a $300k purchase order and a model that invents client names. |
+| `$0.26` | price | DeepSeek V3.2 at $0.26/$0.38 and DeepSeek v4 Flash at $3–5 a month have already filled in the middle ground. |
+| `$0.38` | price | DeepSeek V3.2 at $0.26/$0.38 and DeepSeek v4 Flash at $3–5 a month have already filled in the middle ground. |
+| `$3` per month | price | DeepSeek V3.2 at $0.26/$0.38 and DeepSeek v4 Flash at $3–5 a month have already filled in the middle ground. |
+| `$10k` per month | price | Self-hosting starts making sense when your request rate is high enough to amortize that $10k/month floor. |
+| `8%` | percent | The 8% fabricated client names are exactly the failure static benchmarks can't see, and they're the reason the cheap-looking column is the expensive one. |
 
 ## [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](https://spectracodeai.com/articles/20-reddit-conversations-a-day-30-paying-customers-in-6.html)
 
@@ -1914,5 +1952,5 @@ Published 2026-08-05.
 | `3 weeks` | duration | Version your skills like software. treats AI skills as packages with rollback and permission control, which is the difference between a team that can undo a bad change and a team whose output quality quietly degrades because somebody edited a prompt in place 3 weeks ago. |
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1222 figures pulled out of 91 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-26", "dateModified": "2026-12-26"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1253 figures pulled out of 92 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-29", "dateModified": "2026-12-29"}
 </script>

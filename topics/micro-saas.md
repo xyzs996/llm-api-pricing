@@ -1,6 +1,6 @@
 # Micro SaaS
 
-6 of the 92 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+6 of the 93 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **87 percent** — The 87 percent figure and those two cases are measuring the same thing from different angles, which is time spent moving data by hand between a system that knows the answer and a system that needs it. [→](../articles/the-5-ai-features-that-separated-27-profitable-solopreneurs.md)
 - **87 percent** — MCP connectors reduced manual data handling time by 87 percent in the cases that used them. [→](../articles/the-5-ai-features-that-separated-27-profitable-solopreneurs.md)
 
-[All figures, 1222 rows](../figures.md)
+[All figures, 1253 rows](../figures.md)
 
 ## The write-ups
 
@@ -55,7 +55,7 @@ Jordan posted an introduction thread across 3 Reddit sub-boards and had 200 peop
 
 ---
 
-[All 92 write-ups](../README.md)
+[All 93 write-ups](../README.md)
 
 ---
 

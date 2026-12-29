@@ -71,9 +71,9 @@ The takeaway from the 27 cases is not that you should use all five. It is that t
 - [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 
-[All 92 write-ups](../README.md)
+[All 93 write-ups](../README.md)
 
-The 14 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1208 more, as JSON and CSV.
+The 14 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1239 more, as JSON and CSV.
 
 Topics: [Micro SaaS](../topics/micro-saas.md) · [AI Automation](../topics/ai-automation.md) · [Indie Developer](../topics/indie-developer.md)
 

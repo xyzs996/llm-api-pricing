@@ -4,8 +4,16 @@
   <id>https://spectracodeai.com/</id>
   <link href="https://spectracodeai.com/"/>
   <link rel="self" href="https://spectracodeai.com/feed.xml"/>
-  <updated>2026-12-26T09:26:00Z</updated>
+  <updated>2026-12-29T07:30:00Z</updated>
   <author><name>xyzs996</name></author>
+  <entry>
+    <title>Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math</title>
+    <link href="https://spectracodeai.com/articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.html"/>
+    <id>https://spectracodeai.com/articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.html</id>
+    <updated>2026-12-29T07:30:00Z</updated>
+    <published>2026-12-29T07:30:00Z</published>
+    <summary>"Self-host an open-source LLM and you'll stop paying the API tax — a single 8×A100 box pays for itself."</summary>
+  </entry>
   <entry>
     <title>20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel</title>
     <link href="https://spectracodeai.com/articles/20-reddit-conversations-a-day-30-paying-customers-in-6.html"/>

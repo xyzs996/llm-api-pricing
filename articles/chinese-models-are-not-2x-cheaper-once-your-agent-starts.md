@@ -118,12 +118,12 @@ Better to ship the arithmetic than the conclusion. Three prices per host, three 
 **Read next**
 
 - [The Two Best AI Code Reviewers Score the Same. One Costs $1.43 a Run, the Other $9.05.](the-two-best-ai-code-reviewers-score-the-same-one-costs-1.md)
+- [Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math](self-hosting-an-open-llm-costs-10k-month-before-your-first.md)
 - [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
-- [DeepSeek's Peak-Hour Price Is Double — How to Schedule Your Batch Agent Jobs Around It](deepseek-s-peak-hour-price-is-double-how-to-schedule-your.md)
 
-[All 92 write-ups](../README.md)
+[All 93 write-ups](../README.md)
 
-The 64 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1158 more, as JSON and CSV.
+The 64 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1189 more, as JSON and CSV.
 
 Topics: [LLM](../topics/llm.md)
 
