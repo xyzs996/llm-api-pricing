@@ -175,7 +175,7 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 "Self-host an open-source LLM and you'll stop paying the API tax — a single 8×A100 box pays for itself."
 
-`Artificial Intelligence` `LLM` `Cost Savings` `AI Model Evaluation` · [telegra.ph](https://telegra.ph/Self-Hosting-an-Open-LLM-Costs-10kMonth-Before-Your-First-User--Heres-the-Real-Math-12-29)
+`Artificial Intelligence` `LLM` `Cost Savings` `AI Model Evaluation` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/112) · [telegra.ph](https://telegra.ph/Self-Hosting-an-Open-LLM-Costs-10kMonth-Before-Your-First-User--Heres-the-Real-Math-12-29)
 
 ### [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 

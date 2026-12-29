@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/112) — that copy has a reply box under it, and this one does not.*
+
 "Self-host an open-source LLM and you'll stop paying the API tax — a single 8×A100 box pays for itself."
 
 You've seen that line on r/LocalLLaMA, in Medium posts, in the replies under every pricing announcement. It sounds unanswerable, because it's arithmetic: GPU hours on one side, API tokens on the other, whichever number is smaller wins.
@@ -114,6 +116,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** What's your own electricity rate in dollars per kWh — reply with that one number and we'll see if the 8×A100 floor or the RTX 5090 break-even fits your bill. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/112).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Fself-hosting-an-open-llm-costs-10k-month-before-your-first.md). One required field, and the page you came from is already filled

@@ -21,7 +21,7 @@
 
 "Self-host an open-source LLM and you'll stop paying the API tax — a single 8×A100 box pays for itself."
 
-[telegra.ph](https://telegra.ph/Self-Hosting-an-Open-LLM-Costs-10kMonth-Before-Your-First-User--Heres-the-Real-Math-12-29)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/112) · [telegra.ph](https://telegra.ph/Self-Hosting-an-Open-LLM-Costs-10kMonth-Before-Your-First-User--Heres-the-Real-Math-12-29)
 
 ### [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](../articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
 
