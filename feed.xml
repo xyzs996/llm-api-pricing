@@ -4,8 +4,16 @@
   <id>https://spectracodeai.com/</id>
   <link href="https://spectracodeai.com/"/>
   <link rel="self" href="https://spectracodeai.com/feed.xml"/>
-  <updated>2026-12-29T07:30:00Z</updated>
+  <updated>2026-12-31T09:33:00Z</updated>
   <author><name>xyzs996</name></author>
+  <entry>
+    <title>We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.</title>
+    <link href="https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html"/>
+    <id>https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html</id>
+    <updated>2026-12-31T09:33:00Z</updated>
+    <published>2026-12-31T09:33:00Z</published>
+    <summary>The Product Hunt day ended in the top five, with an editor's feature and a slot in the platform's newsletter.</summary>
+  </entry>
   <entry>
     <title>Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math</title>
     <link href="https://spectracodeai.com/articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.html"/>

@@ -1,12 +1,12 @@
 # Claude API pricing: what 29 models cost a coding agent
 
-Every Claude model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-30**.
+Every Claude model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2026-12-31**.
 
 **List price is not the bill.** A coding agent re-reads its context every step, so about 95.6% of the tokens it sends are cache reads — and how deep Claude discounts a cache read decides the bill more than the number printed in the row. That discount is a vendor policy, not a per-model one, and no published rate card puts it next to the other vendors'.
 
 ## What Claude charges per million tokens
 
-29 Claude models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-30**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
+29 Claude models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2026-12-31**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
 
 **Claude does not have one cache-read rate — it has 3.** Across 29 rows the discount runs from 2.5% to 10.0% of that row's own input price (2.5%, 5%, 10%). So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, Claude's list input price overstates what an agent pays by a median **6.6×** (range 6.6×–12.6×).
 
@@ -56,16 +56,16 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | Vendor | Rows | Cache read, % of its own input | List price overstates the agent bill by | Cheapest non-`batch` row at agent mix |
 | --- | --- | --- | --- | --- |
 | xiaomi | 1 | 0.8% | 18.4× | $0.0237 |
-| DeepSeek | 7 | 1–27.8% | 10.8× | $0.0107 |
+| DeepSeek | 7 | 1–27.8% | 11.2× | $0.0107 |
 | tencent | 3 | 4.3–10% | 10.3× | $0.0033 |
 | Gemini | 22 | 5–10% | 8.2× | $0.0769 |
 | baidu | 1 | 10% | 6.8× | $0.0415 |
 | **Claude** | 29 | 2.5–10% | 6.6× | $0.0151 |
 | OpenAI | 13 | 5–10.4% | 6.5× | $0.2042 |
-| reflection | 1 | 12% | 6.1× | $0.0206 |
 | Llama | 7 | 5–13.3% | 6.0× | $0.0539 |
 | stepfun | 2 | 10–20% | 5.5× | $0.0497 |
 | thinkingmachines | 3 | 10–22.5% | 5.3× | $0.0438 |
+| reflection | 1 | 15.4% | 5.0× | $0.0517 |
 | nvidia | 2 | 13.3–20% | 4.9× | $0.0266 |
 | Grok | 8 | 15–25% | 4.2× | $0.2494 |
 | Qwen | 4 | 10–20% | 4.2× | $0.05 |
@@ -74,15 +74,16 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | upstage | 1 | 20% | 4.1× | $0.0365 |
 | Kimi | 8 | 10–94.8% | 3.6× | $0.1288 |
 
-The spread in that fourth column is the whole point: DeepSeek at 10.8× against Kimi at 3.6×, across 7 and 8 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
+The spread in that fourth column is the whole point: DeepSeek at 11.2× against Kimi at 3.6×, across 7 and 8 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
 
 
 [All models, every vendor, one table](../prices.md) · [Put your own token counts in](https://xyzs996.github.io/llm-cost-calculator/) · [JSON](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.json) · [CSV](https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/prices.csv)
 
 ## What was written about Claude while these were measured
 
-54 figures in these field notes come from a sentence that names Claude. These are quoted from the write-up, dated the day it went out — unlike the table above, they are **not** recomputed, so read each one as of its own date.
+55 figures in these field notes come from a sentence that names Claude. These are quoted from the write-up, dated the day it went out — unlike the table above, they are **not** recomputed, so read each one as of its own date.
 
+- **$0.01** — “The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee.” (2026-12-31) [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
 - **$40,000 per month** — “A company routinely using Codex and Claude on very large codebases reports spending $40,000 to $50,000 a month, and the costs are rising as usage grows — even though they're getting positive ROI.” (2026-12-29) [→](../articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.md)
 - **$3** — “Kimi K3 at $3/$15 per million tokens delivers roughly 1/50th the cost of Anthropic's models for near-comparable agent performance — but its output price is also 50 times DeepSeek V4 Flash's.” (2026-12-25) [→](../articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
 - **$25.46** — “Attackers using DeepSeek V4 Pro and Claude Opus 4.6 through OpenRouter kept their own cost records: 101 completed vulnerability scans averaged $25.46 in model cost, with the cheapest single scan at $3.13.” (2026-12-25) [→](../articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
@@ -138,7 +139,7 @@ The spread in that fourth column is the whole point: DeepSeek at 10.8× against 
 - **$19 billion** — “Anthropic signed a data center lease reported at $19 billion, which is the kind of commitment that only makes sense if compute, not model architecture, is the constraint that decides who is still standing in five years.” (2026-08-05) [→](../articles/ai-model-costs-beyond-per-token-pricing.md)
 - **$19 billion** — “Anthropic is not signing a $19 billion lease in order to cut prices in the next 12 months.” (2026-08-05) [→](../articles/ai-model-costs-beyond-per-token-pricing.md)
 
-[All 1253 figures, every kind](../figures.md)
+[All 1264 figures, every kind](../figures.md)
 
 - [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](../articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/12) · [telegra.ph](https://telegra.ph/16-Billion-Free-Tokens-Is-a-Compression-Ratio-Not-a-Strategy-08-19)
 - [AI Model Costs: Beyond Per-Token Pricing](../articles/ai-model-costs-beyond-per-token-pricing.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/20) · [telegra.ph](https://telegra.ph/Beyond-Token-Pricing-How-Indie-Devs-Should-Really-Evaluate-AI-Model-Costs-08-19)
@@ -161,6 +162,7 @@ The spread in that fourth column is the whole point: DeepSeek at 10.8× against 
 - [The Same Model Costs 2x More at 10am — Three Pricing Cliffs That Blow Up Your Coding Agent's Bill](../articles/the-same-model-costs-2x-more-at-10am-three-pricing-cliffs.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/96) · [telegra.ph](https://telegra.ph/The-Same-Model-Costs-2x-More-at-10am--Three-Pricing-Cliffs-That-Blow-Up-Your-Coding-Agents-Bill-11-23)
 - [The Token Cost War: Why Price per Million Tokens Now Decides the AI Market](../articles/the-token-cost-war-why-price-per-million-tokens-now-decides.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/51) · [telegra.ph](https://telegra.ph/The-Token-Cost-War-Why-Price-per-Million-Tokens-Now-Decides-the-AI-Market-08-23)
 - [This Open-Source Code Review Tool Beats Claude — With 1/9 the Tokens](../articles/this-open-source-code-review-tool-beats-claude-with-1-9-the.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/86) · [telegra.ph](https://telegra.ph/This-Open-Source-Code-Review-Tool-Beats-Claude--With-19-the-Tokens-11-07)
+- [We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md) · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
 - [What DeepSeek V4.1 Flash Really Costs Per Month: A Five-Step Checklist](../articles/what-deepseek-v4-1-flash-really-costs-per-month-a-five-step.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/87) · [telegra.ph](https://telegra.ph/What-DeepSeek-V41-Flash-Really-Costs-Per-Month-A-Five-Step-Checklist-11-10)
 - [Why Stripping 80% of System Prompts Actually Improved Claude Code's Performance](../articles/why-stripping-80-of-system-prompts-actually-improved-claude.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/40) · [telegra.ph](https://telegra.ph/Why-Stripping-80-of-System-Prompts-Actually-Improved-Claude-Codes-Performance-08-21)
 

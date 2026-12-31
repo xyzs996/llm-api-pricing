@@ -1,6 +1,6 @@
 # AI
 
-12 of the 93 write-ups here are tagged AI. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+12 of the 94 write-ups here are tagged AI. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$462.60** — One estimate has two models both scoring 99/100 on writing tasks with monthly API bills of $462.60 and $116.10 — roughly a 4x gap on similar list prices. [→](../articles/your-llm-bill-is-2x-the-sticker-price-peak-hour-pricing-and.md)
 - **$0.181** — Sources are already presenting $0.181 per successful task next to a coding score of 96.0, side by side, which is the shape the conversation is heading toward. [→](../articles/your-llm-bill-is-2x-the-sticker-price-peak-hour-pricing-and.md)
 
-[All figures, 1253 rows](../figures.md)
+[All figures, 1264 rows](../figures.md)
 
 ## The write-ups
 
@@ -91,7 +91,7 @@ The competition among model vendors used to be argued in benchmark scores, and i
 
 ---
 
-[All 93 write-ups](../README.md)
+[All 94 write-ups](../README.md)
 
 ---
 

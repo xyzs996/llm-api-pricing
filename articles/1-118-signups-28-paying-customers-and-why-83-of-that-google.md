@@ -90,9 +90,9 @@ An hour, no spend, one column of percentages. That's the whole cost of not being
 - [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 
-[All 93 write-ups](../README.md)
+[All 94 write-ups](../README.md)
 
-The 17 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1236 more, as JSON and CSV.
+The 17 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1247 more, as JSON and CSV.
 
 Topics: [Revenue Growth](../topics/revenue-growth.md) · [Startup Strategy](../topics/startup-strategy.md) · [SEO](../topics/seo.md) · [Technology](../topics/technology.md)
 

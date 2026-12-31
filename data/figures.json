@@ -231,6 +231,127 @@
     "thread": "https://github.com/xyzs996/llm-api-pricing/discussions/10"
   },
   {
+    "value": "24 hours",
+    "kind": "duration",
+    "unit": "",
+    "context": "Another product finished at #4 and had five paying customers inside 24 hours.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "8 months",
+    "kind": "duration",
+    "unit": "",
+    "context": "Purple Palm AI, aimed at ecommerce owners, spent €0 on ads and used Instagram DMs and forums; over 8 months it went from the first paying customer to 12 paying customers, with 116 registered users in total.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "$10k",
+    "kind": "price",
+    "unit": "",
+    "context": "Ten paying customers in the first two weeks, and $10k ARR six months later.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "48 hours",
+    "kind": "duration",
+    "unit": "",
+    "context": "One founder launched an AI agent social platform by posting the build itself and had the first 2 paying customers within 48 hours.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "$0.01",
+    "kind": "price",
+    "unit": "",
+    "context": "The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "$5",
+    "kind": "price",
+    "unit": "per month",
+    "context": "The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "10 month",
+    "kind": "duration",
+    "unit": "",
+    "context": "The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "5%",
+    "kind": "percent",
+    "unit": "",
+    "context": "The aggressive setting of the same method, twenty conversations a day, was pitched by another founder at a 5% conversion rate and thirty warm prospects in thirty days, with the 5% flagged in the original post as an estimate rather than a measurement.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "60%",
+    "kind": "percent",
+    "unit": "",
+    "context": "A non-technical solo founder built a B2B productivity tool for LinkedIn content creators in three weeks, launched with 60% of the planned features, and had 23 paying customers in the first five days.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "2.5 months",
+    "kind": "duration",
+    "unit": "",
+    "context": "A second founder waited 2.5 months for a first",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "24 hours",
+    "kind": "duration",
+    "unit": "",
+    "context": "Pre-launch audience, then #4: five paying customers in 24 hours.",
+    "article": "We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.",
+    "published": "2026-12-31",
+    "url": "https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
     "value": "$10,000",
     "kind": "price",
     "unit": "per month",

@@ -1,21 +1,27 @@
 # Micro SaaS
 
-6 of the 93 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+7 of the 94 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
+- **$10k** — Ten paying customers in the first two weeks, and $10k ARR six months later. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
+- **$0.01** — The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
 - **$5** — I'm not going to tell you ads never work — there's a developer who started at a $5/day Google Ads budget, got 7–8 users a day early on, and reached 20-plus paying customers in 65 days. [→](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - **$10k** — And if you already have an audience, none of this applies to you — 55k followers and a 6k email list got one founder 10 paying customers in two weeks and $10k ARR in six months, with no cold outreach at all. [→](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - **$5** — One developer started at a $5 per day budget split across India and US campaigns, pulling 7–8 users per day early on, and reached 20-plus paying customers within 65 days. [→](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 - **$4,500** — One AI micro-SaaS built 90% of its traffic from raw native content on TikTok and Instagram Reels — messy voice notes versus the cleaned-up output — and reached roughly 6,000 users and $4,500 MRR before selling at a low-to-mid five-figure price. [→](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 - **$7** — One developer launched a SaaS and waited 2.5 months for the first paying customer, a $7 sale, and reported that the customer found the product through Google organic search. [→](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 - **$2,150** — ReelDrop launched two months ago and collected 1,118 signups, 28 paying customers, and about CA$2,150 after refunds and before Stripe fees. [→](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
-- **87 percent** — The 87 percent figure and those two cases are measuring the same thing from different angles, which is time spent moving data by hand between a system that knows the answer and a system that needs it. [→](../articles/the-5-ai-features-that-separated-27-profitable-solopreneurs.md)
-- **87 percent** — MCP connectors reduced manual data handling time by 87 percent in the cases that used them. [→](../articles/the-5-ai-features-that-separated-27-profitable-solopreneurs.md)
 
-[All figures, 1253 rows](../figures.md)
+[All figures, 1264 rows](../figures.md)
 
 ## The write-ups
+
+### [We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
+
+The Product Hunt day ended in the top five, with an editor's feature and a slot in the platform's newsletter.
+
+[telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
 
 ### [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 
@@ -55,7 +61,7 @@ Jordan posted an introduction thread across 3 Reddit sub-boards and had 200 peop
 
 ---
 
-[All 93 write-ups](../README.md)
+[All 94 write-ups](../README.md)
 
 ---
 

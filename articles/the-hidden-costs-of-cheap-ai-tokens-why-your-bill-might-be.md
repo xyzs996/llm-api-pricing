@@ -97,9 +97,9 @@ I'd argue the cheap tier is the right default for high-volume, low-stakes work, 
 - [I Moved My Coding Agent Off Claude to Chinese Free Tiers. Here's What the Pricing Pages Don't Tell You](i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 - [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
 
-[All 93 write-ups](../README.md)
+[All 94 write-ups](../README.md)
 
-The 30 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1223 more, as JSON and CSV.
+The 30 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1234 more, as JSON and CSV.
 
 Topics: [Artificial Intelligence](../topics/artificial-intelligence.md) · [Cost Savings](../topics/cost-savings.md) · [LLM](../topics/llm.md) · [AI Model Evaluation](../topics/ai-model-evaluation.md)
 

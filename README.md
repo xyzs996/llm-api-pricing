@@ -7,13 +7,13 @@
 > 129 models · re-read from OpenRouter every day · no signup · CC BY 4.0
 
 Two things: a price table re-read from OpenRouter's catalog every day, and
-93 write-ups on what those bills looked like in production.
+94 write-ups on what those bills looked like in production.
 
 ## What the agent models cost (129 models)
 
 A coding agent re-reads its context every step, so **95.6% of the tokens
 it sends are cache reads**. Repriced at that mix, the list input price every other table sorts by overstates the bill by a
-median **6.6×** (0.8×–18.4×). Read **2026-12-30**; the three cheapest *to run*:
+median **6.6×** (0.8×–18.4×). Read **2026-12-31**; the three cheapest *to run*:
 
 | $ / 1M at agent mix | $ cache read | $ in | $ out | Model | Best agents rank |
 | --- | --- | --- | --- | --- | --- |
@@ -67,9 +67,9 @@ a run we did. Numbers we could not trace were cut before publishing,
 not rounded or guessed. Each piece says up front that it was drafted
 with AI assistance.
 
-## The figures, as data (1253 rows)
+## The figures, as data (1264 rows)
 
-Every figure published across the 93 write-ups —
+Every figure published across the 94 write-ups —
 prices, percentages, multiples, token counts and durations — pulled into one table. Each row carries
 the **full sentence it came from** and a link to the piece, so
 you can check it without reading all of them.
@@ -79,6 +79,7 @@ recent write-ups — quoted verbatim, not summarised:
 
 | Figure | The sentence it came from | Write-up |
 | --- | --- | --- |
+| `$0.01` | The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee. | [We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.](articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md) |
 | `$40,000` | A company routinely using Codex and Claude on very large codebases reports spending $40,000 to $50,000 a month, and the costs are rising as usage grows — even though they're getting positive ROI. | [Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math](articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.md) |
 | `$10k` | And if you already have an audience, none of this applies to you — 55k followers and a 6k email list got one founder 10 paying customers in two weeks and $10k ARR in six months, with no cold outreach at all. | [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md) |
 | `$1,000` | One backend generation benchmark run is roughly 200–300M tokens, about $1,000–$1,500 per model at GPT-5.5 pricing, which is why the practical filter becomes endpoints under $0.25 per million tokens or models that fit on a 64GB unified-memory laptop. | [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](articles/the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md) |
@@ -90,9 +91,8 @@ recent write-ups — quoted verbatim, not summarised:
 | `$9` | A product charging $9/month picked up its second and third customers from a subreddit post while still "pretty primitive." Another landed its first two paying users on a Pro tier at $3.99/month or $24.99/year, with only the household organizer needing a subscription. | [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md) |
 | `$60` | "Just pick a cheap model and move on." That's the standard advice for anyone building a coding agent on a budget, and it sounds reasonable until you look at what you actually paid, because on OpenRouter, selecting Alibaba as the inference provider for Qwen 3 Coder can push output cost to $60 per million tokens — for the same model that costs a fraction of that elsewhere. | [Same Model, 230x the Price: How Provider Routing Quietly Inflates Your Coding Agent Bill](articles/same-model-230x-the-price-how-provider-routing-quietly.md) |
 | `$2,150` | The method below is a straight read of one product's numbers: ReelDrop, two months after launch, 1,118 signups in PostHog against 28 paying customers in Stripe, roughly CA$2,150 collected after refunds and before Stripe fees. | [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](articles/107-signups-0-customers-a-channel-by-channel-paid.md) |
-| `$5` | For contrast, consider a developer who ran Google Ads at $5/day, initially picking up 7–8 users per day, and reached 20-plus paying customers in 65 days. | [Your Channel Report Is Lying — 107 Signups, 0 Paying Customers](articles/your-channel-report-is-lying-107-signups-0-paying-customers.md) |
 
-[All 1253 rows](figures.md) — or as data:
+[All 1264 rows](figures.md) — or as data:
 
 ```
 curl -s https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json
@@ -153,9 +153,9 @@ write-ups land there first.
 **Reading this with a model?** [llms.txt](https://spectracodeai.com/llms.txt)
 — the dataset first, then every write-up with one line of what it says.
 
-**By provider.** [DeepSeek](providers/deepseek.md) (89) · [Claude](providers/claude.md) (83) · [GLM](providers/glm.md) (38) · [Fable 5](providers/fable-5.md) (26) · [Gemini](providers/gemini.md) (24) · [Kimi](providers/kimi.md) (24) · [GPT-5.6](providers/gpt-5-6.md) (22) · [OpenAI](providers/openai.md) (21) · [WorkBuddy](providers/workbuddy.md) (14) · [ChatGPT](providers/chatgpt.md) (13) · [BrowserAct](providers/browseract.md) (12) · [Codex](providers/codex.md) (12) · [Klarna](providers/klarna.md) (12) · [MiniMax](providers/minimax.md) (8) · [GPT-5](providers/gpt-5.md) (7) — prices where there are prices, and every figure whose sentence names it, with the date.
+**By provider.** [DeepSeek](providers/deepseek.md) (89) · [Claude](providers/claude.md) (84) · [GLM](providers/glm.md) (38) · [Fable 5](providers/fable-5.md) (26) · [Gemini](providers/gemini.md) (24) · [Kimi](providers/kimi.md) (24) · [GPT-5.6](providers/gpt-5-6.md) (22) · [OpenAI](providers/openai.md) (22) · [WorkBuddy](providers/workbuddy.md) (14) · [ChatGPT](providers/chatgpt.md) (13) · [BrowserAct](providers/browseract.md) (12) · [Codex](providers/codex.md) (12) · [Klarna](providers/klarna.md) (12) · [MiniMax](providers/minimax.md) (8) · [GPT-5](providers/gpt-5.md) (7) — prices where there are prices, and every figure whose sentence names it, with the date.
 
-**By topic.** [SaaS Business](topics/saas-business.md) (19) · [Indie Development](topics/indie-development.md) (18) · [AI Programming](topics/ai-programming.md) (16) · [Artificial Intelligence](topics/artificial-intelligence.md) (16) · [Automation Systems](topics/automation-systems.md) (16) · [AI](topics/ai.md) (12) · [Cost Savings](topics/cost-savings.md) (11) · [Niche Market](topics/niche-market.md) (11) · [Productivity](topics/productivity.md) (11) · [Token Optimization](topics/token-optimization.md) (11) · [AI Costs](topics/ai-costs.md) (10) · [Development Tools](topics/development-tools.md) (10) · [AI Implementation](topics/ai-implementation.md) (9) · [Revenue Growth](topics/revenue-growth.md) (9) · [AI Features](topics/ai-features.md) (8) · [Chinese AI](topics/chinese-ai.md) (8) · [Software Development](topics/software-development.md) (8) · [Startup Strategy](topics/startup-strategy.md) (8) · [AI Agents](topics/ai-agents.md) (7) · [Code Review](topics/code-review.md) (7) · [Developer Productivity](topics/developer-productivity.md) (7) · [LLM](topics/llm.md) (7) · [Micro SaaS](topics/micro-saas.md) (6) · [AI Automation](topics/ai-automation.md) (5) · [AI Model Evaluation](topics/ai-model-evaluation.md) (5) · [AI Tools](topics/ai-tools.md) (4) · [Automation](topics/automation.md) (4) · [Indie Developer](topics/indie-developer.md) (4) · [SEO](topics/seo.md) (4) · [AI Pricing](topics/ai-pricing.md) (3) · [Digital Marketing](topics/digital-marketing.md) (3) · [Enterprise Automation](topics/enterprise-automation.md) (3) · [Programming](topics/programming.md) (3) · [Technology](topics/technology.md) (3)
+**By topic.** [SaaS Business](topics/saas-business.md) (20) · [Indie Development](topics/indie-development.md) (18) · [AI Programming](topics/ai-programming.md) (16) · [Artificial Intelligence](topics/artificial-intelligence.md) (16) · [Automation Systems](topics/automation-systems.md) (16) · [AI](topics/ai.md) (12) · [Cost Savings](topics/cost-savings.md) (11) · [Niche Market](topics/niche-market.md) (11) · [Productivity](topics/productivity.md) (11) · [Token Optimization](topics/token-optimization.md) (11) · [AI Costs](topics/ai-costs.md) (10) · [Development Tools](topics/development-tools.md) (10) · [AI Implementation](topics/ai-implementation.md) (9) · [Revenue Growth](topics/revenue-growth.md) (9) · [AI Features](topics/ai-features.md) (8) · [Chinese AI](topics/chinese-ai.md) (8) · [Software Development](topics/software-development.md) (8) · [Startup Strategy](topics/startup-strategy.md) (8) · [AI Agents](topics/ai-agents.md) (7) · [Code Review](topics/code-review.md) (7) · [Developer Productivity](topics/developer-productivity.md) (7) · [LLM](topics/llm.md) (7) · [Micro SaaS](topics/micro-saas.md) (7) · [AI Automation](topics/ai-automation.md) (5) · [AI Model Evaluation](topics/ai-model-evaluation.md) (5) · [AI Tools](topics/ai-tools.md) (4) · [Automation](topics/automation.md) (4) · [Indie Developer](topics/indie-developer.md) (4) · [SEO](topics/seo.md) (4) · [AI Pricing](topics/ai-pricing.md) (3) · [Digital Marketing](topics/digital-marketing.md) (3) · [Enterprise Automation](topics/enterprise-automation.md) (3) · [Programming](topics/programming.md) (3) · [Technology](topics/technology.md) (3) · [User Acquisition](topics/user-acquisition.md) (3)
 
 ## The write-ups
 
@@ -170,6 +170,12 @@ Open Code Review is an open-source review tool built for AI-assisted development
 Chinese AI agent tools offer a game-changing strategy for independent developers to access a massive pool of 1.6 billion free tokens monthly.
 
 `Token Optimization` `Cost Savings` `Chinese AI` `Automation Systems` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/10) · [telegra.ph](https://telegra.ph/How-Chinese-AI-Agent-Tools-Leverage-16-Billion-Free-Tokens-08-19)
+
+### [We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.](articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
+
+The Product Hunt day ended in the top five, with an editor's feature and a slot in the platform's newsletter.
+
+`User Acquisition` `Micro SaaS` `SaaS Business` `Product Hunt` · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
 
 ### [Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math](articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.md)
 

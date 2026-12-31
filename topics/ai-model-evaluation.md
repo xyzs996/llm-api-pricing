@@ -1,6 +1,6 @@
 # AI Model Evaluation
 
-5 of the 93 write-ups here are tagged AI Model Evaluation. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+5 of the 94 write-ups here are tagged AI Model Evaluation. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$1** — Because per-million-token pricing is the least informative number in the entire market, the high-end tier — GLM5.2, Qwen3.7 Max and friends — sits around $1 per million tokens, roughly 5x the low-end tier, with inference gross margins of 10–20%, which is the kind of figure that tells you far less than it seems to about what you actually get for the money you spend. [→](../articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
 - **$0.028** — DeepSeek V4 Flash runs $0.028 per million tokens, and those are not the same product, but they're both on your shortlist if you're trying to ship a React feature on a budget, and no leaderboard ranks them against each other, which means you have to weigh the two on your own terms rather than by any published comparison. [→](../articles/gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
 
-[All figures, 1253 rows](../figures.md)
+[All figures, 1264 rows](../figures.md)
 
 ## The write-ups
 
@@ -49,7 +49,7 @@ Same batch of ReactBench tasks.
 
 ---
 
-[All 93 write-ups](../README.md)
+[All 94 write-ups](../README.md)
 
 ---
 

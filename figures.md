@@ -1,6 +1,6 @@
 # Every figure we published, with the sentence it came from
 
-1253 figures pulled out of 92 write-ups in
+1264 figures pulled out of 93 write-ups in
 [llm-api-pricing](https://github.com/xyzs996/llm-api-pricing) — prices, percentages, multiples, token counts and durations, each
 with the full sentence it appeared in and a link to the piece.
 
@@ -88,6 +88,24 @@ Published 2026-08-07. Originally published on Medium; [the copy here](https://sp
 | `35%` | percent | The GNM Head tool, with its 636 adjustable parameters, enables real-time expression and posture control via MediaPipe, resulting in a 35% increase in user retention. |
 | `5 minutes` | duration | The combination of WorkBuddy and BrowserAct allows developers to generate competitor price lists in just 5 minutes, proving useful for individual sellers and product selectors. |
 | `35%` | percent | The ATOM camera system, tracking 34 key points and analyzing joint angles, provides more specific fitness feedback than existing applications, leading to a 35% increase in user retention. |
+
+## [We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.](https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html)
+
+Published 2026-12-31.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `24 hours` | duration | Another product finished at #4 and had five paying customers inside 24 hours. |
+| `8 months` | duration | Purple Palm AI, aimed at ecommerce owners, spent €0 on ads and used Instagram DMs and forums; over 8 months it went from the first paying customer to 12 paying customers, with 116 registered users in total. |
+| `$10k` | price | Ten paying customers in the first two weeks, and $10k ARR six months later. |
+| `48 hours` | duration | One founder launched an AI agent social platform by posting the build itself and had the first 2 paying customers within 48 hours. |
+| `$0.01` | price | The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee. |
+| `$5` per month | price | The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee. |
+| `10 month` | duration | The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee. |
+| `5%` | percent | The aggressive setting of the same method, twenty conversations a day, was pitched by another founder at a 5% conversion rate and thirty warm prospects in thirty days, with the 5% flagged in the original post as an estimate rather than a measurement. |
+| `60%` | percent | A non-technical solo founder built a B2B productivity tool for LinkedIn content creators in three weeks, launched with 60% of the planned features, and had 23 paying customers in the first five days. |
+| `2.5 months` | duration | A second founder waited 2.5 months for a first |
+| `24 hours` | duration | Pre-launch audience, then #4: five paying customers in 24 hours. |
 
 ## [Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math](https://spectracodeai.com/articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.html)
 
@@ -1952,5 +1970,5 @@ Published 2026-08-05.
 | `3 weeks` | duration | Version your skills like software. treats AI skills as packages with rollback and permission control, which is the difference between a team that can undo a bad change and a team whose output quality quietly degrades because somebody edited a prompt in place 3 weeks ago. |
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1253 figures pulled out of 92 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-29", "dateModified": "2026-12-29"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1264 figures pulled out of 93 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2026-12-31", "dateModified": "2026-12-31"}
 </script>
