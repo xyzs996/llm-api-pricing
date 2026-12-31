@@ -27,7 +27,7 @@ Open Code Review is an open-source review tool built for AI-assisted development
 
 The Product Hunt day ended in the top five, with an editor's feature and a slot in the platform's newsletter.
 
-[telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/113) · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
 
 ### [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 

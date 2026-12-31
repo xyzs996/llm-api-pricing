@@ -21,7 +21,7 @@
 
 The Product Hunt day ended in the top five, with an editor's feature and a slot in the platform's newsletter.
 
-[telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/113) · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
 
 ### [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 

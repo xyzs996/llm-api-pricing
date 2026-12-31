@@ -175,7 +175,7 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 The Product Hunt day ended in the top five, with an editor's feature and a slot in the platform's newsletter.
 
-`User Acquisition` `Micro SaaS` `SaaS Business` `Product Hunt` · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
+`User Acquisition` `Micro SaaS` `SaaS Business` `Product Hunt` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/113) · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
 
 ### [Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math](articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.md)
 

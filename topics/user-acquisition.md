@@ -19,7 +19,7 @@
 
 The Product Hunt day ended in the top five, with an editor's feature and a slot in the platform's newsletter.
 
-[telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/113) · [telegra.ph](https://telegra.ph/We-Hit-Product-Hunt-Top-5-and-Got-Zero-Paying-Customers-Reddit-and-LinkedIn-Got-Us-Ten-12-31)
 
 ### [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 

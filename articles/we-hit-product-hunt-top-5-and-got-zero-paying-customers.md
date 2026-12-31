@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/113) — that copy has a reply box under it, and this one does not.*
+
 The Product Hunt day ended in the top five, with an editor's feature and a slot in the platform's newsletter. Paying customers from that: zero. The same team's first ten paying customers came from two places, a Reddit post with 70 upvotes and a LinkedIn short video, roughly five each.
 
 The Reddit post wins it for me.
@@ -105,6 +107,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** How many paying customers have you personally gotten from a single Reddit post — reply with that one number below. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/113).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Fwe-hit-product-hunt-top-5-and-got-zero-paying-customers.md). One required field, and the page you came from is already filled
