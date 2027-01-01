@@ -1,6 +1,6 @@
 # User Acquisition
 
-3 of the 94 write-ups here are tagged User Acquisition. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+3 of the 95 write-ups here are tagged User Acquisition. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -11,7 +11,7 @@
 - **$5** — For contrast, consider a developer who ran Google Ads at $5/day, initially picking up 7–8 users per day, and reached 20-plus paying customers in 65 days. [→](../articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
 - **$2,150** — ReelDrop's first two months produced 1,118 signups and 28 paying customers, about CA$2,150 collected after refunds and before Stripe fees. [→](../articles/your-channel-report-is-lying-107-signups-0-paying-customers.md)
 
-[All figures, 1264 rows](../figures.md)
+[All figures, 1292 rows](../figures.md)
 
 ## The write-ups
 
@@ -35,7 +35,7 @@ ReelDrop's first two months produced 1,118 signups and 28 paying customers, abou
 
 ---
 
-[All 94 write-ups](../README.md)
+[All 95 write-ups](../README.md)
 
 ---
 

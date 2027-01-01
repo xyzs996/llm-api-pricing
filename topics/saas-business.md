@@ -1,6 +1,6 @@
 # SaaS Business
 
-20 of the 94 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+20 of the 95 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$9** — A product charging $9/month picked up its second and third customers from a subreddit post while still "pretty primitive." Another landed its first two paying users on a Pro tier at $3.99/month or $24.99/year, with only the household organizer needing a subscription. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 - **$7** — The math doesn't leave you a choice — a handful of customers at $7 a month is a rounding error against any agency retainer, so the only budget that survives is your own hours. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 
-[All figures, 1264 rows](../figures.md)
+[All figures, 1292 rows](../figures.md)
 
 ## The write-ups
 
@@ -139,7 +139,7 @@ Two brothers ran a single short-video account until one piece of content took of
 
 ---
 
-[All 94 write-ups](../README.md)
+[All 95 write-ups](../README.md)
 
 ---
 

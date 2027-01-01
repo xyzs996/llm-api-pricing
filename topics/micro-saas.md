@@ -1,6 +1,6 @@
 # Micro SaaS
 
-7 of the 94 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+7 of the 95 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$7** — One developer launched a SaaS and waited 2.5 months for the first paying customer, a $7 sale, and reported that the customer found the product through Google organic search. [→](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 - **$2,150** — ReelDrop launched two months ago and collected 1,118 signups, 28 paying customers, and about CA$2,150 after refunds and before Stripe fees. [→](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 
-[All figures, 1264 rows](../figures.md)
+[All figures, 1292 rows](../figures.md)
 
 ## The write-ups
 
@@ -61,7 +61,7 @@ Jordan posted an introduction thread across 3 Reddit sub-boards and had 200 peop
 
 ---
 
-[All 94 write-ups](../README.md)
+[All 95 write-ups](../README.md)
 
 ---
 

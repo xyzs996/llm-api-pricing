@@ -4,8 +4,16 @@
   <id>https://spectracodeai.com/</id>
   <link href="https://spectracodeai.com/"/>
   <link rel="self" href="https://spectracodeai.com/feed.xml"/>
-  <updated>2026-12-31T09:33:00Z</updated>
+  <updated>2027-01-01T07:33:00Z</updated>
   <author><name>xyzs996</name></author>
+  <entry>
+    <title>The Same Model Costs 10x Less at 12:01 PM — What Chinese LLM Pricing Pages Don't Tell You About Coding-Agent Bills</title>
+    <link href="https://spectracodeai.com/articles/the-same-model-costs-10x-less-at-12-01-pm-what-chinese-llm.html"/>
+    <id>https://spectracodeai.com/articles/the-same-model-costs-10x-less-at-12-01-pm-what-chinese-llm.html</id>
+    <updated>2027-01-01T07:33:00Z</updated>
+    <published>2027-01-01T07:33:00Z</published>
+    <summary>On 2026-10-31, a Chinese benchmark roundup published something you almost never see in English-language model comparisons: a per-successful-task cost column sitting right next to the score column,…</summary>
+  </entry>
   <entry>
     <title>We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.</title>
     <link href="https://spectracodeai.com/articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.html"/>

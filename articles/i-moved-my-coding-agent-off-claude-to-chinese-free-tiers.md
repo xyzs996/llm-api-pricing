@@ -101,15 +101,15 @@ And re-verify every number in this piece before you act on it. All of it comes f
 
 **Read next**
 
+- [The Same Model Costs 10x Less at 12:01 PM — What Chinese LLM Pricing Pages Don't Tell You About Coding-Agent Bills](the-same-model-costs-10x-less-at-12-01-pm-what-chinese-llm.md)
 - [Stop Hitting the 5-Hour Limit: Routing Your IDE’s AI Requests to Local Models](stop-hitting-the-5-hour-limit-routing-your-ide-s-ai.md)
 - [MonkeyCode: The Open-Source AI Coding Platform With 900 Million Free Tokens](monkeycode-the-open-source-ai-coding-platform-with-900.md)
-- [Choosing the Right AI Model for Coding: Cost vs. Efficiency](choosing-the-right-ai-model-for-coding-cost-vs-efficiency.md)
 
-[All 94 write-ups](../README.md)
+[All 95 write-ups](../README.md)
 
-The 23 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1241 more, as JSON and CSV.
+The 23 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1269 more, as JSON and CSV.
 
-Topics: [Artificial Intelligence](../topics/artificial-intelligence.md) · [AI Costs](../topics/ai-costs.md) · [Development Tools](../topics/development-tools.md) · [AI Model Evaluation](../topics/ai-model-evaluation.md)
+Topics: [Artificial Intelligence](../topics/artificial-intelligence.md) · [Development Tools](../topics/development-tools.md) · [AI Costs](../topics/ai-costs.md) · [AI Model Evaluation](../topics/ai-model-evaluation.md)
 
 
 ---

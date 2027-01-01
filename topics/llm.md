@@ -1,6 +1,6 @@
 # LLM
 
-7 of the 94 write-ups here are tagged LLM. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+7 of the 95 write-ups here are tagged LLM. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$0.87** — If you think in dollars, another data point puts DeepSeek V4 at $0.87 per million output tokens, against GLM-5.2 at $4.4 and Kimi K3 at $15, while a third puts V4-Flash at $0.028 per million tokens, which is an order of magnitude off the previous figures. [→](../articles/i-ran-deepseek-v4-pro-and-glm-4-flash-in-the-same-coding.md)
 - **$0.87** — In dollar terms the same source group puts DeepSeek V4 output at $0.87 per million tokens against GLM-5.2 at $4.4 and Kimi K3 at $15, which is the other half of why the cheap tier is where I start. [→](../articles/i-ran-deepseek-v4-pro-and-glm-4-flash-in-the-same-coding.md)
 
-[All figures, 1264 rows](../figures.md)
+[All figures, 1292 rows](../figures.md)
 
 ## The write-ups
 
@@ -61,7 +61,7 @@ Line up 40 models by the price on the card and the Chinese ones look like a rout
 
 ---
 
-[All 94 write-ups](../README.md)
+[All 95 write-ups](../README.md)
 
 ---
 
