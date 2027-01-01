@@ -21,7 +21,7 @@
 
 On 2026-10-31, a Chinese benchmark roundup published something you almost never see in English-language model comparisons: a per-successful-task cost column sitting right next to the score column,…
 
-[telegra.ph](https://telegra.ph/The-Same-Model-Costs-10x-Less-at-1201-PM--What-Chinese-LLM-Pricing-Pages-Dont-Tell-You-About-Coding-Agent-Bills-01-01)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/114) · [telegra.ph](https://telegra.ph/The-Same-Model-Costs-10x-Less-at-1201-PM--What-Chinese-LLM-Pricing-Pages-Dont-Tell-You-About-Coding-Agent-Bills-01-01)
 
 ### [Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math](../articles/self-hosting-an-open-llm-costs-10k-month-before-your-first.md)
 

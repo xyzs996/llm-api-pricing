@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/114) — that copy has a reply box under it, and this one does not.*
+
 On 2026-10-31, a Chinese benchmark roundup published something you almost never see in English-language model comparisons: a per-successful-task cost column sitting right next to the score column, and in that column GPT-6.1 Sol came in at $0.761 per successful task on LiveBench 2.0. Claude Fable 5.1 came in at $6.904. That is roughly 9x cheaper, and the score gap was 1.6 points.
 
 The same table had DeepSeek V4.1 Flash scoring 96.0 on coding at $0.181 per successful task, against Fable 5.1's 97.7 — a 1.7-point gap at about 1/38 the per-task cost.
@@ -126,6 +128,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** What's your own coding agent's cache hit rate — reply with one word (high, low, or unknown) saying where your bill actually lands. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/114).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2Fthe-same-model-costs-10x-less-at-12-01-pm-what-chinese-llm.md). One required field, and the page you came from is already filled
