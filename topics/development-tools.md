@@ -1,6 +1,6 @@
 # Development Tools
 
-11 of the 95 write-ups here are tagged Development Tools. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+11 of the 96 write-ups here are tagged Development Tools. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$3** — Kimi K3 is often cited as a premium model, yet at $3 input / $15 output per million tokens its API cost is only 30% of Anthropic Fable 5's $10 / $50, while its intelligence index of 59.7 sits within 3 points of Fable 5's 62.1. [→](../articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.md)
 - **$3** — One Reddit user estimated that three agents handling email, calendar and research would cost about $3–$5 a month on DeepSeek V4 Flash, against roughly $200–$260 on Claude Opus 4.7, with only a small quality gap. [→](../articles/the-10x-cheaper-trap-how-to-read-ai-coding-costs.md)
 
-[All figures, 1292 rows](../figures.md)
+[All figures, 1302 rows](../figures.md)
 
 ## The write-ups
 
@@ -85,7 +85,7 @@ A specialized code review agent beat Claude Code on accuracy across 200 real pul
 
 ---
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
 ---
 

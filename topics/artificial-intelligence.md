@@ -1,6 +1,6 @@
 # Artificial Intelligence
 
-17 of the 95 write-ups here are tagged Artificial Intelligence. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+17 of the 96 write-ups here are tagged Artificial Intelligence. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **$3** — While Kimi K3 sits higher at $3 per million input tokens and $15 per million output, against $10/$50 for Anthropic's Fable 5, or 30% of the cost, with an intelligence index of 59.7 against 62.1, that three-point gap is what the discount buys for translation, Q&A and code generation. [→](../articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 - **$3** — DeepSeek v4 Flash running three agents for email, calendar, and research costs roughly $3–5 per month. [→](../articles/i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 
-[All figures, 1292 rows](../figures.md)
+[All figures, 1302 rows](../figures.md)
 
 ## The write-ups
 
@@ -121,7 +121,7 @@ The competition among model vendors used to be argued in benchmark scores, and i
 
 ---
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
 ---
 

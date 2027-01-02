@@ -97,11 +97,11 @@ The uncomfortable version of the argument: content marketing and ads aren't brok
 - [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 - [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](107-signups-0-customers-a-channel-by-channel-paid.md)
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
-The 16 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1276 more, as JSON and CSV.
+The 16 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1286 more, as JSON and CSV.
 
-Topics: [Revenue Growth](../topics/revenue-growth.md) · [Startup Strategy](../topics/startup-strategy.md) · [Micro SaaS](../topics/micro-saas.md)
+Topics: [Revenue Growth](../topics/revenue-growth.md) · [Micro SaaS](../topics/micro-saas.md) · [Startup Strategy](../topics/startup-strategy.md)
 
 
 ---

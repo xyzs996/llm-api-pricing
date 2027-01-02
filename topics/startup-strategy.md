@@ -1,6 +1,6 @@
 # Startup Strategy
 
-8 of the 95 write-ups here are tagged Startup Strategy. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+8 of the 96 write-ups here are tagged Startup Strategy. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
@@ -13,7 +13,7 @@
 - **5%** — Twenty real conversations a day on Reddit, held for six weeks at roughly a 5% conversion rate, produced 30 paying customers. [→](../articles/top-5-on-product-hunt-zero-paying-customers-the-channel.md)
 - **$5** — One founder started Google Ads at $5 per day across India and US campaigns, saw 7-8 users per day arrive, and converted that into more than 20 paying customers over 65 days. [→](../articles/top-5-on-product-hunt-zero-paying-customers-the-channel.md)
 
-[All figures, 1292 rows](../figures.md)
+[All figures, 1302 rows](../figures.md)
 
 ## The write-ups
 
@@ -67,7 +67,7 @@ This guide is for solo developers or small teams who’ve hit the wall with AI a
 
 ---
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
 ---
 

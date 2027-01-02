@@ -4,8 +4,16 @@
   <id>https://spectracodeai.com/</id>
   <link href="https://spectracodeai.com/"/>
   <link rel="self" href="https://spectracodeai.com/feed.xml"/>
-  <updated>2027-01-01T07:33:00Z</updated>
+  <updated>2027-01-02T09:48:00Z</updated>
   <author><name>xyzs996</name></author>
+  <entry>
+    <title>20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story</title>
+    <link href="https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html"/>
+    <id>https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html</id>
+    <updated>2027-01-02T09:48:00Z</updated>
+    <published>2027-01-02T09:48:00Z</published>
+    <summary>On February 27, 2026, a developer posted a retrospective on Reddit with three figures in it: 20 conversations a day, six weeks, 30 paying customers, roughly 5% conversion.</summary>
+  </entry>
   <entry>
     <title>The Same Model Costs 10x Less at 12:01 PM — What Chinese LLM Pricing Pages Don't Tell You About Coding-Agent Bills</title>
     <link href="https://spectracodeai.com/articles/the-same-model-costs-10x-less-at-12-01-pm-what-chinese-llm.html"/>

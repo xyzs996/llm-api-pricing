@@ -1,12 +1,12 @@
 # Claude API pricing: what 29 models cost a coding agent
 
-Every Claude model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2027-01-01**.
+Every Claude model in the catalog that has been ranked in an agent category, priced three ways — list, cache read, and what the two come to at the token mix an agent actually sends. Recomputed from the source catalog on **2027-01-02**.
 
 **List price is not the bill.** A coding agent re-reads its context every step, so about 95.6% of the tokens it sends are cache reads — and how deep Claude discounts a cache read decides the bill more than the number printed in the row. That discount is a vendor policy, not a per-model one, and no published rate card puts it next to the other vendors'.
 
 ## What Claude charges per million tokens
 
-29 Claude models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2027-01-01**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
+29 Claude models that have been ranked in an agent category of the Design Arena, read from [OpenRouter](https://openrouter.ai/models)'s public catalog on **2027-01-02**. Three prices per row: what the row lists, what a cache read costs, and what the two come to at the token mix a coding agent actually sends.
 
 **Claude does not have one cache-read rate — it has 3.** Across 29 rows the discount runs from 2.5% to 10.0% of that row's own input price (2.5%, 5%, 10%). So a cheaper list price here can still be the dearer call once an agent starts caching, and no single discount figure describes this vendor. Repriced at a coding agent's mix, Claude's list input price overstates what an agent pays by a median **6.6×** (range 6.6×–12.6×).
 
@@ -18,26 +18,26 @@ Every Claude model in the catalog that has been ranked in an agent category, pri
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | **$0.0075** | $0.05 | $0.005 | $0.25 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5:batch) `batch` | 1M | $0.25 past 100k | #21 spreadsheet |
 | **$0.0151** | $0.10 | $0.01 | $0.50 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5) | 1M | $0.50 past 100k | #21 spreadsheet |
-| **$0.103** | $1.00 | $0.05 | $5.00 | [Claude Sonnet 5.5](https://openrouter.ai/anthropic/claude-sonnet-5.5:batch) `batch` | 1M | — | #5 fullstack |
+| **$0.103** | $1.00 | $0.05 | $5.00 | [Claude Sonnet 5.5](https://openrouter.ai/anthropic/claude-sonnet-5.5:batch) `batch` | 1M | — | #6 androidnative |
 | **$0.103** | $1.00 | $0.05 | $5.00 | [Claude Sonnet 5.6](https://openrouter.ai/anthropic/claude-sonnet-5.6:batch) `batch` | 1M | — | #3 godotgamedev |
 | **$0.1508** | $1.00 | $0.10 | $5.00 | [Claude Sonnet 5](https://openrouter.ai/anthropic/claude-sonnet-5:batch) `batch` | 1M | — | #6 htmlslides |
 | **$0.206** | $2.00 | $0.10 | $10.00 | [Claude Opus 5.5](https://openrouter.ai/anthropic/claude-opus-5.5:batch) `batch` | 1M | — | #2 androidnative |
-| **$0.206** | $2.00 | $0.10 | $10.00 | [Claude Opus 5.6](https://openrouter.ai/anthropic/claude-opus-5.6:batch) `batch` | 1M | — | #2 blender3d |
-| **$0.206** | $2.00 | $0.10 | $10.00 | [Claude Sonnet 5.5](https://openrouter.ai/anthropic/claude-sonnet-5.5) | 1M | — | #5 fullstack |
+| **$0.206** | $2.00 | $0.10 | $10.00 | [Claude Opus 5.6](https://openrouter.ai/anthropic/claude-opus-5.6:batch) `batch` | 1M | — | #1 webapps |
+| **$0.206** | $2.00 | $0.10 | $10.00 | [Claude Sonnet 5.5](https://openrouter.ai/anthropic/claude-sonnet-5.5) | 1M | — | #6 androidnative |
 | **$0.206** | $2.00 | $0.10 | $10.00 | [Claude Sonnet 5.6](https://openrouter.ai/anthropic/claude-sonnet-5.6) | 1M | — | #3 godotgamedev |
 | **$0.2263** | $1.50 | $0.15 | $7.50 | [Claude Sonnet 4.6](https://openrouter.ai/anthropic/claude-sonnet-4.6:batch) `batch` | 1M | — | #8 godotgamedev |
 | **$0.3017** | $2.00 | $0.20 | $10.00 | [Claude Sonnet 5](https://openrouter.ai/anthropic/claude-sonnet-5) | 1M | — | #6 htmlslides |
-| **$0.3164** | $4.00 | $0.10 | $20.00 | [Claude Fable 5.2](https://openrouter.ai/anthropic/claude-fable-5.2:batch) `batch` | 1M | — | #1 spreadsheet |
+| **$0.3164** | $4.00 | $0.10 | $20.00 | [Claude Fable 5.2](https://openrouter.ai/anthropic/claude-fable-5.2:batch) `batch` | 1M | — | #1 python-pptxslides |
 | **$0.3771** | $2.50 | $0.25 | $12.50 | [Claude Opus 4.5](https://openrouter.ai/anthropic/claude-opus-4.5:batch) `batch` | 200K | — | #31 androidnative |
 | **$0.3771** | $2.50 | $0.25 | $12.50 | [Claude Opus 4.6](https://openrouter.ai/anthropic/claude-opus-4.6:batch) `batch` | 1M | — | #11 agenticgamedev |
 | **$0.3771** | $2.50 | $0.25 | $12.50 | [Claude Opus 4.8](https://openrouter.ai/anthropic/claude-opus-4.8:batch) `batch` | 1M | — | #1 agenticslides |
 | **$0.3771** | $2.50 | $0.25 | $12.50 | [Claude Opus 5](https://openrouter.ai/anthropic/claude-opus-5:batch) `batch` | 1M | — | #2 mobileapps |
 | **$0.3956** | $5.00 | $0.125 | $25.00 | [Claude Fable 5.1](https://openrouter.ai/anthropic/claude-fable-5.1:batch) `batch` | 1M | — | #1 htmlslides |
 | **$0.4121** | $4.00 | $0.20 | $20.00 | [Claude Opus 5.5](https://openrouter.ai/anthropic/claude-opus-5.5) | 1M | — | #2 androidnative |
-| **$0.4121** | $4.00 | $0.20 | $20.00 | [Claude Opus 5.6](https://openrouter.ai/anthropic/claude-opus-5.6) | 1M | — | #2 blender3d |
-| **$0.4525** | $3.00 | $0.30 | $15.00 | [Claude Sonnet 4.5](https://openrouter.ai/anthropic/claude-sonnet-4.5) | 1M | — | #53 webapps |
+| **$0.4121** | $4.00 | $0.20 | $20.00 | [Claude Opus 5.6](https://openrouter.ai/anthropic/claude-opus-5.6) | 1M | — | #1 webapps |
+| **$0.4525** | $3.00 | $0.30 | $15.00 | [Claude Sonnet 4.5](https://openrouter.ai/anthropic/claude-sonnet-4.5) | 1M | — | #55 webapps |
 | **$0.4525** | $3.00 | $0.30 | $15.00 | [Claude Sonnet 4.6](https://openrouter.ai/anthropic/claude-sonnet-4.6) | 1M | — | #8 godotgamedev |
-| **$0.6329** | $8.00 | $0.20 | $40.00 | [Claude Fable 5.2](https://openrouter.ai/anthropic/claude-fable-5.2) | 1M | — | #1 spreadsheet |
+| **$0.6329** | $8.00 | $0.20 | $40.00 | [Claude Fable 5.2](https://openrouter.ai/anthropic/claude-fable-5.2) | 1M | — | #1 python-pptxslides |
 | **$0.7542** | $5.00 | $0.50 | $25.00 | [Claude Fable 5](https://openrouter.ai/anthropic/claude-fable-5:batch) `batch` | 1M | — | #1 agentichtmlslides |
 | **$0.7542** | $5.00 | $0.50 | $25.00 | [Claude Opus 4.5](https://openrouter.ai/anthropic/claude-opus-4.5) | 200K | — | #31 androidnative |
 | **$0.7542** | $5.00 | $0.50 | $25.00 | [Claude Opus 4.6](https://openrouter.ai/anthropic/claude-opus-4.6) | 1M | — | #11 agenticgamedev |
@@ -64,14 +64,14 @@ Same catalog, same day, same token mix. The column that decides an agent's bill 
 | OpenAI | 13 | 5–10.4% | 6.5× | $0.2042 |
 | Llama | 7 | 5–13.3% | 6.0× | $0.0539 |
 | stepfun | 2 | 10–20% | 5.5× | $0.0497 |
+| upstage | 2 | 10–20% | 5.4× | $0.0074 |
 | thinkingmachines | 3 | 10–22.5% | 5.3× | $0.0438 |
 | reflection | 1 | 15.4% | 5.0× | $0.0517 |
 | nvidia | 2 | 13.3–20% | 4.9× | $0.0266 |
 | Grok | 8 | 15–25% | 4.2× | $0.2494 |
 | Qwen | 4 | 10–20% | 4.2× | $0.05 |
-| GLM | 15 | 15–98.8% | 4.1× | $0.0162 |
 | MiniMax | 3 | 20% | 4.1× | $0.0731 |
-| upstage | 1 | 20% | 4.1× | $0.0365 |
+| GLM | 15 | 15–98.8% | 4.1× | $0.0162 |
 | Kimi | 9 | 2–94.8% | 3.6× | $0.0214 |
 
 The spread in that fourth column is the whole point: DeepSeek at 11.2× against Kimi at 3.6×, across 7 and 9 rows. Two rows with the *same* list price, one from each, are not the same price to an agent — and no published rate card puts those two numbers next to each other.
@@ -143,7 +143,7 @@ The spread in that fourth column is the whole point: DeepSeek at 11.2× against 
 - **$19 billion** — “Anthropic signed a data center lease reported at $19 billion, which is the kind of commitment that only makes sense if compute, not model architecture, is the constraint that decides who is still standing in five years.” (2026-08-05) [→](../articles/ai-model-costs-beyond-per-token-pricing.md)
 - **$19 billion** — “Anthropic is not signing a $19 billion lease in order to cut prices in the next 12 months.” (2026-08-05) [→](../articles/ai-model-costs-beyond-per-token-pricing.md)
 
-[All 1292 figures, every kind](../figures.md)
+[All 1302 figures, every kind](../figures.md)
 
 - [1.6 Billion Free Tokens Is a Compression Ratio, Not a Strategy](../articles/1-6-billion-free-tokens-is-a-compression-ratio-not-a.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/12) · [telegra.ph](https://telegra.ph/16-Billion-Free-Tokens-Is-a-Compression-Ratio-Not-a-Strategy-08-19)
 - [AI Model Costs: Beyond Per-Token Pricing](../articles/ai-model-costs-beyond-per-token-pricing.md) · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/20) · [telegra.ph](https://telegra.ph/Beyond-Token-Pricing-How-Indie-Devs-Should-Really-Evaluate-AI-Model-Costs-08-19)

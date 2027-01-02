@@ -86,9 +86,9 @@ When choosing tools and models, developers should also consider the user-profile
 - [AI Programming Tool Selection Strategy: From Rapid Prototyping to Long-term Collaboration](ai-programming-tool-selection-strategy-from-rapid.md)
 - [I Moved My Coding Agent Off Claude to Chinese Free Tiers. Here's What the Pricing Pages Don't Tell You](i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
-The 19 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1273 more, as JSON and CSV.
+The 19 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1283 more, as JSON and CSV.
 
 Topics: [Indie Development](../topics/indie-development.md) · [Development Tools](../topics/development-tools.md) · [AI Costs](../topics/ai-costs.md) · [Code Review](../topics/code-review.md)
 

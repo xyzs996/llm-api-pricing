@@ -231,6 +231,116 @@
     "thread": "https://github.com/xyzs996/llm-api-pricing/discussions/10"
   },
   {
+    "value": "5%",
+    "kind": "percent",
+    "unit": "",
+    "context": "On February 27, 2026, a developer posted a retrospective on Reddit with three figures in it: 20 conversations a day, six weeks, 30 paying customers, roughly 5% conversion.",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "5%",
+    "kind": "percent",
+    "unit": "",
+    "context": "The arithmetic was his own, written out in the post — \"Even with a 5% conversion rate, that's 1 new conversation per day that leads somewhere.",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "30 days",
+    "kind": "duration",
+    "unit": "",
+    "context": "In 30 days?",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "3 hours",
+    "kind": "duration",
+    "unit": "",
+    "context": "Not \"lead generation tool.\" He typed the sentence a person had written about their own morning: \"I'm spending 3 hours a day looking for leads on Reddit.\" That is a buyer describing their day in their own words, and it is findable.",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "5%",
+    "kind": "percent",
+    "unit": "",
+    "context": "The 5% arithmetic produces 30 warm prospects over 30 days.",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "30 days",
+    "kind": "duration",
+    "unit": "",
+    "context": "The 5% arithmetic produces 30 warm prospects over 30 days.",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "87.5%",
+    "kind": "percent",
+    "unit": "",
+    "context": "Eight times he did it, seven times the recipient asked where the data came from — 87.5%.",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "$5",
+    "kind": "price",
+    "unit": "per day",
+    "context": "Another developer started with a $5 per day Google Ads budget split across India and US campaigns, saw 7-8 users per day early on, and ended up with more than 20 paying customers in 65 days.",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "65 days",
+    "kind": "duration",
+    "unit": "",
+    "context": "Another developer started with a $5 per day Google Ads budget split across India and US campaigns, saw 7-8 users per day early on, and ended up with more than 20 paying customers in 65 days.",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
+    "value": "$5",
+    "kind": "price",
+    "unit": "per day",
+    "context": "Twenty conversations a day, a $5 daily budget, a directory submission, a referral ask — all of these are counts you can hit on a bad day.",
+    "article": "20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story",
+    "published": "2027-01-02",
+    "url": "https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html",
+    "medium": "",
+    "thread": ""
+  },
+  {
     "value": "$0.761",
     "kind": "price",
     "unit": "",

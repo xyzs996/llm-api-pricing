@@ -68,12 +68,12 @@ The takeaway from the 27 cases is not that you should use all five. It is that t
 **Read next**
 
 - [A 30-Line Script, 200 Users, and a Niche Nobody Wanted](a-30-line-script-200-users-and-a-niche-nobody-wanted.md)
+- [20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story](20-reddit-conversations-a-day-the-cold-start-math-that.md)
 - [We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.](we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
-- [20 Reddit Conversations a Day, 30 Paying Customers in 6 Weeks — Why Manual Beats Every Channel](20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
-The 14 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1278 more, as JSON and CSV.
+The 14 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1288 more, as JSON and CSV.
 
 Topics: [Micro SaaS](../topics/micro-saas.md) · [AI Automation](../topics/ai-automation.md) · [Indie Developer](../topics/indie-developer.md)
 

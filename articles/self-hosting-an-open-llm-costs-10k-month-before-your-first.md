@@ -101,9 +101,9 @@ One rule for reading anything else on this topic: if a "self-hosting saves money
 - [I Moved My Coding Agent Off Claude to Chinese Free Tiers. Here's What the Pricing Pages Don't Tell You](i-moved-my-coding-agent-off-claude-to-chinese-free-tiers.md)
 - [GPT 5.6 Sol Costs $1.43 per Run, Fable 5 Costs $9.05 — and Neither Clears 50% on Real React Tasks](gpt-5-6-sol-costs-1-43-per-run-fable-5-costs-9-05-and.md)
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
-The 31 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1261 more, as JSON and CSV.
+The 31 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1271 more, as JSON and CSV.
 
 Topics: [Artificial Intelligence](../topics/artificial-intelligence.md) · [Cost Savings](../topics/cost-savings.md) · [LLM](../topics/llm.md) · [AI Model Evaluation](../topics/ai-model-evaluation.md)
 

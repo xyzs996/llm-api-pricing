@@ -1,6 +1,6 @@
 # Every figure we published, with the sentence it came from
 
-1292 figures pulled out of 94 write-ups in
+1302 figures pulled out of 95 write-ups in
 [llm-api-pricing](https://github.com/xyzs996/llm-api-pricing) — prices, percentages, multiples, token counts and durations, each
 with the full sentence it appeared in and a link to the piece.
 
@@ -88,6 +88,23 @@ Published 2026-08-07. Originally published on Medium; [the copy here](https://sp
 | `35%` | percent | The GNM Head tool, with its 636 adjustable parameters, enables real-time expression and posture control via MediaPipe, resulting in a 35% increase in user retention. |
 | `5 minutes` | duration | The combination of WorkBuddy and BrowserAct allows developers to generate competitor price lists in just 5 minutes, proving useful for individual sellers and product selectors. |
 | `35%` | percent | The ATOM camera system, tracking 34 key points and analyzing joint angles, provides more specific fitness feedback than existing applications, leading to a 35% increase in user retention. |
+
+## [20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story](https://spectracodeai.com/articles/20-reddit-conversations-a-day-the-cold-start-math-that.html)
+
+Published 2027-01-02.
+
+| Figure | Kind | In context |
+| --- | --- | --- |
+| `5%` | percent | On February 27, 2026, a developer posted a retrospective on Reddit with three figures in it: 20 conversations a day, six weeks, 30 paying customers, roughly 5% conversion. |
+| `5%` | percent | The arithmetic was his own, written out in the post — "Even with a 5% conversion rate, that's 1 new conversation per day that leads somewhere. |
+| `30 days` | duration | In 30 days? |
+| `3 hours` | duration | Not "lead generation tool." He typed the sentence a person had written about their own morning: "I'm spending 3 hours a day looking for leads on Reddit." That is a buyer describing their day in their own words, and it is findable. |
+| `5%` | percent | The 5% arithmetic produces 30 warm prospects over 30 days. |
+| `30 days` | duration | The 5% arithmetic produces 30 warm prospects over 30 days. |
+| `87.5%` | percent | Eight times he did it, seven times the recipient asked where the data came from — 87.5%. |
+| `$5` per day | price | Another developer started with a $5 per day Google Ads budget split across India and US campaigns, saw 7-8 users per day early on, and ended up with more than 20 paying customers in 65 days. |
+| `65 days` | duration | Another developer started with a $5 per day Google Ads budget split across India and US campaigns, saw 7-8 users per day early on, and ended up with more than 20 paying customers in 65 days. |
+| `$5` per day | price | Twenty conversations a day, a $5 daily budget, a directory submission, a referral ask — all of these are counts you can hit on a bad day. |
 
 ## [The Same Model Costs 10x Less at 12:01 PM — What Chinese LLM Pricing Pages Don't Tell You About Coding-Agent Bills](https://spectracodeai.com/articles/the-same-model-costs-10x-less-at-12-01-pm-what-chinese-llm.html)
 
@@ -2005,5 +2022,5 @@ Published 2026-08-05.
 | `3 weeks` | duration | Version your skills like software. treats AI skills as packages with rollback and permission control, which is the difference between a team that can undo a bad change and a team whose output quality quietly degrades because somebody edited a prompt in place 3 weeks ago. |
 
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1292 figures pulled out of 94 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2027-01-01", "dateModified": "2027-01-01"}
+{"@context": "https://schema.org", "@type": "Dataset", "name": "Every figure published in AI Coding Field Notes", "description": "1302 figures pulled out of 95 write-ups on running AI coding agents in production (prices, percentages, multiples, token counts and durations). Each row carries the full sentence the figure appeared in, quoted verbatim from the published piece, plus a link to that piece. Prices also carry the unit they were quoted in (per million tokens, per month, per run) wherever the sentence states one.", "url": "https://spectracodeai.com/figures.html", "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "creator": {"@type": "Person", "name": "xyzs996", "url": "https://github.com/xyzs996"}, "keywords": ["AI coding agents", "LLM pricing", "developer tools", "token costs", "AI coding assistants"], "variableMeasured": ["prices", "percentages", "multiples", "token counts", "durations"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/xyzs996/llm-api-pricing@main/data/figures.csv"}], "isBasedOn": "https://github.com/xyzs996/llm-api-pricing", "temporalCoverage": "2026-08-05/2027-01-02", "dateModified": "2027-01-02"}
 </script>

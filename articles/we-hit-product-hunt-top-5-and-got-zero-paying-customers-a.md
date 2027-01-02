@@ -81,9 +81,9 @@ What you can act on today is narrower and better supported. Count what your last
 - [107 Signups, 0 Customers — A Channel-by-Channel Paid-Conversion Teardown](107-signups-0-customers-a-channel-by-channel-paid.md)
 - [Your Channel Report Is Lying — 107 Signups, 0 Paying Customers](your-channel-report-is-lying-107-signups-0-paying-customers.md)
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
-The 13 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1279 more, as JSON and CSV.
+The 13 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1289 more, as JSON and CSV.
 
 Topics: [SaaS Business](../topics/saas-business.md) · [Startup Strategy](../topics/startup-strategy.md) · [User Acquisition](../topics/user-acquisition.md)
 

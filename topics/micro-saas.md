@@ -1,21 +1,27 @@
 # Micro SaaS
 
-7 of the 95 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+8 of the 96 write-ups here are tagged Micro SaaS. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
+- **$5** — Another developer started with a $5 per day Google Ads budget split across India and US campaigns, saw 7-8 users per day early on, and ended up with more than 20 paying customers in 65 days. [→](../articles/20-reddit-conversations-a-day-the-cold-start-math-that.md)
+- **$5** — Twenty conversations a day, a $5 daily budget, a directory submission, a referral ask — all of these are counts you can hit on a bad day. [→](../articles/20-reddit-conversations-a-day-the-cold-start-math-that.md)
 - **$10k** — Ten paying customers in the first two weeks, and $10k ARR six months later. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
 - **$0.01** — The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
 - **$5** — I'm not going to tell you ads never work — there's a developer who started at a $5/day Google Ads budget, got 7–8 users a day early on, and reached 20-plus paying customers in 65 days. [→](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - **$10k** — And if you already have an audience, none of this applies to you — 55k followers and a 6k email list got one founder 10 paying customers in two weeks and $10k ARR in six months, with no cold outreach at all. [→](../articles/20-reddit-conversations-a-day-30-paying-customers-in-6.md)
 - **$5** — One developer started at a $5 per day budget split across India and US campaigns, pulling 7–8 users per day early on, and reached 20-plus paying customers within 65 days. [→](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 - **$4,500** — One AI micro-SaaS built 90% of its traffic from raw native content on TikTok and Instagram Reels — messy voice notes versus the cleaned-up output — and reached roughly 6,000 users and $4,500 MRR before selling at a low-to-mid five-figure price. [→](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
-- **$7** — One developer launched a SaaS and waited 2.5 months for the first paying customer, a $7 sale, and reported that the customer found the product through Google organic search. [→](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
-- **$2,150** — ReelDrop launched two months ago and collected 1,118 signups, 28 paying customers, and about CA$2,150 after refunds and before Stripe fees. [→](../articles/your-channel-report-is-lying-1-215-of-1-463-branded-search.md)
 
-[All figures, 1292 rows](../figures.md)
+[All figures, 1302 rows](../figures.md)
 
 ## The write-ups
+
+### [20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story](../articles/20-reddit-conversations-a-day-the-cold-start-math-that.md)
+
+On February 27, 2026, a developer posted a retrospective on Reddit with three figures in it: 20 conversations a day, six weeks, 30 paying customers, roughly 5% conversion.
+
+[telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-The-Cold-Start-Math-That-Stops-Being-a-Story-01-02)
 
 ### [We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
 
@@ -61,7 +67,7 @@ Jordan posted an introduction thread across 3 Reddit sub-boards and had 200 peop
 
 ---
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
 ---
 

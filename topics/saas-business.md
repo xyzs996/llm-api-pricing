@@ -1,19 +1,19 @@
 # SaaS Business
 
-20 of the 95 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
+21 of the 96 write-ups here are tagged SaaS Business. Every figure quoted below is in the [figures table](../figures.md) with the sentence it came from.
 
 ## The figures
 
+- **$5** — Another developer started with a $5 per day Google Ads budget split across India and US campaigns, saw 7-8 users per day early on, and ended up with more than 20 paying customers in 65 days. [→](../articles/20-reddit-conversations-a-day-the-cold-start-math-that.md)
+- **$5** — Twenty conversations a day, a $5 daily budget, a directory submission, a referral ask — all of these are counts you can hit on a bad day. [→](../articles/20-reddit-conversations-a-day-the-cold-start-math-that.md)
 - **$10k** — Ten paying customers in the first two weeks, and $10k ARR six months later. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
 - **$0.01** — The pricing detail is what makes it repeatable rather than lucky: users bring their own API keys and pay Anthropic or OpenAI directly at something like $0.01 per post, while the founder charges a $5–10 monthly platform fee. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
 - **$5** — One developer started at a $5 per day budget split across India and US campaigns, pulling 7–8 users per day early on, and reached 20-plus paying customers within 65 days. [→](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 - **$4,500** — One AI micro-SaaS built 90% of its traffic from raw native content on TikTok and Instagram Reels — messy voice notes versus the cleaned-up output — and reached roughly 6,000 users and $4,500 MRR before selling at a low-to-mid five-figure price. [→](../articles/1-215-of-my-1-463-google-clicks-were-brand-searches.md)
 - **5%** — Twenty real conversations a day on Reddit, held for six weeks at roughly a 5% conversion rate, produced 30 paying customers. [→](../articles/top-5-on-product-hunt-zero-paying-customers-the-channel.md)
 - **$5** — One founder started Google Ads at $5 per day across India and US campaigns, saw 7-8 users per day arrive, and converted that into more than 20 paying customers over 65 days. [→](../articles/top-5-on-product-hunt-zero-paying-customers-the-channel.md)
-- **$9** — A product charging $9/month picked up its second and third customers from a subreddit post while still "pretty primitive." Another landed its first two paying users on a Pro tier at $3.99/month or $24.99/year, with only the household organizer needing a subscription. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
-- **$7** — The math doesn't leave you a choice — a handful of customers at $7 a month is a rounding error against any agency retainer, so the only budget that survives is your own hours. [→](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
 
-[All figures, 1292 rows](../figures.md)
+[All figures, 1302 rows](../figures.md)
 
 ## The write-ups
 
@@ -22,6 +22,12 @@
 Open Code Review is an open-source review tool built for AI-assisted development, and in benchmark tests spanning 200 real pull requests across 50 open-source repositories it scored higher on both…
 
 [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/11) · [telegra.ph](https://telegra.ph/The-Cost-Effective-Guide-to-Using-Open-Code-Review-for-AI-Programming-Tools-08-19)
+
+### [20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story](../articles/20-reddit-conversations-a-day-the-cold-start-math-that.md)
+
+On February 27, 2026, a developer posted a retrospective on Reddit with three figures in it: 20 conversations a day, six weeks, 30 paying customers, roughly 5% conversion.
+
+[telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-The-Cold-Start-Math-That-Stops-Being-a-Story-01-02)
 
 ### [We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
 
@@ -139,7 +145,7 @@ Two brothers ran a single short-video account until one piece of content took of
 
 ---
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
 ---
 

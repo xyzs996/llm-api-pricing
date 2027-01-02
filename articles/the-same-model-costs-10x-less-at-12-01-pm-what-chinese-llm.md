@@ -113,9 +113,9 @@ The practical instruction: build the table yourself, with your own peak/off-peak
 - [Self-Hosting an Open LLM Costs $10k/Month Before Your First User — Here's the Real Math](self-hosting-an-open-llm-costs-10k-month-before-your-first.md)
 - [The Hidden Costs of Cheap AI Tokens: Why Your Bill Might Be Higher Than You Think](the-hidden-costs-of-cheap-ai-tokens-why-your-bill-might-be.md)
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
-The 28 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1264 more, as JSON and CSV.
+The 28 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1274 more, as JSON and CSV.
 
 Topics: [Artificial Intelligence](../topics/artificial-intelligence.md) · [Development Tools](../topics/development-tools.md) · [AI Model Evaluation](../topics/ai-model-evaluation.md)
 

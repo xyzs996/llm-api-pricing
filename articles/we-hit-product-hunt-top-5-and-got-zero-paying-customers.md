@@ -89,12 +89,12 @@ A different launch story makes the same point without Product Hunt at all: a Saa
 **Read next**
 
 - [We Hit Product Hunt Top 5 and Got Zero Paying Customers. A Reddit Post Got Us Five.](we-hit-product-hunt-top-5-and-got-zero-paying-customers-a.md)
+- [20 Reddit Conversations a Day: The Cold-Start Math That Stops Being a Story](20-reddit-conversations-a-day-the-cold-start-math-that.md)
 - [1,215 of My 1,463 Google Clicks Were Brand Searches — Auditing First-Touch Attribution Before You Cut Another Channel](1-215-of-my-1-463-google-clicks-were-brand-searches.md)
-- [Your Channel Report Is Lying — 107 Signups, 0 Paying Customers](your-channel-report-is-lying-107-signups-0-paying-customers.md)
 
-[All 95 write-ups](../README.md)
+[All 96 write-ups](../README.md)
 
-The 11 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1281 more, as JSON and CSV.
+The 11 figures in this piece — each with the sentence it came from — are in [the figures table](../figures.md), alongside 1291 more, as JSON and CSV.
 
 Topics: [SaaS Business](../topics/saas-business.md) · [Micro SaaS](../topics/micro-saas.md) · [User Acquisition](../topics/user-acquisition.md)
 
