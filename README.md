@@ -175,7 +175,7 @@ Chinese AI agent tools offer a game-changing strategy for independent developers
 
 On February 27, 2026, a developer posted a retrospective on Reddit with three figures in it: 20 conversations a day, six weeks, 30 paying customers, roughly 5% conversion.
 
-`User Acquisition` `Micro SaaS` `SaaS Business` `Customer Acquisition` · [telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-The-Cold-Start-Math-That-Stops-Being-a-Story-01-02)
+`User Acquisition` `Micro SaaS` `SaaS Business` `Customer Acquisition` · [reply box](https://github.com/xyzs996/llm-api-pricing/discussions/115) · [telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-The-Cold-Start-Math-That-Stops-Being-a-Story-01-02)
 
 ### [The Same Model Costs 10x Less at 12:01 PM — What Chinese LLM Pricing Pages Don't Tell You About Coding-Agent Bills](articles/the-same-model-costs-10x-less-at-12-01-pm-what-chinese-llm.md)
 

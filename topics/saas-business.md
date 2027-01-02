@@ -27,7 +27,7 @@ Open Code Review is an open-source review tool built for AI-assisted development
 
 On February 27, 2026, a developer posted a retrospective on Reddit with three figures in it: 20 conversations a day, six weeks, 30 paying customers, roughly 5% conversion.
 
-[telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-The-Cold-Start-Math-That-Stops-Being-a-Story-01-02)
+[reply box](https://github.com/xyzs996/llm-api-pricing/discussions/115) · [telegra.ph](https://telegra.ph/20-Reddit-Conversations-a-Day-The-Cold-Start-Math-That-Stops-Being-a-Story-01-02)
 
 ### [We Hit Product Hunt Top 5 and Got Zero Paying Customers. Reddit and LinkedIn Got Us Ten.](../articles/we-hit-product-hunt-top-5-and-got-zero-paying-customers.md)
 

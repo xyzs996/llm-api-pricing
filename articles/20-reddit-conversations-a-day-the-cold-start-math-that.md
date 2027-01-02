@@ -4,6 +4,8 @@
 
 *Written with AI assistance. Figures without a traceable source were cut before publishing.*
 
+*The same piece is posted [as a thread on GitHub](https://github.com/xyzs996/llm-api-pricing/discussions/115) — that copy has a reply box under it, and this one does not.*
+
 On February 27, 2026, a developer posted a retrospective on Reddit with three figures in it: 20 conversations a day, six weeks, 30 paying customers, roughly 5% conversion. The arithmetic was his own, written out in the post — "Even with a 5% conversion rate, that's 1 new conversation per day that leads somewhere. In 30 days?
 
 30 warm prospects." I'll bet on the 30.
@@ -92,6 +94,9 @@ agents.*
 **Did this save you an afternoon?** [A star](https://github.com/xyzs996/llm-api-pricing)
 on the repository is the whole ask — it is what puts these in front of the next
 person looking; the data is CC BY and does not require starring.
+
+**One thing this piece could not settle:** How many conversations a day did you personally run before your first paying customer came from Reddit — reply with that one number below. [The reply box is on the thread copy of this piece](https://github.com/xyzs996/llm-api-pricing/discussions/115).
+
 **Want a figure
 that is not in here yet?** Say which metric, which provider, which unit — [in one
 line](https://github.com/xyzs996/llm-api-pricing/issues/new?template=figure.yml&came_from=articles%2F20-reddit-conversations-a-day-the-cold-start-math-that.md). One required field, and the page you came from is already filled
